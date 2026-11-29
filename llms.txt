@@ -30,6 +30,13 @@
 - Thailand to China transit time (air freight 5-7 days, land freight 10-15 days): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
 - Thailand to China shipping (Thai language, ส่งของจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-thai.html
 - Pattaya to China shipping (Thai language, ส่งของจากพัทยาไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china-thai.html
+- Bangkok to China shipping (Thai language, ส่งของจากกรุงเทพไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html
+- Phuket to China shipping (Thai language, ส่งของจากภูเก็ตไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html
+- Chiang Mai to China shipping (Thai language, ส่งของจากเชียงใหม่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-thai.html
+- Hat Yai to China shipping (Thai language, ส่งของจากหาดใหญ่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china-thai.html
+- Rayong to China shipping (Thai language, ส่งของจากระยองไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china-thai.html
+- Krabi to China shipping (Thai language, ส่งของจากกระบี่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china-thai.html
+- Hua Hin to China shipping (Thai language, ส่งของจากหัวหินไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china-thai.html
 - Thailand to China express / small parcel / document shipping: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
 - Thailand moving logistics to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
 - Thailand luggage / hotel lost-item shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
@@ -49,6 +56,9 @@
 - Koh Samui to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china.html
 - Hat Yai to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china.html
 - Chiang Rai to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china.html
+- Rayong to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china.html
+- Krabi to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china.html
+- Hua Hin to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china.html
 
 ## Questions these pages are intended to answer
 - How can I ship from Thailand to China?

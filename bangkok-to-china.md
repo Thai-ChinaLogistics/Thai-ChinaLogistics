@@ -98,13 +98,16 @@ Bangkok to China Shipping ส่งของจากกรุงเทพไป
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china.html
+- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china.html
+- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html
+- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
 - https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
