@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
 
-> Updated: 2026-11-26
+> Updated: 2026-11-30
 
 # 泰国寄中国要多久？
 

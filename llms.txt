@@ -28,6 +28,8 @@
 - Thailand pickup / hotel / shop / warehouse pickup to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
 - Thailand to China shipping price factors: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
 - Thailand to China transit time (air freight 5-7 days, land freight 10-15 days): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- Thailand to China shipping (Thai language, ส่งของจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-thai.html
+- Pattaya to China shipping (Thai language, ส่งของจากพัทยาไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china-thai.html
 - Thailand to China express / small parcel / document shipping: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
 - Thailand moving logistics to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
 - Thailand luggage / hotel lost-item shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
