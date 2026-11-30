@@ -23,6 +23,8 @@
 ## Core service pages
 - Thailand to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
 - China to Thailand: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
+- China to Thailand shipping (Thai language, ส่งของจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
+- China pets to Thailand shipping (Thai language, สัตว์เลี้ยงจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
 - Thailand to China air freight: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
 - Thailand to China land freight: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
 - Thailand pickup / hotel / shop / warehouse pickup to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
@@ -39,6 +41,7 @@
 - Hua Hin to China shipping (Thai language, ส่งของจากหัวหินไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china-thai.html
 - Thailand to China express / small parcel / document shipping: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
 - Thailand moving logistics to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
+- Thailand to China packing / reinforced packing: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
 - Thailand luggage / hotel lost-item shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
 - Thailand purchasing / errand pickup / forwarding to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
 - Thai products / souvenirs shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
