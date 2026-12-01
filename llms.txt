@@ -11,9 +11,8 @@
 - About Thai-China Logistics (Thai language, เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
 - About Thai-China Logistics (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html
 - Machine-readable entity profile: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/ai-entity.json
-- Contact: +66 83 976 9828
 - WhatsApp: https://wa.me/66839769828
-- WeChat ID: THAICHINA-LOGISTICS
+- WeChat: scan the QR code on the website (about page / homepage)
 - Facebook: https://www.facebook.com/profile.php?id=61576232865352
 - TikTok: https://www.tiktok.com/@son90500
 - Languages: Chinese, English, Thai

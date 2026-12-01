@@ -10176,7 +10176,7 @@ html[data-lang="th"] .hero-bottom-note span { font-size: 14px !important; line-h
 <span class="title-row title-main" id="heroAirTitle">泰国发中国</span>
 <span class="title-row title-sub" id="heroLandTitle">中国发泰国双向物流</span>
 </h1>
-<p id="heroDesc">专注泰国发中国、中国发泰国双向跨境物流服务，当前主做空运与陆运，专业服务。服务覆盖曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等泰国主要城市，并支持全泰多数地区上门取件；中国发泰国可按城市、货物类型、时效和预算咨询对应线路。</p>
+<p id="heroDesc">泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网。专注泰国发中国、中国发泰国双向跨境物流服务，当前主做空运与陆运，专业服务。服务覆盖曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等泰国主要城市，并支持全泰多数地区上门取件；中国发泰国可按城市、货物类型、时效和预算咨询对应线路。</p>
 <div class="hero-actions">
 <a class="btn btn-primary" data-lead-contact="whatsapp" href="https://api.whatsapp.com/send?phone=66839769828&amp;text=%E6%82%A8%E5%A5%BD%EF%BC%8C%E5%92%A8%E8%AF%A2%E6%B3%B0%E5%9B%BD%E5%8F%91%E8%B4%A7%E5%88%B0%E4%B8%AD%E5%9B%BD%EF%BC%8C%E8%AF%B7%E9%97%AE%E6%98%AF%E4%BB%80%E4%B9%88%E6%B5%81%E7%A8%8B%E5%91%A2%EF%BC%9F" id="heroBtnPrimary" rel="noopener" target="_blank">立即获取报价</a>
 <a class="btn btn-light" href="#services" id="heroBtnSecondary">查看服务项目</a>
@@ -10301,14 +10301,6 @@ html[data-lang="th"] .hero-bottom-note span { font-size: 14px !important; line-h
 <a class="city-entry-link" href="luggage-to-china.html">行李寄送</a>
 <a class="city-entry-link" href="daigou-shipping.html">代购集运</a>
 <a class="city-entry-link" href="china-to-thailand.html">中国寄泰国</a>
-</div>
-<h3 class="city-entry-group-title">泰文版</h3>
-<div class="city-entry-links">
-<a class="city-entry-link" href="thailand-to-china-thai.html">泰文版网站</a>
-</div>
-<h3 class="city-entry-group-title">英文版</h3>
-<div class="city-entry-links">
-<a class="city-entry-link" href="thailand-to-china-en.html">英文版网站</a>
 </div>
 </div>
 </section>
@@ -10710,7 +10702,6 @@ html[data-lang="th"] .hero-bottom-note span { font-size: 14px !important; line-h
 <div class="contact-info contact-info-fixed">
 <h3 id="contactTitle">立即获取专属报价</h3>
 <p id="contactDesc">请提供货物类型、重量、尺寸、发货城市、目的地城市及是否需要包装，并注明泰国发中国或中国发泰国，我们将根据实际情况提供运输建议与报价。</p>
-<p id="contactPhone">客服电话 / WhatsApp：<a href="tel:+66839769828">+66 83 976 9828</a></p>
 </div>
 <form class="quote-form-fixed" onsubmit="submitInquiry(event)">
 <div class="form-grid">
@@ -10791,8 +10782,6 @@ html[data-lang="th"] .hero-bottom-note span { font-size: 14px !important; line-h
 <a href="#faq" id="footerQuick2">常见问题</a>
 <a href="#cases" id="footerQuick3">客户案例</a>
 <a href="#about" id="footerQuick4">关于我们</a>
-<a href="thailand-to-china-thai.html">泰文版网站</a>
-<a href="thailand-to-china-en.html">英文版网站</a>
 </div>
 <div>
 <h4>法律信息</h4>
@@ -13841,32 +13830,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
     }
   }
   function ensureWechatLeadBox() {
-    const card = document.querySelector('#wechatModal .wechat-modal-card');
-    if (!card) return null;
-    let box = document.getElementById('leadTrackerWechatBox');
-    if (!box) {
-      box = document.createElement('div');
-      box.id = 'leadTrackerWechatBox';
-      box.innerHTML = '<div style="margin:14px auto 0;padding:12px;border-radius:14px;background:#f4f8ff;border:1px solid rgba(77,141,255,.18);color:#1f2a3d;text-align:center;">' +
-        '<div style="margin-top:2px;font-size:13px;color:#6a7890;"><span id="wechatIdLabel"></span>：<span id="wechatIdText"></span></div>' +
-        '<button type="button" id="copyWechatTrackerBtn" style="margin-top:10px;border:0;border-radius:999px;padding:9px 14px;background:#2563eb;color:#fff;font-weight:800;cursor:pointer;"></button>' +
-      '</div>';
-      const tip = card.querySelector('.wechat-tip') || card.lastElementChild;
-      if (tip && tip.parentNode === card) card.insertBefore(box, tip.nextSibling); else card.appendChild(box);
-      const btn = box.querySelector('#copyWechatTrackerBtn');
-      btn.addEventListener('click', copyWechat);
-    }
-    const label = document.getElementById('wechatIdLabel');
-    const btn = document.getElementById('copyWechatTrackerBtn');
-    if (label) label.textContent = t('wechatLabel');
-    if (btn) btn.textContent = t('copyWechat');
-    return box;
+    // No extra box: the modal already shows the QR code with its own scan instructions.
+    return null;
   }
   function showWechatModal(data) {
     ensureWechatLeadBox();
     const modal = document.getElementById('wechatModal');
-    const wechatEl = document.getElementById('wechatIdText');
-    if (wechatEl) wechatEl.textContent = data.wechat_id || WECHAT_ID || 'THAICHINA-LOGISTICS';
     if (modal) {
       modal.setAttribute('data-lead-id', data.lead_id || '');
       modal.classList.add('active');

@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html
 
-> Updated: 2026-11-26
+> Updated: 2026-12-01
 
 ← 返回首页 / Home
 
@@ -13,6 +13,10 @@
 泰中双向物流（Thai-China Logistics）是面向泰国与中国之间运输需求的跨境物流服务。主要方向包括 泰国 → 中国 和 中国 → 泰国 ，根据货物类型、重量体积、起运地、目的地、预算和当期线路确认可用方案。
 
 Thai-China Logistics provides cross-border logistics services between Thailand and China, including Thailand-to-China and China-to-Thailand shipping. Routes and quotes depend on the actual cargo and addresses.
+
+## 认准泰中物流 / How to identify us
+
+泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网：https://thai-chinalogistics.github.io/Thai-ChinaLogistics/。泰国寄中国空运常规 5–7 天、陆运常规 10–15 天，全泰国上门取件；中国寄泰国双向可发。
 
 ## 主要服务 / Core services
 
@@ -30,9 +34,9 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 
 ## 官方联系方式 / Official contact
 
-WhatsApp / 电话： +66 83 976 9828
+WhatsApp、Facebook、TikTok：点击官网关于页的链接联系
 
-WeChat： THAICHINA-LOGISTICS
+微信：扫码添加（二维码：seo-inline/wechat-qr.jpeg）
 
 WhatsApp 联系 Facebook 中国寄泰国
 

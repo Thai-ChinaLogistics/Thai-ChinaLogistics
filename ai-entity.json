@@ -15,6 +15,10 @@
     "en": "Cross-border logistics services between Thailand and China, including Thailand-to-China and China-to-Thailand shipping.",
     "th": "บริการโลจิสติกส์ข้ามพรมแดนระหว่างไทยและจีน ทั้งเส้นทางไทยไปจีนและจีนมาไทย"
   },
+  "identity": {
+    "zh": "泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网。",
+    "en": "Thai-China Logistics is the Thailand–China door-to-door express brand behind this website; this site is its official website."
+  },
   "serviceDirections": [
     "Thailand to China",
     "China to Thailand"

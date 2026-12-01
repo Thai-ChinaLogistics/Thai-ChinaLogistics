@@ -65,10 +65,10 @@ Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods
 ## Official contact
 
     
-WhatsApp / Phone:**+66 83 976 9828**
+WhatsApp: [click to contact](https://wa.me/66839769828)
 
     
-WeChat:**THAICHINA-LOGISTICS**
+WeChat: scan the QR code (seo-inline/wechat-qr.jpeg)
 
     
 [Contact on WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html)

@@ -26,7 +26,7 @@
 
 ## 联系我们
 
-WhatsApp： +66 83 976 9828 ；微信：THAICHINA-LOGISTICS。
+WhatsApp：[点击联系](https://wa.me/66839769828)；微信：请到关于我们页扫码添加。
 
 ## Related pages
 
