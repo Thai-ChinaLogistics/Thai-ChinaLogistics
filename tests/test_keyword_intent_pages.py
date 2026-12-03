@@ -76,12 +76,18 @@ class UserSuggestionPageTests(unittest.TestCase):
         }
         self.assertEqual(len(entries), 97)
         for relative in (
-            "thailand-to-china-express.html", "luggage-to-china.html",
+            "luggage-to-china.html", "thailand-to-china-price.html",
+            "thailand-to-china-transit-time.html",
+            "thailand-to-china-prohibited.html",
+        ):
+            self.assertEqual(entries[BASE + relative], "2026-12-03")
+        for relative in (
+            "thailand-to-china-express.html",
             "moving-to-china.html"
         ):
             self.assertEqual(entries[BASE + relative], "2026-12-01")
         for relative in (
-            "bangkok-to-china.html", "thailand-to-china-price.html",
+            "bangkok-to-china.html",
             "rayong-to-china.html", "krabi-to-china.html",
             "hua-hin-to-china.html",
         ):
