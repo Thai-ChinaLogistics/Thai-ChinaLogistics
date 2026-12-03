@@ -74,16 +74,20 @@ class UserSuggestionPageTests(unittest.TestCase):
             node.findtext(f"{ns}loc"): node.findtext(f"{ns}lastmod")
             for node in root.findall(f"{ns}url")
         }
-        self.assertEqual(len(entries), 44)
+        self.assertEqual(len(entries), 97)
         for relative in (
             "thailand-to-china-express.html", "luggage-to-china.html",
             "moving-to-china.html"
         ):
-            self.assertEqual(entries[BASE + relative], "2026-11-26")
+            self.assertEqual(entries[BASE + relative], "2026-12-01")
         for relative in (
             "bangkok-to-china.html", "thailand-to-china-price.html",
             "rayong-to-china.html", "krabi-to-china.html",
-            "hua-hin-to-china.html", "bangkok-to-china-thai.html",
+            "hua-hin-to-china.html",
+        ):
+            self.assertEqual(entries[BASE + relative], "2026-12-01")
+        for relative in (
+            "bangkok-to-china-thai.html",
             "phuket-to-china-thai.html", "chiang-mai-to-china-thai.html",
             "hat-yai-to-china-thai.html", "rayong-to-china-thai.html",
             "krabi-to-china-thai.html", "hua-hin-to-china-thai.html",

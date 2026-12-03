@@ -14,6 +14,10 @@ class PublicTrustClaimsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.home = (ROOT / "index.html").read_text(encoding="utf-8")
+        # Batch 7 moved the homepage copy into site-translations.js; the
+        # visible homepage is index.html + its translations dict.
+        cls.site_js = (ROOT / "site-translations.js").read_text(encoding="utf-8")
+        cls.home_text = cls.home + cls.site_js
         cls.entity = json.loads((ROOT / "ai-entity.json").read_text(encoding="utf-8"))
 
     def test_review_fabrication_and_unverified_rating_are_not_published(self):
@@ -24,7 +28,7 @@ class PublicTrustClaimsTests(unittest.TestCase):
         ):
             self.assertNotIn(marker, self.home)
         self.assertIn("当前暂不公开未经核验的客户评分和评价", self.home)
-        self.assertEqual(self.home.count("reviews: []"), 3)
+        self.assertEqual(self.home_text.count("reviews: []"), 3)
 
     def test_fixed_transit_promises_removed_across_three_languages(self):
         for marker in (
@@ -37,7 +41,7 @@ class PublicTrustClaimsTests(unittest.TestCase):
     def test_sea_freight_is_unavailable_not_an_active_service(self):
         self.assertNotIn("sea freight", self.entity["services"])
         self.assertIn("sea freight", self.entity["unavailableServices"])
-        self.assertIn("海运服务暂未开放", self.home)
+        self.assertIn("海运服务暂未开放", self.home_text)
 
     def test_homepage_seo_and_contact_structure_preserved(self):
         self.assertEqual(len(re.findall(r'<meta[^>]+name="viewport"', self.home)), 1)
