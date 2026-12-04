@@ -124,21 +124,21 @@
 - What changed: price page direct answer + transit-time page direct answer each gained one sentence + link to china-to-thailand.html (reverse route: warehouse receiving, consolidation, door-to-door); china-to-thailand.html direct-answer block gained one sentence + links back to the forward price and transit-time pages (citing only on-site facts: air 5–7 days, land 10–15 days). No new prices/times invented: the reverse page still carries no concrete reverse transit times or per-kilo price — those need Jack's numbers (asked 2026-12-04).
 - Sitemap: lastmod 2026-12-04 for the 3 pages; count stays 97. Unit tests updated (new 2026-12-04 group).
 - llms-full.txt: price + reverse sentences synced; transit-time direct-answer sentence is not present in llms-full.txt, so no edit there (same as P0 precedent).
-- Status: READY TO PUSH (push approval separate, per pattern).
+- Status: PUSHED 2026-12-04 ~13:10 (user approved "推吧" 13:07), GitHub commit 2f8419221efcd1c3e2d7079afe3425d65461ae29 on main, 7 files via snapshot push (sync record updated, 18 entries; local commit 255abbe). NOTE: sitemap.xml, llms-full.txt and tests/test_keyword_intent_pages.py were HELD BACK from this push (other agent's in-progress prohibited work in the working tree) — see push note below.
 
 ## 2026-12-04 — Reverse transit times from Jack: air 2–3 days, land 5–7 days, sea 15–20 days
 
 - Scope: china-to-thailand.html (+ .md mirror, llms-full.txt). Jack gave the numbers by voice 2026-12-04 12:47 (land: he said "七天""五至七天" — taken as 5–7 days; sea 15–20 days stated for the reverse direction).
 - What changed: FAQ "中国到泰国要多久" now carries the three times (visible + FAQPage JSON-LD, identical); FAQ "空运、陆运怎么选" rewritten — the old "海运服务暂未开放" line is replaced (sea is now stated as available in reverse at 15–20 days for non-urgent bulk); same fix applied to the inline EN/TH answers in the same file; hero zh paragraph + direct-answer block + all 6 description surfaces (meta/og/twitter/WebPage/Service/TCL_SEO_PAGE_META) now carry the three times. No new price numbers: Jack asked whether the price can be written as a range instead of a specific number — yes (same as the forward 250–400 reference range); the reverse range values are still pending from him.
 - Sitemap/test: china-to-thailand.html already in the 2026-12-04 lastmod group from the cross-links batch; no change needed.
-- Status: READY TO PUSH (rides with the cross-links batch above; push approval still pending).
+- Status: PUSHED 2026-12-04 ~13:10 with the cross-links batch (commit 2f8419221efcd1c3e2d7079afe3425d65461ae29).
 
 ## 2026-12-04 — Reverse reference price: 15–25 CNY/kg
 
 - Scope: china-to-thailand.html (+ .md mirror, llms-full.txt). Jack 2026-12-04 13:05: "价格就写十五元到二十五元吧" — written as 参考运费约 15–25 元/公斤（人民币，按计费重量）, reference-only, actual price per shipment — parallel to the forward 250–400 THB/kg rule. "元" read as CNY (reverse route priced from China; 15–25 THB/kg would not be realistic).
 - What changed: FAQ "中国寄泰国多少钱" now opens with the reference range (visible + FAQPage JSON-LD, identical); hero zh paragraph + direct-answer block + all 6 description surfaces carry it.
 - Sitemap/test: unchanged (china-to-thailand.html already in the 2026-12-04 lastmod group).
-- Status: READY TO PUSH (rides with the two 2026-12-04 entries above; push approval still pending).
+- Status: PUSHED 2026-12-04 ~13:10 with the two 2026-12-04 entries above (commit 2f8419221efcd1c3e2d7079afe3425d65461ae29).
 
 ## 2026-12-04 — Push note: sitemap.xml, llms-full.txt, tests/test_keyword_intent_pages.py HELD BACK from this push
 
@@ -146,3 +146,20 @@
 - The test file asserts the held-back sitemap lastmods (2026-12-04 group), so it stays local too — the remote test and remote sitemap still agree at 2026-12-03, and the local test and local sitemap agree at 2026-12-04. No inconsistency on either side.
 - Held-back items ride with the next push once the other side's prohibited batch lands. Local state is unchanged: sitemap lastmods 2026-12-04 for price/transit-time/china-to-thailand, llms-full.txt synced, unittest 75/75 locally.
 - Status: PUSHED 2026-12-04 (this push).
+
+## 2026-12-05 — Small fixes + new cosmetics page (zh/en/th)
+
+- Scope: thailand-to-china-transit-time.html (+ .md, llms-full.txt), index.html, privacy.html, terms.html,
+  NEW thailand-cosmetics-to-china.html + -en.html + -thai.html (+ .md mirrors), sitemap.xml, llms.txt,
+  llms-full.txt, tests/test_keyword_intent_pages.py. Jack picked "小活加美妆页一起做" 2026-12-05 00:19.
+- What changed: (1) transit-time page gains the literal FAQ "空运和陆运应该如何选择？" (visible + FAQPage JSON-LD,
+  identical text; answer reuses only the existing air-vs-land table substance: air 5–7 days, land 10–15 days);
+  displayed update date 2026-12-03 → 2026-12-05. (2) Homepage gains a 热门品类 link row under the cargo grid:
+  佛牌佛像寄中国 / 电子产品寄中国 / 泰国寄中国清关说明. (3) privacy.html + terms.html gain hreflang
+  self-references (zh-Hans + x-default); no translated versions exist. (4) New cosmetics hub page in 3 languages:
+  hero + direct answer + what-to-check + 3 shipping-priority cards + 3 how-to-start steps + 4 FAQs; content only
+  from verified site facts (liquids rule, perfume = flammable liquid not accepted by air, per-item review);
+  price links to thailand-to-china-price.html — the 250–400 reference range is NOT restated (still undecided);
+  no new numbers, no city names, no phone/WeChat text. Sitemap 97 → 100 URLs; lastmod 2026-12-05 for the
+  transit-time page, homepage, privacy, terms and the 3 new pages. Test count updated 97 → 100.
+- Status: IMPLEMENTED locally 2026-12-05, NOT PUSHED — awaiting Jack's approval.

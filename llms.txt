@@ -87,6 +87,9 @@
 - Thailand medicine shipping consultation (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-en.html
 - Electronics shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
 - Thai electronics shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china-en.html
+- Cosmetics / beauty products shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china.html
+- Thai cosmetics shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-en.html
+- Thailand cosmetics shipping to China (Thai language, ส่งเครื่องสำอางจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-thai.html
 
 - Thailand domestic moving (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-en.html
 - Thailand domestic moving (Thai language, ย้ายบ้านภายในประเทศไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-thai.html
