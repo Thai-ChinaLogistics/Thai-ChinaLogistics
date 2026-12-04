@@ -16,7 +16,7 @@ What cannot be shipped from Thailand to China are dangerous and prohibited goods
 
 ## Why an item cannot be shipped: check three rules first
 
-Whether an item can be shipped must pass three checks. First, Thai customs category controls. Thai customs divides controlled goods into prohibited and restricted imports and exports; restricted items need written permission from the relevant authority before clearance. Food, medicine, cosmetics and dietary supplements are regulated by the Thai Food and Drug Administration (Thai FDA); Buddha images, art and cultural relics by the Fine Arts Department; endangered animals, plants and their products are controlled under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), and export requires an endangered-species export permit. Second, China customs entry rules. Personal items for personal use are handled in reasonable quantities; resident travelers' overseas personal items have a duty-free allowance of about RMB 5,000, with the excess taxed as personal postal articles; antique rosewood furniture from before 1949 is prohibited from entering China; declared values must be filled in truthfully. Third, carrier dangerous-goods rules. Items with lithium batteries, flammable liquids and similar goods are managed as air and land dangerous goods — unrelated to customs lists, but equally unable to be loaded. For categories you are unsure about, send photos and details for confirmation first — do not ship first. Final rules follow the carrier and the latest customs regulations.
+Whether an item can be shipped must pass three checks. First, Thai customs category controls. Thai customs divides controlled goods into prohibited and restricted imports and exports; restricted items need written permission from the relevant authority before clearance. Food, medicine, cosmetics and dietary supplements are regulated by the Thai Food and Drug Administration (Thai FDA); art and cultural relics by the Fine Arts Department; endangered animals, plants and their products are controlled under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), and export requires an endangered-species export permit. Second, China customs entry rules. Personal items for personal use are handled in reasonable quantities; resident travelers' overseas personal items have a duty-free allowance of about RMB 5,000, with the excess taxed as personal postal articles; antique rosewood furniture from before 1949 is prohibited from entering China; declared values must be filled in truthfully. Third, carrier dangerous-goods rules. Items with lithium batteries, flammable liquids and similar goods are managed as air and land dangerous goods — unrelated to customs lists, but equally unable to be loaded. For categories you are unsure about, send photos and details for confirmation first — do not ship first. Final rules follow the carrier and the latest customs regulations.
 
 ## Generally shippable list
 
@@ -54,7 +54,7 @@ Whether an item can be shipped must pass three checks. First, Thai customs categ
 | Weapons and ammunition | Firearms, ammunition and controlled blades | Never accepted |
 | Counterfeit brand goods | Counterfeit trademarks and pirated goods | Involves infringement — not accepted |
 | Endangered animals, plants and their products | Ivory, red sandalwood, black rosewood and other endangered wood products | Controlled under CITES; export requires an endangered-species export permit |
-| Cultural relics and antiques | Antique rosewood furniture from before 1949 and controlled cultural relics | Antique rosewood furniture from before 1949 is prohibited from entering China; Buddha images, art and cultural relics need Fine Arts Department permission |
+| Cultural relics and antiques | Antique rosewood furniture from before 1949 and controlled cultural relics | Antique rosewood furniture from before 1949 is prohibited from entering China; art and cultural relics need Fine Arts Department permission |
 | Obscene items and items harming public interests | Obscene publications and items endangering national security or public interests | Never accepted |
 | Live animals | Live animals (pets use dedicated pet transport, not ordinary express shipping) | Not accepted by the carrier |
 | Cash and negotiable instruments | Cash, cheques and securities | Not accepted — please use formal financial channels |
@@ -75,10 +75,6 @@ Food is a review-required category; the exact product name, ingredients, shelf l
 
 Liquids, powders, creams and sprays are review-required categories, reviewed case by case by ingredients, form, packaging and quantity. Share product photos, ingredients and packaging details first and ship only after review — do not send them directly.
 
-### Can battery-powered electronics be shipped to China?
-
-Battery products and batteries are review-required categories; battery type, quantity, value and packaging are reviewed. Phones, computers, tablets and similar devices must be reviewed before shipping — the review result decides.
-
 ### Can medicine and health supplements be shipped to China?
 
 Medicine and health supplements are regulated sensitive categories that can only be reviewed case by case — no specific medicine is guaranteed shippable. Share the medicine name, ingredients, packaging and quantity, and customer service will confirm based on the actual situation.
@@ -86,10 +82,6 @@ Medicine and health supplements are regulated sensitive categories that can only
 ### What should I do if I am not sure whether my item can be shipped?
 
 Do not send it yet. Share cargo photos, product name, ingredients, quantity, packaging, pickup address in Thailand and destination in China; ship only after review confirms a shippable route and plan. Asking first is easier than having a parcel returned after shipping.
-
-### Can amulets and Buddha images be shipped to China?
-
-Amulets and Buddhist items can be discussed for shipping to China, depending on material, size and value; Buddha images and art with cultural-relic status need Fine Arts Department permission, confirmed in advance. Share photos and details for review first — do not send them directly.
 
 ### Can bird's nest be shipped to China?
 
