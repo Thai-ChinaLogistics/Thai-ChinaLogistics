@@ -28,7 +28,8 @@ class PublicTrustClaimsTests(unittest.TestCase):
         ):
             self.assertNotIn(marker, self.home)
         self.assertIn("当前暂不公开未经核验的客户评分和评价", self.home)
-        self.assertEqual(self.home_text.count("reviews: []"), 3)
+        # One empty reviews array per language dict (zh/en/th/ru); empty = no fabricated reviews.
+        self.assertEqual(self.home_text.count("reviews: []"), 4)
 
     def test_fixed_transit_promises_removed_across_three_languages(self):
         for marker in (

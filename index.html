@@ -5192,12 +5192,15 @@ footer h4,
       word-break: normal !important;
     }
 
-    html[data-lang="en"] .hero-title {
+    html[data-lang="en"] .hero-title,
+    html[data-lang="ru"] .hero-title {
       max-width: min(100%, 760px) !important;
     }
 
     html[data-lang="en"] .hero-title .title-main,
-    html[data-lang="en"] .hero-title .title-sub {
+    html[data-lang="en"] .hero-title .title-sub,
+    html[data-lang="ru"] .hero-title .title-main,
+    html[data-lang="ru"] .hero-title .title-sub {
       font-size: clamp(38px, 4.45vw, 66px) !important;
       line-height: 1.08 !important;
       letter-spacing: -1.8px !important;
@@ -5218,7 +5221,9 @@ footer h4,
 
     @media (max-width: 1180px) {
       html[data-lang="en"] .hero-title .title-main,
-      html[data-lang="en"] .hero-title .title-sub {
+      html[data-lang="en"] .hero-title .title-sub,
+      html[data-lang="ru"] .hero-title .title-main,
+      html[data-lang="ru"] .hero-title .title-sub {
         font-size: clamp(34px, 4.3vw, 56px) !important;
         letter-spacing: -1.4px !important;
       }
@@ -5231,7 +5236,9 @@ footer h4,
       html[data-lang="en"] .hero-title .title-main,
       html[data-lang="en"] .hero-title .title-sub,
       html[data-lang="th"] .hero-title .title-main,
-      html[data-lang="th"] .hero-title .title-sub {
+      html[data-lang="th"] .hero-title .title-sub,
+      html[data-lang="ru"] .hero-title .title-main,
+      html[data-lang="ru"] .hero-title .title-sub {
         font-size: clamp(30px, 7vw, 48px) !important;
         line-height: 1.12 !important;
         letter-spacing: -1px !important;
@@ -5244,7 +5251,9 @@ footer h4,
       html[data-lang="th"] .hero-title .title-main,
       html[data-lang="th"] .hero-title .title-sub,
       html[data-lang="zh"] .hero-title .title-main,
-      html[data-lang="zh"] .hero-title .title-sub {
+      html[data-lang="zh"] .hero-title .title-sub,
+      html[data-lang="ru"] .hero-title .title-main,
+      html[data-lang="ru"] .hero-title .title-sub {
         font-size: clamp(28px, 10vw, 40px) !important;
         line-height: 1.14 !important;
         letter-spacing: -.7px !important;
@@ -8002,6 +8011,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <button aria-label="English" class="lang-btn" data-lang="en" onclick="switchLanguage('en')" title="English" type="button">
 <img alt="English" src="https://flagcdn.com/w40/gb.png"/>
 </button>
+<button aria-label="Русский" class="lang-btn" data-lang="ru" onclick="switchLanguage('ru')" title="Русский" type="button">RU</button>
 </div>
 <div class="mobile-toggle" onclick="toggleMenu()">☰</div>
 </div>
@@ -8164,7 +8174,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <div class="feature-card">
 <div class="icon">🚚</div>
 <h3>泰国本地上门取件</h3>
-<p>曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等泰国主要城市，覆盖全泰多数地区，具体地址确认，均可安排上门取件，酒店、公寓、别墅、商场、仓库均可预约。</p>
+<p>泰中物流覆盖曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等泰国主要城市，覆盖全泰多数地区，具体地址确认，均可安排上门取件，酒店、公寓、别墅、商场、仓库均可预约。</p>
 </div>
 <div class="feature-card">
 <div class="icon">🛃</div>
@@ -8808,6 +8818,17 @@ html[data-lang="th"] #cargo .cargo-card{
           landLines: ['ส่งทางบก', '10-15 วัน · ยืนยันก่อนส่ง'],
           airDesc: 'เหมาะกับของเร่งด่วน เติมสต็อก สัมภาระนักท่องเที่ยว และสินค้ามูลค่าสูง',
           landDesc: 'เหมาะกับของใหญ่ ส่งเป็นล็อต งานระยะยาว และการขนส่งแบบประหยัด'
+        },
+        ru: {
+          panelLabel: 'Авиа + наземная доставка',
+          panelTitle: 'Варианты авиа- и наземной доставки',
+          panelDesc: 'Выберите подходящий маршрут по срокам, объёму груза и бюджету.',
+          airBadge: 'Быстрый вариант',
+          landBadge: 'Экономный маршрут',
+          airLines: ['Авиадоставка', 'Сроки подтверждаются'],
+          landLines: ['Наземная доставка', '10–15 дней · подтверждается'],
+          airDesc: 'Подходит для срочных отправок, пополнения запасов, багажа туристов и ценных грузов.',
+          landDesc: 'Подходит для крупногабаритных грузов, партий, долгосрочного сотрудничества и экономичной доставки.'
         }
       };
       lang = copy[lang] ? lang : 'zh';
@@ -10770,6 +10791,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
         title: ['ส่งไทยไปจีน', 'ส่งจีนมาไทยสองทาง'],
         desc: 'เราเชี่ยวชาญด้านโลจิสติกส์สองทางระหว่างไทยและจีน ครอบคลุมการขนส่งทางอากาศและทางบก โดยบริการขนส่งทางทะเลยังไม่เปิด พร้อมบริการรับพัสดุถึงที่ในเมืองหลักของไทย และให้คำปรึกษาเส้นทางตามเมือง ประเภทสินค้า เวลา และงบประมาณ',
         buttons: ['ขอใบเสนอราคา', 'ดูบริการ']
+      },
+      ru: {
+        eyebrow: 'Двусторонняя логистика Таиланд ↔ Китай «от двери до двери»',
+        title: ['Доставка из Таиланда в Китай', 'Двусторонняя логистика из Китая в Таиланд'],
+        desc: 'Специализируемся на двусторонней трансграничной логистике между Таиландом и Китаем: сейчас работаем авиа- и наземной доставкой. Забор груза на дом в основных городах Таиланда; маршрут подбираем по городу, типу груза, срокам и бюджету.',
+        buttons: ['Получить расчёт', 'Смотреть услуги']
       }
     },
     {
@@ -10794,6 +10821,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
         title: ['รับของถึงที่ในไทย', 'โรงแรม · ธุระ · แพ็กของ · ส่งไปจีน'],
         desc: 'นัดรับของจากโรงแรม คอนโด หรือที่อยู่ในไทยได้ พร้อมช่วยงานธุระ แพ็กของเบื้องต้น และเลือกเส้นทางขนส่งไปจีนตามประเภทสินค้า',
         buttons: ['นัดรับของ', 'ดูบริการรับของ']
+      },
+      ru: {
+        eyebrow: 'Забор груза на дом в Бангкоке, на Пхукете, в Чиангмае и других городах',
+        title: ['Забор груза на дом в Таиланде', 'Забор из отеля · поручения · упаковка'],
+        desc: 'Не нужно ехать в пункт приёма: заберём груз из отеля, квартиры или по адресу в Таиланде, поможем с поручениями и базовой упаковкой, а затем подберём подходящий маршрут отправки в Китай.',
+        buttons: ['Заказать забор груза', 'Смотреть услуги забора']
       }
     },
     {
@@ -10818,6 +10851,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
         title: ['ไม่ใช่แค่พัสดุทั่วไป', 'ของพิเศษจากไทยก็ส่งได้'],
         desc: 'ช่วยดูวิธีแพ็ก ข้อจำกัด และเส้นทางที่เหมาะสำหรับต้นไม้ พระเครื่อง เอกสาร ของสะสม และของย้ายบ้าน เพื่อให้ส่งของได้มั่นใจขึ้น',
         buttons: ['ดูประเภทของที่ส่งได้', 'ปรึกษาของพิเศษ']
+      },
+      ru: {
+        eyebrow: 'Растения · Амулеты · Документы · Коллекции · Переезд',
+        title: ['Не только обычные посылки', 'Особые товары из Таиланда тоже можно отправить'],
+        desc: 'Для растений, амулетов, документов, коллекций и вещей для переезда поможем проверить упаковку, ограничения и подходящий маршрут, чтобы отправка прошла без лишних забот.',
+        buttons: ['Смотреть типы грузов', 'Спросить об особых товарах']
       }
     },
     {
@@ -10842,6 +10881,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
         title: ['จัดซื้อและรวมพัสดุในไทย', 'ตั้งแต่ซื้อจนถึงส่งข้ามประเทศ'],
         desc: 'เหมาะสำหรับการจัดซื้อสินค้าไทย รวมหลายพัสดุ แพ็กคำสั่งซื้ออีคอมเมิร์ซ และส่งข้ามประเทศอย่างเป็นระบบ',
         buttons: ['ดูบริการรวมพัสดุ', 'ปรึกษาโลจิสติกส์อีคอมเมิร์ซ']
+      },
+      ru: {
+        eyebrow: 'Закупки в Таиланде · Консолидация · Логистика для e-commerce',
+        title: ['Закупки и консолидация в Таиланде', 'Логистика для e-commerce — всё в одном месте'],
+        desc: 'Подходит для закупки товаров в Таиланде, объединения нескольких посылок, упаковки заказов e-commerce и трансграничной отправки: от помощи с закупкой до отгрузки со склада — весь процесс понятен.',
+        buttons: ['Смотреть консолидацию', 'Спросить о логистике e-commerce']
       }
     },
     {
@@ -10866,6 +10911,12 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
         title: ['บริการหลายรูปแบบ', 'ส่งไทยจีนครบในที่เดียว'],
         desc: 'รองรับรับของจากโรงแรม ช่วยทำธุระ จัดซื้อ เอกสาร ของสะสม พระเครื่อง ต้นไม้ และของย้ายบ้าน โดยตรวจสอบตามประเภทสินค้าก่อนจัดส่ง',
         buttons: ['ปรึกษาแผนจัดส่ง', 'ดูประเภทสินค้า']
+      },
+      ru: {
+        eyebrow: 'Забор из отеля · Поручения · Закупки · Доставка разных категорий',
+        title: ['Разные сценарии обслуживания', 'Двусторонняя доставка Таиланд–Китай в одном месте'],
+        desc: 'Забор из отеля, поручения, закупки, экспресс-доставка документов, коллекции, амулеты, растения и переезд: маршрут подтверждаем заранее по типу груза.',
+        buttons: ['Спросить о плане доставки', 'Смотреть типы грузов']
       }
     }
   ];
