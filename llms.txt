@@ -27,6 +27,21 @@
 - China to Thailand: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
 - China to Thailand shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
 - China to Thailand shipping (Thai language, ส่งของจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
+- China to Thailand shipping cost (reference rate 15–25 CNY/kg): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
+- China to Thailand shipping cost (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
+- China to Thailand shipping cost (Thai language, ค่าขนส่งจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
+- China to Thailand transit time (air 2–3 days, land 5–7 days, sea 15–20 days): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
+- China to Thailand transit time (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
+- China to Thailand transit time (Thai language, ระยะเวลาขนส่งจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
+- China to Thailand prohibited items and review: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
+- China to Thailand prohibited items (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
+- China to Thailand prohibited items (Thai language, สินค้าต้องห้ามจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
+- China to Thailand customs clearance: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
+- China to Thailand customs clearance (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
+- China to Thailand customs clearance (Thai language, พิธีการศุลกากรจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
+- China to Phuket shipping (Taobao consolidation, door-to-door delivery): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket.html
+- China to Phuket shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-en.html
+- China to Phuket shipping (Thai language, ส่งของจากจีนมาภูเก็ต): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-thai.html
 - China pets to Thailand shipping (Thai language, สัตว์เลี้ยงจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
 - China pets to Thailand shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html
 - Pets from Thailand to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china-en.html
