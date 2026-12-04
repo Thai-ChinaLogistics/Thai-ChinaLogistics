@@ -116,4 +116,33 @@
 - Mirrors synced: 7 个 .md 镜像（链接按镜像惯例写成纯文字）+ llms-full.txt 各页块（含 Updated: 2026-12-03）；llms.txt 不含所改句子，无需改动。sitemap.xml：6 页 lastmod → 2026-12-03（首页已是 2026-12-03），总数仍 97。
 - Small fix in the same batch: tests/test_keyword_intent_pages.py — sitemap lastmod 期望值按真实值更新（luggage/price/transit-time/prohibited 现为 2026-12-03；express/moving/bangkok/rayong/krabi/hua-hin 仍 2026-12-01；7 个泰文页仍 2026-11-30）。
 - Verification: 7 个改动页可见文字电话/微信均为 0（JSON-LD 与 tel:/wa.me 目标值按设计保留）；JSON-LD 7 页均解析通过；check_seo_static_metadata PASS；check_visible_internal_tokens PASS；check_inline_scripts PASS（10 scripts）；unittest 75/75 PASS。IndexNow 已在 2026-12-03 上午对首页+禁运页推过（HTTP 200），本次未重复推。GSC 手动提收录（约 10 个/天，枢纽页先）与 Bing 提交待推上线后做——提收录要抓新版页面，须在推送之后。
-- Status: READY TO PUSH (user approved the P0 batch 14:09; push approval pending).
+- Status: PUSHED 2026-12-03 ~15:13 (user approved "可以推" 15:12), GitHub commit 93edfd087f910fe050d15940da6b3d6da8878af6 on main, 18 files via snapshot push (sync record updated, 17 entries; local commit 444ac93). NOTE: sitemap.xml was NOT in the local pathspec commit — the other agent's staged sitemap is still in the index, untouched.
+
+## 2026-12-04 — Reverse route cross-links: China→Thailand page linked both ways with forward money pages
+
+- Scope: thailand-to-china-price.html, thailand-to-china-transit-time.html, china-to-thailand.html (+ .md mirrors, llms-full.txt, sitemap.xml, tests/test_keyword_intent_pages.py). User approved the reverse-route work 2026-12-04 12:44 ("反向的你也做上去吧").
+- What changed: price page direct answer + transit-time page direct answer each gained one sentence + link to china-to-thailand.html (reverse route: warehouse receiving, consolidation, door-to-door); china-to-thailand.html direct-answer block gained one sentence + links back to the forward price and transit-time pages (citing only on-site facts: air 5–7 days, land 10–15 days). No new prices/times invented: the reverse page still carries no concrete reverse transit times or per-kilo price — those need Jack's numbers (asked 2026-12-04).
+- Sitemap: lastmod 2026-12-04 for the 3 pages; count stays 97. Unit tests updated (new 2026-12-04 group).
+- llms-full.txt: price + reverse sentences synced; transit-time direct-answer sentence is not present in llms-full.txt, so no edit there (same as P0 precedent).
+- Status: READY TO PUSH (push approval separate, per pattern).
+
+## 2026-12-04 — Reverse transit times from Jack: air 2–3 days, land 5–7 days, sea 15–20 days
+
+- Scope: china-to-thailand.html (+ .md mirror, llms-full.txt). Jack gave the numbers by voice 2026-12-04 12:47 (land: he said "七天""五至七天" — taken as 5–7 days; sea 15–20 days stated for the reverse direction).
+- What changed: FAQ "中国到泰国要多久" now carries the three times (visible + FAQPage JSON-LD, identical); FAQ "空运、陆运怎么选" rewritten — the old "海运服务暂未开放" line is replaced (sea is now stated as available in reverse at 15–20 days for non-urgent bulk); same fix applied to the inline EN/TH answers in the same file; hero zh paragraph + direct-answer block + all 6 description surfaces (meta/og/twitter/WebPage/Service/TCL_SEO_PAGE_META) now carry the three times. No new price numbers: Jack asked whether the price can be written as a range instead of a specific number — yes (same as the forward 250–400 reference range); the reverse range values are still pending from him.
+- Sitemap/test: china-to-thailand.html already in the 2026-12-04 lastmod group from the cross-links batch; no change needed.
+- Status: READY TO PUSH (rides with the cross-links batch above; push approval still pending).
+
+## 2026-12-04 — Reverse reference price: 15–25 CNY/kg
+
+- Scope: china-to-thailand.html (+ .md mirror, llms-full.txt). Jack 2026-12-04 13:05: "价格就写十五元到二十五元吧" — written as 参考运费约 15–25 元/公斤（人民币，按计费重量）, reference-only, actual price per shipment — parallel to the forward 250–400 THB/kg rule. "元" read as CNY (reverse route priced from China; 15–25 THB/kg would not be realistic).
+- What changed: FAQ "中国寄泰国多少钱" now opens with the reference range (visible + FAQPage JSON-LD, identical); hero zh paragraph + direct-answer block + all 6 description surfaces carry it.
+- Sitemap/test: unchanged (china-to-thailand.html already in the 2026-12-04 lastmod group).
+- Status: READY TO PUSH (rides with the two 2026-12-04 entries above; push approval still pending).
+
+## 2026-12-04 — Push note: sitemap.xml, llms-full.txt, tests/test_keyword_intent_pages.py HELD BACK from this push
+
+- This push uploads 7 files only (price/transit-time/china-to-thailand .html + .md, seo-change-registry.md). Three files were held back because the shared working tree currently holds the other agent's in-progress prohibited-page work: llms-full.txt carries their 佛牌/电子产品 removals from the prohibited content, and sitemap.xml carries their prohibited zh+en lastmod bumps to 2026-12-04. Uploading those files now would publish their unfinished, unapproved changes.
+- The test file asserts the held-back sitemap lastmods (2026-12-04 group), so it stays local too — the remote test and remote sitemap still agree at 2026-12-03, and the local test and local sitemap agree at 2026-12-04. No inconsistency on either side.
+- Held-back items ride with the next push once the other side's prohibited batch lands. Local state is unchanged: sitemap lastmods 2026-12-04 for price/transit-time/china-to-thailand, llms-full.txt synced, unittest 75/75 locally.
+- Status: PUSHED 2026-12-04 (this push).
