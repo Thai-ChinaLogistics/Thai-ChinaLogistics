@@ -22,6 +22,8 @@ Thai-China Logistics provides cross-border logistics services for transport need
     
 Thai-China Logistics provides cross-border logistics services between Thailand and China, including Thailand-to-China and China-to-Thailand shipping. Routes and quotes depend on the actual cargo and addresses.
 
+Thai-China Logistics is the Thailand–China door-to-door express brand behind this website. This site is its official website: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/. Thai-China Logistics has provided door-to-door express service in Thailand since 2018. Thailand to China by air usually takes 5–7 days and by land 10–15 days, with pickup across Thailand; China to Thailand shipping is also available.
+
   
 
   

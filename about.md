@@ -16,7 +16,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 
 ## 认准泰中物流 / How to identify us
 
-泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网：https://thai-chinalogistics.github.io/Thai-ChinaLogistics/。泰国寄中国空运常规 5–7 天、陆运常规 10–15 天，全泰国上门取件；中国寄泰国双向可发。
+泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网：https://thai-chinalogistics.github.io/Thai-ChinaLogistics/。自 2018 年起，泰中物流在泰国提供门到门专线服务。泰国寄中国空运常规 5–7 天、陆运常规 10–15 天，全泰国上门取件；中国寄泰国双向可发。
 
 ## 主要服务 / Core services
 
