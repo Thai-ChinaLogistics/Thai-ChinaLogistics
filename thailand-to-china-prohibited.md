@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
 
-> Updated: 2026-12-03
+> Updated: 2026-12-04
 
 # 泰国寄中国什么不能寄？
 
@@ -138,7 +138,7 @@
 
 香水属于易燃液体，按危险品管理，空运不接。先提供品牌、成分、容量与包装审核，具体以审核结果为准；个人自用少量建议随身携带乘机。
 
-更新于 2026-12-03
+更新于 2026-12-04
 
 ## 发货前先确认货物与路线
 

@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-04
 
 # What Cannot Be Shipped from Thailand to China?
 

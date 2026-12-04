@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-04
 
 # สินค้าใดส่งจากไทยไปจีนไม่ได้?
 
