@@ -705,7 +705,7 @@ Pet Transport from China to Thailand ขนส่งสัตว์เลี้�
 
 # 淘宝寄泰国｜中国寄泰国物流｜集运与门到门｜泰中物流
 
-> 淘宝买东西寄泰国可安排中国仓库代收、集货合箱、空运/陆运与泰国末端派送；费用和线路按货物与地址逐票确认。提供商品链接、重量与地址，私信确认集运方案。
+> 淘宝买东西寄泰国可安排中国仓库代收、集货合箱、空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天与泰国末端派送；参考运费约 15–25 元/公斤（人民币，按计费重量），费用和线路按货物与地址逐票确认。提供商品链接、重量与地址，私信确认集运方案。
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
 
@@ -715,7 +715,7 @@ Pet Transport from China to Thailand ขนส่งสัตว์เลี้�
 
 Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย | ขนส่งจีนไทย
 
-从淘宝买东西寄泰国，可以先由中国仓库代收不同店铺的订单，再根据商品、数量、包装和泰国地址确认集运、合箱及配送方式；也可处理1688、其他网购、家具大件和商业货物。具体线路、费用与预计时效按货物资料和收货地址确认。 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address. สั่งของ Taobao มาไทยสามารถเริ่มจากการรับของเข้าคลังจีน รวมพัสดุจากหลายร้าน แล้วเลือกทางอากาศหรือทางบกตามความเหมาะสม รวมถึงสินค้าจาก 1688 ร้านค้าออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจ โดยยืนยันเส้นทาง ราคา และเวลาโดยประมาณจากสินค้าและที่อยู่ปลายทาง
+从淘宝买东西寄泰国，可以先由中国仓库代收不同店铺的订单，再根据商品、数量、包装和泰国地址确认集运、合箱及配送方式；也可处理1688、其他网购、家具大件和商业货物。具体线路、费用与预计时效按货物资料和收货地址确认。空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address. สั่งของ Taobao มาไทยสามารถเริ่มจากการรับของเข้าคลังจีน รวมพัสดุจากหลายร้าน แล้วเลือกทางอากาศหรือทางบกตามความเหมาะสม รวมถึงสินค้าจาก 1688 ร้านค้าออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจ โดยยืนยันเส้นทาง ราคา และเวลาโดยประมาณจากสินค้าและที่อยู่ปลายทาง
 
 ## 中国特产、零食和伴手礼怎么寄泰国
 
@@ -779,7 +779,7 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ### 中国到泰国空运、陆运怎么选？
 
-通常根据货物属性、重量体积、预算和时效综合判断。急件更偏向空运，大件或批量货可比较陆运及其他可行方案，海运服务暂未开放。
+通常根据货物属性、重量体积、预算和时效综合判断。急件更偏向空运，大件或批量货可比较陆运；不赶时间的大宗货物可比较海运，常规 15–20 天。
 
 ### 可以做中国寄泰国门到门吗？
 
@@ -791,11 +791,11 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ### 中国寄泰国多少钱？一公斤多少钱、怎么收费？
 
-没有统一固定单价。费用通常由实际重量与体积重量、货物类型、中国起运地、泰国目的地、运输方式、是否需要仓库代收/合箱/包装/末端派送等共同决定。提供重量、尺寸、货物照片和泰国地址后才能做更准确报价。
+参考运费约 15–25 元/公斤（人民币，按计费重量），实际价格按货物逐票确认。费用通常由实际重量与体积重量、货物类型、中国起运地、泰国目的地、运输方式、是否需要仓库代收/合箱/包装/末端派送等共同决定。提供重量、尺寸、货物照片和泰国地址后才能做更准确报价。
 
 ### 中国到泰国要多久、一般几天？
 
-空运、陆运的预计时效不同，也会受起运地、货物审核、清关、节假日和泰国目的地影响；发货前按当期可用线路确认预计时间。
+空运常规 2–3 天，陆运常规 5–7 天，海运常规 15–20 天；具体以起运地、货物审核、清关、节假日和泰国目的地为准，发货前按当期可用线路确认预计时间。
 
 ### 中国到泰国双清、DDP、DDU是什么意思？可以做吗？
 
@@ -841,7 +841,7 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ## 直接答案：淘宝、1688 和中国货物寄泰国怎么选
 
-先提供中国起运城市、仓库或供应商地址、货物照片、数量、重量、尺寸和泰国收货地址，再确认代收、合箱、空运、陆运或门到门方案。实际价格和时效以货物审核、包装、清关和末端派送条件为准。
+先提供中国起运城市、仓库或供应商地址、货物照片、数量、重量、尺寸和泰国收货地址，再确认代收、合箱、空运、陆运或门到门方案。实际价格和时效以货物审核、包装、清关和末端派送条件为准。空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。泰国寄中国方向：空运常规时效 5–7 天、陆运常规时效 10–15 天，参考运费见泰国寄中国运费说明，时效见泰国寄中国时效说明。
 
 ### 仓库代收与合箱
 
@@ -2882,7 +2882,7 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 
 # 泰国寄中国多少钱？
 
-泰国寄中国参考运费约 250–400 泰铢/公斤（按计费重量）。空运常规时效 5–7 天，陆运常规时效 10–15 天，全泰国上门取件。实际价格需要按计费重量、货物属性、取件城市、中国目的地、运输方式、包装和末端派送综合核算。提供货物照片、重量、尺寸和地址后，才能确认适用的方案与报价。
+泰国寄中国参考运费约 250–400 泰铢/公斤（按计费重量）。空运常规时效 5–7 天，陆运常规时效 10–15 天，全泰国上门取件。实际价格需要按计费重量、货物属性、取件城市、中国目的地、运输方式、包装和末端派送综合核算。提供货物照片、重量、尺寸和地址后，才能确认适用的方案与报价。反向（中国寄泰国）走仓库代收、集运合箱与门到门，见中国寄泰国物流。
 
 ## 直接答案：泰国寄中国多少钱？
 
@@ -2995,7 +2995,7 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 
 ## 为什么这件东西不能寄：先看三条规则
 
-同一件物品能不能寄，要按三条线各过一遍。第一，泰国海关的品类管制。泰国海关把管制品分为禁止进出口与限制进出口两类，限制类须取得主管部门书面许可后方可通关。食品、药品、化妆品、膳食补充剂归泰国食品药品管理局（อย. / Thai FDA）管理；佛像、艺术品、文物归泰国艺术厅（กรมศิลปากร）管理；濒危动植物及其制品受《濒危野生动植物种国际贸易公约》（CITES）管制，出口须濒危物种允许出口证明。第二，中国海关的入境规则。个人自用物品按合理数量处理，居民旅客境外自用物品免税额约 5000 元人民币，超出部分按行邮税处理；1949 年前的古董红木家具禁止入境中国；申报价值须如实填写。第三，承运环节的危险品规则。含锂电池、易燃液体等物品按航空与陆运危险品管理，与海关目录无关，但同样装不进货舱。拿不准的品类先发照片与资料确认，不要先寄出，具体以承运方与海关最新规定为准。
+同一件物品能不能寄，要按三条线各过一遍。第一，泰国海关的品类管制。泰国海关把管制品分为禁止进出口与限制进出口两类，限制类须取得主管部门书面许可后方可通关。食品、药品、化妆品、膳食补充剂归泰国食品药品管理局（อย. / Thai FDA）管理；艺术品、文物归泰国艺术厅（กรมศิลปากร）管理；濒危动植物及其制品受《濒危野生动植物种国际贸易公约》（CITES）管制，出口须濒危物种允许出口证明。第二，中国海关的入境规则。个人自用物品按合理数量处理，居民旅客境外自用物品免税额约 5000 元人民币，超出部分按行邮税处理；1949 年前的古董红木家具禁止入境中国；申报价值须如实填写。第三，承运环节的危险品规则。含锂电池、易燃液体等物品按航空与陆运危险品管理，与海关目录无关，但同样装不进货舱。拿不准的品类先发照片与资料确认，不要先寄出，具体以承运方与海关最新规定为准。
 
 ## 一般可寄清单
 
@@ -3057,7 +3057,7 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 
 象牙、珊瑚、贝壳、玳瑁制品 | 象牙、珊瑚、贝壳、玳瑁、海龟壳制品 | 受 CITES 管制，一律不接收
 
-文物与古董 | 1949 年前的古董红木家具、受管制文物 | 1949 年前的古董红木家具禁止入境中国；佛像、艺术品、文物须泰国艺术厅许可
+文物与古董 | 1949 年前的古董红木家具、受管制文物 | 1949 年前的古董红木家具禁止入境中国；艺术品、文物须泰国艺术厅许可
 
 淫秽物品与危害公共利益的物品 | 淫秽出版物、危害国家安全与公共利益的物品 | 一律不接收
 
@@ -3081,10 +3081,6 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 
 液体、粉末、膏体与喷雾属于需审核品类，要按成分、形态、包装与数量逐票审核。先提供产品照片、成分与包装信息，审核后再发货，不要直接寄出。
 
-### 带电池的电子产品可以寄中国吗？
-
-带电产品与电池属于需审核品类，要看电池类型、数量、价值与包装。手机、电脑、平板等设备发货前必须审核，具体以审核结果为准。
-
 ### 药品、保健品可以寄中国吗？
 
 药品与保健品属于监管敏感品类，只能逐票审核、个案确认，不承诺具体药品可寄。提供药品名称、成分、包装与数量后，由客服按实际情况确认。
@@ -3092,10 +3088,6 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 ### 不确定自己的东西能不能寄，怎么办？
 
 先不要寄出。把货物照片、品名、成分、数量、包装、泰国取件地址与中国目的地发来，审核确认可寄线路与方案后再发货。拿不准就先问，比寄出后被退回更省事。
-
-### 佛牌佛像可以寄中国吗？
-
-佛牌与佛教用品可以咨询寄中国，看材质、尺寸、价值；有文物属性的佛像、艺术品须泰国艺术厅许可，须提前确认。先提供照片与资料审核，不要直接寄出。
 
 ### 燕窝可以寄中国吗？
 
@@ -4818,7 +4810,7 @@ What cannot be shipped from Thailand to China are dangerous and prohibited goods
 
 ## Why an item cannot be shipped: check three rules first
 
-Whether an item can be shipped must pass three checks. First, Thai customs category controls. Thai customs divides controlled goods into prohibited and restricted imports and exports; restricted items need written permission from the relevant authority before clearance. Food, medicine, cosmetics and dietary supplements are regulated by the Thai Food and Drug Administration (Thai FDA); Buddha images, art and cultural relics by the Fine Arts Department; endangered animals, plants and their products are controlled under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), and export requires an endangered-species export permit. Second, China customs entry rules. Personal items for personal use are handled in reasonable quantities; resident travelers' overseas personal items have a duty-free allowance of about RMB 5,000, with the excess taxed as personal postal articles; antique rosewood furniture from before 1949 is prohibited from entering China; declared values must be filled in truthfully. Third, carrier dangerous-goods rules. Items with lithium batteries, flammable liquids and similar goods are managed as air and land dangerous goods — unrelated to customs lists, but equally unable to be loaded. For categories you are unsure about, send photos and details for confirmation first — do not ship first. Final rules follow the carrier and the latest customs regulations.
+Whether an item can be shipped must pass three checks. First, Thai customs category controls. Thai customs divides controlled goods into prohibited and restricted imports and exports; restricted items need written permission from the relevant authority before clearance. Food, medicine, cosmetics and dietary supplements are regulated by the Thai Food and Drug Administration (Thai FDA); art and cultural relics by the Fine Arts Department; endangered animals, plants and their products are controlled under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), and export requires an endangered-species export permit. Second, China customs entry rules. Personal items for personal use are handled in reasonable quantities; resident travelers' overseas personal items have a duty-free allowance of about RMB 5,000, with the excess taxed as personal postal articles; antique rosewood furniture from before 1949 is prohibited from entering China; declared values must be filled in truthfully. Third, carrier dangerous-goods rules. Items with lithium batteries, flammable liquids and similar goods are managed as air and land dangerous goods — unrelated to customs lists, but equally unable to be loaded. For categories you are unsure about, send photos and details for confirmation first — do not ship first. Final rules follow the carrier and the latest customs regulations.
 
 ## Generally shippable list
 
@@ -4856,7 +4848,7 @@ Whether an item can be shipped must pass three checks. First, Thai customs categ
 | Weapons and ammunition | Firearms, ammunition and controlled blades | Never accepted |
 | Counterfeit brand goods | Counterfeit trademarks and pirated goods | Involves infringement — not accepted |
 | Endangered animals, plants and their products | Ivory, red sandalwood, black rosewood and other endangered wood products | Controlled under CITES; export requires an endangered-species export permit |
-| Cultural relics and antiques | Antique rosewood furniture from before 1949 and controlled cultural relics | Antique rosewood furniture from before 1949 is prohibited from entering China; Buddha images, art and cultural relics need Fine Arts Department permission |
+| Cultural relics and antiques | Antique rosewood furniture from before 1949 and controlled cultural relics | Antique rosewood furniture from before 1949 is prohibited from entering China; art and cultural relics need Fine Arts Department permission |
 | Obscene items and items harming public interests | Obscene publications and items endangering national security or public interests | Never accepted |
 | Live animals | Live animals (pets use dedicated pet transport, not ordinary express shipping) | Not accepted by the carrier |
 | Cash and negotiable instruments | Cash, cheques and securities | Not accepted — please use formal financial channels |
@@ -4877,10 +4869,6 @@ Food is a review-required category; the exact product name, ingredients, shelf l
 
 Liquids, powders, creams and sprays are review-required categories, reviewed case by case by ingredients, form, packaging and quantity. Share product photos, ingredients and packaging details first and ship only after review — do not send them directly.
 
-### Can battery-powered electronics be shipped to China?
-
-Battery products and batteries are review-required categories; battery type, quantity, value and packaging are reviewed. Phones, computers, tablets and similar devices must be reviewed before shipping — the review result decides.
-
 ### Can medicine and health supplements be shipped to China?
 
 Medicine and health supplements are regulated sensitive categories that can only be reviewed case by case — no specific medicine is guaranteed shippable. Share the medicine name, ingredients, packaging and quantity, and customer service will confirm based on the actual situation.
@@ -4888,10 +4876,6 @@ Medicine and health supplements are regulated sensitive categories that can only
 ### What should I do if I am not sure whether my item can be shipped?
 
 Do not send it yet. Share cargo photos, product name, ingredients, quantity, packaging, pickup address in Thailand and destination in China; ship only after review confirms a shippable route and plan. Asking first is easier than having a parcel returned after shipping.
-
-### Can amulets and Buddha images be shipped to China?
-
-Amulets and Buddhist items can be discussed for shipping to China, depending on material, size and value; Buddha images and art with cultural-relic status need Fine Arts Department permission, confirmed in advance. Share photos and details for review first — do not send them directly.
 
 ### Can bird's nest be shipped to China?
 
@@ -7350,7 +7334,7 @@ Thai-China Logistics ให้บริการรับของถึงท�
 
 ## ทำไมสิ่งของชิ้นนี้ส่งไม่ได้: ดูสามกฎก่อน
 
-สิ่งของชิ้นเดียวกันจะส่งได้หรือไม่ ต้องพิจารณาตามสามแนวทาง อย่างแรก การควบคุมประเภทสินค้าของศุลกากรไทย ศุลกากรไทยแบ่งสินค้าควบคุมเป็นสินค้าห้ามนำเข้าหรือส่งออกกับสินค้าจำกัดการนำเข้าหรือส่งออก สินค้าจำกัดต้องได้รับอนุญาตเป็นลายลักษณ์อักษรจากหน่วยงานที่เกี่ยวข้องก่อนจึงจะผ่านศุลกากรได้ อาหาร ยา เครื่องสำอาง และผลิตภัณฑ์เสริมอาหารอยู่ภายใต้การดูแลของสำนักงานคณะกรรมการอาหารและยา (อย. / Thai FDA) พระพุทธรูป งานศิลปะ และวัตถุโบราณอยู่ภายใต้การดูแลของกรมศิลปากร (กรมศิลปากร) สัตว์และพืชที่ใกล้สูญพันธุ์พร้อมผลิตภัณฑ์อยู่ภายใต้การควบคุมของอนุสัญญาว่าด้วยการค้าระหว่างประเทศซึ่งชนิดสัตว์ป่าและพืชป่าที่ใกล้สูญพันธุ์ (CITES) การส่งออกต้องมีใบอนุญาตส่งออกชนิดพันธุ์ที่ใกล้สูญพันธุ์ อย่างที่สอง กฎการนำเข้าของศุลกากรจีน ของใช้ส่วนตัวจัดการตามปริมาณที่เหมาะสม ผู้เดินทางที่พำนักในประเทศนำของใช้ส่วนตัวจากต่างประเทศเข้ามาได้รับยกเว้นภาษีประมาณ 5,000 หยวน ส่วนที่เกินจะเสียภาษีอากรตามอัตราสิ่งของทางไปรษณีย์ เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 ห้ามนำเข้าจีน มูลค่าสำแดงต้องกรอกตามจริง อย่างที่สาม กฎสินค้าอันตรายในขั้นตอนขนส่ง สิ่งของที่มีแบตเตอรี่ลิเธียม ของเหลวไวไฟ และอื่น ๆ จัดการตามกฎสินค้าอันตรายทางอากาศและทางบก ไม่เกี่ยวกับรายการของศุลกากร แต่ก็ไม่สามารถบรรทุกขึ้นเครื่องได้เช่นกัน หากไม่แน่ใจเกี่ยวกับประเภทสินค้า ให้ส่งรูปและข้อมูลมายืนยันก่อน อย่าส่งออกไปก่อน ทั้งนี้ขึ้นอยู่กับข้อกำหนดล่าสุดของผู้ขนส่งและศุลกากร
+สิ่งของชิ้นเดียวกันจะส่งได้หรือไม่ ต้องพิจารณาตามสามแนวทาง อย่างแรก การควบคุมประเภทสินค้าของศุลกากรไทย ศุลกากรไทยแบ่งสินค้าควบคุมเป็นสินค้าห้ามนำเข้าหรือส่งออกกับสินค้าจำกัดการนำเข้าหรือส่งออก สินค้าจำกัดต้องได้รับอนุญาตเป็นลายลักษณ์อักษรจากหน่วยงานที่เกี่ยวข้องก่อนจึงจะผ่านศุลกากรได้ อาหาร ยา เครื่องสำอาง และผลิตภัณฑ์เสริมอาหารอยู่ภายใต้การดูแลของสำนักงานคณะกรรมการอาหารและยา (อย. / Thai FDA) งานศิลปะ และวัตถุโบราณอยู่ภายใต้การดูแลของกรมศิลปากร (กรมศิลปากร) สัตว์และพืชที่ใกล้สูญพันธุ์พร้อมผลิตภัณฑ์อยู่ภายใต้การควบคุมของอนุสัญญาว่าด้วยการค้าระหว่างประเทศซึ่งชนิดสัตว์ป่าและพืชป่าที่ใกล้สูญพันธุ์ (CITES) การส่งออกต้องมีใบอนุญาตส่งออกชนิดพันธุ์ที่ใกล้สูญพันธุ์ อย่างที่สอง กฎการนำเข้าของศุลกากรจีน ของใช้ส่วนตัวจัดการตามปริมาณที่เหมาะสม ผู้เดินทางที่พำนักในประเทศนำของใช้ส่วนตัวจากต่างประเทศเข้ามาได้รับยกเว้นภาษีประมาณ 5,000 หยวน ส่วนที่เกินจะเสียภาษีอากรตามอัตราสิ่งของทางไปรษณีย์ เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 ห้ามนำเข้าจีน มูลค่าสำแดงต้องกรอกตามจริง อย่างที่สาม กฎสินค้าอันตรายในขั้นตอนขนส่ง สิ่งของที่มีแบตเตอรี่ลิเธียม ของเหลวไวไฟ และอื่น ๆ จัดการตามกฎสินค้าอันตรายทางอากาศและทางบก ไม่เกี่ยวกับรายการของศุลกากร แต่ก็ไม่สามารถบรรทุกขึ้นเครื่องได้เช่นกัน หากไม่แน่ใจเกี่ยวกับประเภทสินค้า ให้ส่งรูปและข้อมูลมายืนยันก่อน อย่าส่งออกไปก่อน ทั้งนี้ขึ้นอยู่กับข้อกำหนดล่าสุดของผู้ขนส่งและศุลกากร
 
 ## รายการสินค้าที่โดยทั่วไปส่งได้
 
@@ -7388,7 +7372,7 @@ Thai-China Logistics ให้บริการรับของถึงท�
 | อาวุธและกระสุน | ปืน กระสุน และมีดที่ถูกควบคุม | ไม่รับทุกกรณี |
 | สินค้าปลอมแปลงแบรนด์ | สินค้าละเมิดเครื่องหมายการค้าและสินค้าละเมิดลิขสิทธิ์ | เกี่ยวข้องกับการละเมิดสิทธิ์ ไม่รับ |
 | สัตว์และพืชที่ใกล้สูญพันธุ์พร้อมผลิตภัณฑ์ | ผลิตภัณฑ์ไม้ใกล้สูญพันธุ์อย่างงาช้าง ไม้ชิงชันแดง และไม้ชิงชันดำ | อยู่ภายใต้การควบคุมของ CITES การส่งออกต้องมีใบอนุญาตส่งออกชนิดพันธุ์ที่ใกล้สูญพันธุ์ |
-| วัตถุโบราณและของเก่า | เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 และวัตถุโบราณที่ถูกควบคุม | เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 ห้ามนำเข้าจีน พระพุทธรูป งานศิลปะ และวัตถุโบราณต้องได้รับอนุญาตจากกรมศิลปากรของไทย |
+| วัตถุโบราณและของเก่า | เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 และวัตถุโบราณที่ถูกควบคุม | เฟอร์นิเจอร์ไม้แดงโบราณก่อนปี 1949 ห้ามนำเข้าจีน งานศิลปะ และวัตถุโบราณต้องได้รับอนุญาตจากกรมศิลปากรของไทย |
 | สิ่งของลามกและสิ่งของที่เป็นภัยต่อผลประโยชน์สาธารณะ | สิ่งพิมพ์ลามกและสิ่งของที่เป็นภัยต่อความมั่นคงของชาติและผลประโยชน์สาธารณะ | ไม่รับทุกกรณี |
 | สัตว์มีชีวิต | สัตว์มีชีวิต (สัตว์เลี้ยงใช้บริการขนส่งเฉพาะ ไม่จัดส่งแบบพัสดุทั่วไป) | ผู้ขนส่งไม่รับ |
 | เงินสดและตั๋วเงิน | เงินสด เช็ค หลักทรัพย์ | ไม่รับ โปรดใช้ช่องทางทางการเงินที่เป็นทางการ |
@@ -7409,10 +7393,6 @@ Thai-China Logistics ให้บริการรับของถึงท�
 
 ของเหลว ผง ครีม และสเปรย์เป็นสินค้าประเภทที่ต้องตรวจสอบ ต้องตรวจสอบทีละรายการตามส่วนประกอบ รูปแบบ บรรจุภัณฑ์ และจำนวน แจ้งรูปสินค้า ส่วนประกอบ และข้อมูลบรรจุภัณฑ์ก่อน เมื่อตรวจสอบแล้วจึงค่อยส่งออก อย่าส่งออกไปโดยตรง
 
-### อุปกรณ์อิเล็กทรอนิกส์ที่มีแบตเตอรี่ส่งไปจีนได้ไหม?
-
-สินค้าที่มีแบตเตอรี่และแบตเตอรี่เป็นสินค้าประเภทที่ต้องตรวจสอบ ต้องดูประเภทแบตเตอรี่ จำนวน มูลค่า และบรรจุภัณฑ์ อุปกรณ์อย่างโทรศัพท์มือถือ คอมพิวเตอร์ และแท็บเล็ตต้องตรวจสอบก่อนส่ง ทั้งนี้ขึ้นอยู่กับผลการตรวจสอบ
-
 ### ยาและผลิตภัณฑ์เสริมอาหารส่งไปจีนได้ไหม?
 
 ยาและผลิตภัณฑ์เสริมอาหารเป็นสินค้าประเภทที่ถูกกำกับดูแลอย่างละเอียดอ่อน ตรวจสอบทีละรายการและยืนยันเป็นรายกรณีเท่านั้น ไม่รับประกันว่ายาชนิดใดชนิดหนึ่งส่งได้แน่นอน เมื่อแจ้งชื่อยา ส่วนประกอบ บรรจุภัณฑ์ และจำนวนแล้ว ฝ่ายบริการลูกค้าจะยืนยันตามสถานการณ์จริง
@@ -7420,10 +7400,6 @@ Thai-China Logistics ให้บริการรับของถึงท�
 ### หากไม่แน่ใจว่าของของฉันส่งได้หรือไม่ ต้องทำอย่างไร?
 
 อย่าเพิ่งส่งออก ส่งรูปสินค้า ชื่อสินค้า ส่วนประกอบ จำนวน บรรจุภัณฑ์ ที่อยู่รับของในไทย และปลายทางในจีนมาก่อน เมื่อตรวจสอบแล้วยืนยันเส้นทางและแผนที่ส่งได้แล้วจึงค่อยส่งออก หากไม่แน่ใจให้ถามก่อน จะง่ายกว่าถูกตีกลับหลังส่งออกไปแล้ว
-
-### พระเครื่องและพระพุทธรูปส่งไปจีนได้ไหม?
-
-พระเครื่องและของใช้ทางพุทธศาสนาสามารถสอบถามส่งไปจีนได้ โดยดูจากวัสดุ ขนาด และมูลค่า พระพุทธรูปและงานศิลปะที่มีลักษณะเป็นวัตถุโบราณต้องได้รับอนุญาตจากกรมศิลปากรของไทย ต้องยืนยันล่วงหน้า โปรดส่งรูปและข้อมูลเพื่อตรวจสอบก่อน อย่าส่งออกไปโดยตรง
 
 ### รังนกส่งไปจีนได้ไหม?
 
