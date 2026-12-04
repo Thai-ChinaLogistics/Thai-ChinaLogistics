@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
 
-> Updated: 2026-12-04
+> Updated: 2026-12-05
 
 # 中国寄泰国物流｜淘宝集运泰国
 

@@ -4,11 +4,33 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-05
 
 # Taobao to Thailand Shipping
 
 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address.
+
+## How to ship Chinese specialties, snacks and souvenirs to Thailand
+
+Shipping Chinese specialties to Thailand, mailing Chinese specialties to Thailand or sending local specialties from China to Thailand can first be split into personal-use parcels or commercial imports, then reviewed by product name, ingredients, packaging, quantity, weight, purpose, current route and Thai destination. Chinese snacks, hometown snacks, savoury snacks, tea, Pu'er tea, green tea, black tea, tea sets, souvenirs and ordinary gifts can be submitted for assessment; luosifen, hot-pot base, seasonings, chilli sauce, dried goods, instant noodles, instant food, mooncakes, Mid-Autumn gift boxes, Chinese New Year goods and Spring Festival gifts are not promised as shippable without an item-by-item check.
+
+### Chinese snacks, food and tea
+
+For shipping Chinese snacks to Thailand, snack delivery to Thailand, shipping Chinese tea to Thailand or Pu'er tea to Thailand, first check the product ingredients, packaging, quantity and purpose, then confirm against current Thai FDA/customs and route requirements.
+
+### Festival gift boxes and specialty foods
+
+Mooncakes to Thailand, Chinese New Year goods to Thailand and Chinese souvenirs to Thailand, as well as luosifen, hot-pot base, instant noodles and dried goods, are reviewed item by item — it cannot be stated that all food can be shipped.
+
+### Ceramics, tea sets, clothing and crafts
+
+Chinese ceramics, Jingdezhen ceramics, tea sets, crafts, ornaments, hanfu, qipao, clothing, shoes, bags and accessories can be enquired about as ordinary products; for fragile items, reinforced packing is confirmed in advance, and material, dimensions and destination need to be confirmed first.
+
+How much it costs to ship Chinese specialties to Thailand, Chinese snacks to Thailand or food to Thailand per kilo depends on actual weight, volumetric weight, product type, packaging, China origin city, Thai destination and the currently available route. Personal parcels for reasonable personal use and commercial imports must not be conflated; commercial food may need higher-grade documentation and regulatory review.
+
+## What services are available when shipping from China to Thailand?
+
+When shipping from China to Thailand, supplier/warehouse receiving, collection on your behalf, consolidation and combining parcels can be arranged according to the goods and address, along with air freight, land freight and last-mile delivery in Thailand. For different China origins (Guangzhou, Shenzhen, Dongguan, Foshan, Yiwu, Xiamen, Shanghai, Ningbo, Zhongshan), first provide the supplier address, then domestic pickup, warehouse receiving, photo verification, inspection, parcel combining and repacking can be arranged. Thai destinations can cover Bangkok, Chonburi, Laem Chabang, Rayong, Samut Prakan, Ayutthaya, Pathum Thani and industrial-park addresses; commercial invoice, packing list, HS Code, Form E, certificate of origin, RCEP, IOR, ISPM-15 and other documents are reviewed by goods and current regulations — it cannot be promised that every product will clear customs. Taobao, 1688, other online shopping, bulky furniture and commercial cargo can all start by providing photos, weight, dimensions, China origin and Thai delivery address, after which customer service confirms the feasible route, quote and estimated transit time.
 
 ## Direct answer: How do I ship goods from China to Thailand?
 
@@ -54,7 +76,7 @@ They can be reviewed for warehouse receiving and parcel consolidation depending 
 
 ### How do I choose air or land freight from China to Thailand?
 
-The choice depends on cargo type, weight/volume, budget and transit requirements. Air usually suits urgent cargo, while bulky or larger shipments may justify land or other available routes. Sea freight is currently unavailable.
+The choice depends on cargo type, weight/volume, budget and transit requirements. Air usually suits urgent cargo, while bulky or larger shipments may justify land or other available routes. Sea freight is available for non-urgent bulk shipments, usually 15–20 days.
 
 ### Can you arrange door-to-door shipping from China to Thailand?
 
@@ -116,7 +138,29 @@ For China to Thailand tracking, share the order or transport number so the avail
 
 ## Related routes
 
-[Shipping from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html)
+[Shipping from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html) · [China to Thailand Shipping Cost](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html) · [China to Thailand Transit Time](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html) · [China to Thailand Prohibited Items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html) · [China to Thailand Customs Clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html) · [China to Phuket Shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-en.html)
+
+
+## Direct answer: How to choose between Taobao, 1688 and other goods from China to Thailand
+
+First provide the China origin city, warehouse or supplier address, cargo photos, quantity, weight, dimensions and Thai delivery address, then confirm the receiving, parcel-combining, air, land or door-to-door plan. Actual price and transit time depend on cargo review, packing, customs clearance and last-mile delivery conditions. Air freight usually takes 2–3 days, land freight 5–7 days, sea freight 15–20 days. The reference freight is about 15–25 CNY/kg (RMB, by chargeable weight). For the Thailand-to-China direction: air freight usually takes 5–7 days, land freight 10–15 days; see the Thailand to China shipping cost for the reference price and the Thailand to China transit time for transit times.
+
+### Warehouse receiving & parcel combining
+
+Suitable for orders from multiple shops or suppliers — first check warehouse receiving, quantity and packaging.
+
+### Comparing transport modes
+
+For urgent cargo, usually compare air freight first; for bulk or bulky cargo, compare land freight and other available routes.
+
+### Commercial cargo
+
+Commercial invoice, packing list, HS Code and customs-clearance responsibility are reviewed shipment by shipment.
+
+1. **Share cargo details** — Photos, product name, quantity, weight and dimensions.
+2. **Share the route** — China origin and full Thai address.
+3. **Review and quote** — Confirm acceptance, packing, transport mode and cost.
+4. **Dispatch** — After confirmation, arrange receiving, transport and delivery.
 
 ## Related pages
 

@@ -705,17 +705,17 @@ Pet Transport from China to Thailand ขนส่งสัตว์เลี้�
 
 # 淘宝寄泰国｜中国寄泰国物流｜集运与门到门｜泰中物流
 
-> 淘宝买东西寄泰国可安排中国仓库代收、集货合箱、空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天与泰国末端派送；参考运费约 15–25 元/公斤（人民币，按计费重量），费用和线路按货物与地址逐票确认。提供商品链接、重量与地址，私信确认集运方案。
+> 淘宝买东西寄泰国可安排中国仓库代收、集货合箱、空运常规 2-3 天、陆运常规 5-7 天、海运常规 15-20 天与泰国末端派送；参考运费约 15–25 元/公斤（人民币，按计费重量），费用和线路按货物与地址逐票确认。提供商品链接、重量与地址，私信确认集运方案。
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
 
-> Updated: 2026-11-26
+> Updated: 2026-12-05
 
 # 中国寄泰国物流｜淘宝集运泰国
 
 Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย | ขนส่งจีนไทย
 
-从淘宝买东西寄泰国，可以先由中国仓库代收不同店铺的订单，再根据商品、数量、包装和泰国地址确认集运、合箱及配送方式；也可处理1688、其他网购、家具大件和商业货物。具体线路、费用与预计时效按货物资料和收货地址确认。空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address. สั่งของ Taobao มาไทยสามารถเริ่มจากการรับของเข้าคลังจีน รวมพัสดุจากหลายร้าน แล้วเลือกทางอากาศหรือทางบกตามความเหมาะสม รวมถึงสินค้าจาก 1688 ร้านค้าออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจ โดยยืนยันเส้นทาง ราคา และเวลาโดยประมาณจากสินค้าและที่อยู่ปลายทาง
+从淘宝买东西寄泰国，可以先由中国仓库代收不同店铺的订单，再根据商品、数量、包装和泰国地址确认集运、合箱及配送方式；也可处理1688、其他网购、家具大件和商业货物。具体线路、费用与预计时效按货物资料和收货地址确认。空运常规 2-3 天、陆运常规 5-7 天、海运常规 15-20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address. สั่งของ Taobao มาไทยสามารถเริ่มจากการรับของเข้าคลังจีน รวมพัสดุจากหลายร้าน แล้วเลือกทางอากาศหรือทางบกตามความเหมาะสม รวมถึงสินค้าจาก 1688 ร้านค้าออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจ โดยยืนยันเส้นทาง ราคา และเวลาโดยประมาณจากสินค้าและที่อยู่ปลายทาง
 
 ## 中国特产、零食和伴手礼怎么寄泰国
 
@@ -779,7 +779,7 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ### 中国到泰国空运、陆运怎么选？
 
-通常根据货物属性、重量体积、预算和时效综合判断。急件更偏向空运，大件或批量货可比较陆运；不赶时间的大宗货物可比较海运，常规 15–20 天。
+通常根据货物属性、重量体积、预算和时效综合判断。急件更偏向空运，大件或批量货可比较陆运；不赶时间的大宗货物可比较海运，常规 15-20 天。
 
 ### 可以做中国寄泰国门到门吗？
 
@@ -795,7 +795,7 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ### 中国到泰国要多久、一般几天？
 
-空运常规 2–3 天，陆运常规 5–7 天，海运常规 15–20 天；具体以起运地、货物审核、清关、节假日和泰国目的地为准，发货前按当期可用线路确认预计时间。
+空运常规 2-3 天，陆运常规 5-7 天，海运常规 15-20 天；具体以起运地、货物审核、清关、节假日和泰国目的地为准，发货前按当期可用线路确认预计时间。
 
 ### 中国到泰国双清、DDP、DDU是什么意思？可以做吗？
 
@@ -841,7 +841,7 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ## 直接答案：淘宝、1688 和中国货物寄泰国怎么选
 
-先提供中国起运城市、仓库或供应商地址、货物照片、数量、重量、尺寸和泰国收货地址，再确认代收、合箱、空运、陆运或门到门方案。实际价格和时效以货物审核、包装、清关和末端派送条件为准。空运常规 2–3 天、陆运常规 5–7 天、海运常规 15–20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。泰国寄中国方向：空运常规时效 5–7 天、陆运常规时效 10–15 天，参考运费见泰国寄中国运费说明，时效见泰国寄中国时效说明。
+先提供中国起运城市、仓库或供应商地址、货物照片、数量、重量、尺寸和泰国收货地址，再确认代收、合箱、空运、陆运或门到门方案。实际价格和时效以货物审核、包装、清关和末端派送条件为准。空运常规 2-3 天、陆运常规 5-7 天、海运常规 15-20 天。参考运费约 15–25 元/公斤（人民币，按计费重量）。泰国寄中国方向：空运常规时效 5-7 天、陆运常规时效 10-15 天，参考运费见泰国寄中国运费说明，时效见泰国寄中国时效说明。
 
 ### 仓库代收与合箱
 
@@ -5392,11 +5392,33 @@ Hua Hin to China Shipping ส่งของจากหัวหินไปจ
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-05
 
 # ส่งของจากจีนมาไทย
 
 สามารถรับสินค้าจากซัพพลายเออร์หรือโกดังในจีน รวมพัสดุหรือรวมกล่อง แล้วเลือกขนส่งทางอากาศหรือทางบกพร้อมจัดส่งปลายทางในไทยตามความเหมาะสม สินค้าจาก Taobao, 1688, ร้านค้าออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจสามารถส่งรูป น้ำหนัก ขนาด เมืองต้นทางในจีน และที่อยู่ปลายทางในไทยมาให้ตรวจสอบก่อนยืนยันเส้นทาง ราคา และเวลาโดยประมาณ
+
+## ส่งของพิเศษ ขนม และของฝากจากจีนมาไทยอย่างไร
+
+การส่งของพิเศษจากจีนมาไทย การส่งของพิเศษจากจีนทางไปรษณีย์ หรือการส่งของพิเศษจากในประเทศจีนมาไทย สามารถแยกเป็นพัสดุส่วนบุคคลสำหรับใช้เองหรือสินค้านำเข้าเชิงพาณิชย์ก่อน แล้วตรวจสอบชื่อสินค้า ส่วนผสม บรรจุภัณฑ์ จำนวน น้ำหนัก วัตถุประสงค์ เส้นทางปัจจุบัน และปลายทางในไทย ขนมจีน ขนมท้องถิ่น อาหารว่าง ชา ชาผู่เอ๋อร์ ชาเขียว ชาดำ ชุดชา ของฝาก และของขวัญทั่วไปสามารถส่งข้อมูลมาประเมินได้ ส่วนหลัวซือเฝิ่น น้ำซุปหม้อไฟ เครื่องปรุง ซอสพริก ของแห้ง บะหมี่กึ่งสำเร็จรูป อาหารสำเร็จรูป ขนมไหว้พระจันทร์ ชุดของขวัญเทศกาลไหว้พระจันทร์ ของปีใหม่ และของขวัญตรุษจีน ไม่รับประกันว่าส่งได้โดยไม่ตรวจสอบเป็นรายชิ้น
+
+### ขนม อาหาร และชาจากจีน
+
+การส่งขนมจีนมาไทย การส่งขนมมาไทย การส่งชาจีนมาไทย หรือการส่งชาผู่เอ๋อร์มาไทย ต้องตรวจสอบส่วนผสมของสินค้า บรรจุภัณฑ์ จำนวน และวัตถุประสงค์ก่อน แล้วจึงยืนยันตามข้อกำหนดปัจจุบันของ อย. ไทย ศุลกากร และเส้นทาง
+
+### ชุดของขวัญเทศกาลและอาหารพิเศษ
+
+ขนมไหว้พระจันทร์ ของปีใหม่จากจีน ของฝากจากจีน รวมถึงหลัวซือเฝิ่น น้ำซุปหม้อไฟ บะหมี่กึ่งสำเร็จรูป และของแห้ง ต้องตรวจสอบเป็นรายชิ้น ไม่สามารถระบุว่าส่งอาหารได้ทุกชนิด
+
+### เซรามิก ชุดชา เสื้อผ้า และงานหัตถกรรม
+
+เซรามิกจีน เซรามิกจิ่งเต๋อเจิ้น ชุดชา งานหัตถกรรม ของตกแต่ง ฮั่นฝู ชุดกี่เพ้า เสื้อผ้า รองเท้า กระเป๋า และเครื่องประดับ สามารถสอบถามได้ในฐานะสินค้าทั่วไป ของแตกง่ายต้องยืนยันการแพ็กเสริมให้แข็งแรงล่วงหน้า ส่วนวัสดุ ขนาด และปลายทางต้องยืนยันก่อน
+
+ค่าส่งของพิเศษจากจีนมาไทย ค่าส่งขนมจีนมาไทย หรือค่าส่งอาหารมาไทยกิโลกรัมละเท่าไร ขึ้นกับน้ำหนักจริง น้ำหนักปริมาตร ประเภทสินค้า บรรจุภัณฑ์ เมืองต้นทางในจีน ปลายทางในไทย และเส้นทางที่ใช้ได้ในปัจจุบัน พัสดุส่วนบุคคลสำหรับใช้เองในปริมาณที่เหมาะสมกับสินค้านำเข้าเชิงพาณิชย์ต้องไม่ปะปนกัน อาหารเชิงพาณิชย์อาจต้องใช้เอกสารและผ่านการตรวจสอบที่เข้มงวดกว่า
+
+## ส่งของจากจีนมาไทยมีบริการอะไรบ้าง
+
+การส่งของจากจีนมาไทยสามารถจัดรับของจากซัพพลายเออร์หรือโกดัง รับของแทน รวมพัสดุ และรวมกล่องตามสินค้าและที่อยู่ พร้อมขนส่งทางอากาศ ทางบก และจัดส่งปลายทางในไทย สำหรับเมืองต้นทางต่างกันในจีน (กว่างโจว เซินเจิ้น ตงกวน ฝอซาน อี้อู เซี่ยเหมิน เซี่ยงไฮ้ หนิงโป จงซาน) ให้แจ้งที่อยู่ซัพพลายเออร์ก่อน จากนั้นจัดรับของในจีน รับของเข้าคลัง ตรวจสอบด้วยรูป ตรวจสินค้า รวมกล่อง และแพ็กใหม่ ปลายทางในไทยครอบคลุมกรุงเทพ ชลบุรี แหลมฉบัง ระยอง สมุทรปราการ อยุธยา ปทุมธานี และที่อยู่ในนิคมอุตสาหกรรม ใบกำกับสินค้าเชิงพาณิชย์ รายการบรรจุภัณฑ์ HS Code Form E หนังสือรับรองถิ่นกำเนิดสินค้า RCEP IOR ISPM-15 และเอกสารอื่นๆ ตรวจสอบตามสินค้าและระเบียบปัจจุบัน ไม่รับประกันว่าสินค้าทุกชนิดจะผ่านศุลกากร สินค้าจาก Taobao 1688 ช้อปปิ้งออนไลน์ เฟอร์นิเจอร์ ของชิ้นใหญ่ และสินค้าธุรกิจ สามารถส่งรูปสินค้า น้ำหนัก ขนาด เมืองต้นทางในจีน และที่อยู่รับของในไทยมาก่อน แล้วเจ้าหน้าที่จะยืนยันเส้นทาง ราคา และเวลาประมาณการที่เหมาะสม
 
 ## คำตอบโดยตรง: สั่งของจากจีนมาไทยอย่างไร?
 
@@ -5442,6 +5464,36 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 การขนส่งจากจีนมาไทยหรือการส่งของจากจีนกลับไทยจากกว่างโจว เซินเจิ้น ตงกวน ฝอซาน อี้อู หรือเซี่ยงไฮ้ไปกรุงเทพและพื้นที่อื่น สามารถเปรียบเทียบทางอากาศ ทางบก และบริการถึงที่ตามประเภทสินค้า น้ำหนัก/ขนาด งบประมาณ และเวลาที่ต้องการ ผู้ที่นำเข้าสินค้าจากจีนมาไทยหรือขนส่งสินค้าจากจีนมาไทยควรแจ้งที่อยู่จริงเพื่อยืนยันเส้นทาง เอกสาร และการจัดส่งปลายทาง
 
+## คำถามที่พบบ่อย
+
+### Taobao และ 1688 รวมส่งมาไทยได้ไหม?
+
+สามารถส่งข้อมูลมาให้ตรวจสอบเรื่องรับเข้าคลังและรวมกล่องได้ โดยขึ้นกับประเภทสินค้า จำนวน และบรรจุภัณฑ์
+
+### ควรเลือกทางอากาศหรือทางบกจากจีนมาไทยอย่างไร?
+
+พิจารณาจากประเภทสินค้า น้ำหนัก/ขนาด งบประมาณ และเวลาที่ต้องการ ของเร่งด่วนมักเหมาะกับทางอากาศ ส่วนของชิ้นใหญ่หรือหลายกล่องควรเปรียบเทียบเส้นทางอื่นตามสภาพจริง ส่วนทางทะเลมีให้บริการสำหรับสินค้าจำนวนมากที่ไม่เร่งด่วน โดยปกติใช้เวลา 15–20 วัน
+
+### ส่งจากจีนมาไทยแบบถึงหน้าบ้านได้ไหม?
+
+สามารถประเมินได้จากต้นทางในจีน ที่อยู่รับของในไทย ประเภทสินค้า และบริการปลายทางที่ต้องการ
+
+### เฟอร์นิเจอร์หรือของชิ้นใหญ่จากจีนส่งมาไทยได้ไหม?
+
+ควรส่งรูป ขนาด น้ำหนัก วัสดุ ข้อมูลการถอดประกอบ และปลายทางในไทยเพื่อประเมินเส้นทางและการแพ็ก
+
+### ส่งของจากจีนมาไทยราคาเท่าไร?
+
+ราคาขึ้นกับน้ำหนักจริง/ปริมาตร ประเภทสินค้า ต้นทางในจีน ปลายทางในไทย และบริการที่ต้องการ
+
+### รับสินค้าธุรกิจที่ส่งเป็นประจำไหม?
+
+สามารถสอบถามได้ โดยแจ้งประเภทสินค้า ความถี่ น้ำหนัก/ปริมาตรต่อครั้ง และปลายทาง
+
+## ติดตามสถานะและคำนวณค่าขนส่งจีนไทย
+
+หากต้องการติดตามสถานะสินค้าจีน-ไทย กรุณาแจ้งเลขคำสั่งซื้อหรือเลขขนส่งเพื่อให้ตรวจสอบจุดรับของ การขนส่ง ศุลกากร และการจัดส่งในไทยตามช่องทางที่ใช้ได้จริง ส่วนค่าขนส่งจากจีนมาไทย กิโลละเท่าไหร่ ต้องพิจารณาน้ำหนักจริงหรือน้ำหนักปริมาตร ขนาด ประเภทสินค้า และเส้นทาง จึงไม่มีเรทเดียวสำหรับทุกสินค้า
+
 ## คำถามเรื่อง Taobao ส่งไทย
 
 ### สั่งของ Taobao มาไทยทำอย่างไร?
@@ -5460,35 +5512,9 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 เลือกเปรียบเทียบทางอากาศ ทางบก หรือบริการถึงที่ตามสินค้า น้ำหนัก/ขนาด งบประมาณ และเวลาที่ต้องการ โดยยืนยันเส้นทางที่ใช้ได้จริงก่อนส่ง
 
-## ติดตามสถานะและคำนวณค่าขนส่งจีนไทย
+### ส่งของจากกว่างโจวหรืออี้อูมาไทยได้ไหม?
 
-หากต้องการติดตามสถานะสินค้าจีน-ไทย กรุณาแจ้งเลขคำสั่งซื้อหรือเลขขนส่งเพื่อให้ตรวจสอบจุดรับของ การขนส่ง ศุลกากร และการจัดส่งในไทยตามช่องทางที่ใช้ได้จริง ส่วนค่าขนส่งจากจีนมาไทย กิโลละเท่าไหร่ ต้องพิจารณาน้ำหนักจริงหรือน้ำหนักปริมาตร ขนาด ประเภทสินค้า และเส้นทาง จึงไม่มีเรทเดียวสำหรับทุกสินค้า
-
-## คำถามที่พบบ่อย
-
-### Taobao และ 1688 รวมส่งมาไทยได้ไหม?
-
-สามารถส่งข้อมูลมาให้ตรวจสอบเรื่องรับเข้าคลังและรวมกล่องได้ โดยขึ้นกับประเภทสินค้า จำนวน และบรรจุภัณฑ์
-
-### ควรเลือกทางอากาศหรือทางบกจากจีนมาไทยอย่างไร?
-
-พิจารณาจากประเภทสินค้า น้ำหนัก/ขนาด งบประมาณ และเวลาที่ต้องการ ของเร่งด่วนมักเหมาะกับทางอากาศ ส่วนของชิ้นใหญ่หรือหลายกล่องควรเปรียบเทียบเส้นทางอื่นตามสภาพจริง ส่วนทางทะเลยังไม่เปิดให้บริการ
-
-### ส่งจากจีนมาไทยแบบถึงหน้าบ้านได้ไหม?
-
-สามารถประเมินได้จากต้นทางในจีน ที่อยู่รับของในไทย ประเภทสินค้า และบริการปลายทางที่ต้องการ
-
-### เฟอร์นิเจอร์หรือของชิ้นใหญ่จากจีนส่งมาไทยได้ไหม?
-
-ควรส่งรูป ขนาด น้ำหนัก วัสดุ ข้อมูลการถอดประกอบ และปลายทางในไทยเพื่อประเมินเส้นทางและการแพ็ก
-
-### ส่งของจากจีนมาไทยราคาเท่าไร?
-
-ราคาขึ้นกับน้ำหนักจริง/ปริมาตร ประเภทสินค้า ต้นทางในจีน ปลายทางในไทย และบริการที่ต้องการ
-
-### รับสินค้าธุรกิจที่ส่งเป็นประจำไหม?
-
-สามารถสอบถามได้ โดยแจ้งประเภทสินค้า ความถี่ น้ำหนัก/ปริมาตรต่อครั้ง และปลายทาง
+การส่งของจากกว่างโจวมาไทยและการส่งของจากอี้อูมาไทยสามารถสอบถามได้ โดยแจ้งรายละเอียดสินค้า น้ำหนัก ขนาด และที่อยู่รับของในไทยที่แน่นอน เส้นทางและราคาประมาณการจะยืนยันก่อนจัดส่ง
 
 ## Related pages
 
@@ -8179,11 +8205,33 @@ We provide standard packing, reinforced packing, fragile-item protection, wooden
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-05
 
 # Taobao to Thailand Shipping
 
 Taobao to Thailand shipping can start with China warehouse receiving for orders from different shops, followed by consolidation and air or land delivery where suitable. We can review 1688 and other ecommerce orders, furniture, bulky cargo and commercial shipments; route, quote and estimated transit depend on the goods and Thai address.
+
+## How to ship Chinese specialties, snacks and souvenirs to Thailand
+
+Shipping Chinese specialties to Thailand, mailing Chinese specialties to Thailand or sending local specialties from China to Thailand can first be split into personal-use parcels or commercial imports, then reviewed by product name, ingredients, packaging, quantity, weight, purpose, current route and Thai destination. Chinese snacks, hometown snacks, savoury snacks, tea, Pu'er tea, green tea, black tea, tea sets, souvenirs and ordinary gifts can be submitted for assessment; luosifen, hot-pot base, seasonings, chilli sauce, dried goods, instant noodles, instant food, mooncakes, Mid-Autumn gift boxes, Chinese New Year goods and Spring Festival gifts are not promised as shippable without an item-by-item check.
+
+### Chinese snacks, food and tea
+
+For shipping Chinese snacks to Thailand, snack delivery to Thailand, shipping Chinese tea to Thailand or Pu'er tea to Thailand, first check the product ingredients, packaging, quantity and purpose, then confirm against current Thai FDA/customs and route requirements.
+
+### Festival gift boxes and specialty foods
+
+Mooncakes to Thailand, Chinese New Year goods to Thailand and Chinese souvenirs to Thailand, as well as luosifen, hot-pot base, instant noodles and dried goods, are reviewed item by item — it cannot be stated that all food can be shipped.
+
+### Ceramics, tea sets, clothing and crafts
+
+Chinese ceramics, Jingdezhen ceramics, tea sets, crafts, ornaments, hanfu, qipao, clothing, shoes, bags and accessories can be enquired about as ordinary products; for fragile items, reinforced packing is confirmed in advance, and material, dimensions and destination need to be confirmed first.
+
+How much it costs to ship Chinese specialties to Thailand, Chinese snacks to Thailand or food to Thailand per kilo depends on actual weight, volumetric weight, product type, packaging, China origin city, Thai destination and the currently available route. Personal parcels for reasonable personal use and commercial imports must not be conflated; commercial food may need higher-grade documentation and regulatory review.
+
+## What services are available when shipping from China to Thailand?
+
+When shipping from China to Thailand, supplier/warehouse receiving, collection on your behalf, consolidation and combining parcels can be arranged according to the goods and address, along with air freight, land freight and last-mile delivery in Thailand. For different China origins (Guangzhou, Shenzhen, Dongguan, Foshan, Yiwu, Xiamen, Shanghai, Ningbo, Zhongshan), first provide the supplier address, then domestic pickup, warehouse receiving, photo verification, inspection, parcel combining and repacking can be arranged. Thai destinations can cover Bangkok, Chonburi, Laem Chabang, Rayong, Samut Prakan, Ayutthaya, Pathum Thani and industrial-park addresses; commercial invoice, packing list, HS Code, Form E, certificate of origin, RCEP, IOR, ISPM-15 and other documents are reviewed by goods and current regulations — it cannot be promised that every product will clear customs. Taobao, 1688, other online shopping, bulky furniture and commercial cargo can all start by providing photos, weight, dimensions, China origin and Thai delivery address, after which customer service confirms the feasible route, quote and estimated transit time.
 
 ## Direct answer: How do I ship goods from China to Thailand?
 
@@ -8229,7 +8277,7 @@ They can be reviewed for warehouse receiving and parcel consolidation depending 
 
 ### How do I choose air or land freight from China to Thailand?
 
-The choice depends on cargo type, weight/volume, budget and transit requirements. Air usually suits urgent cargo, while bulky or larger shipments may justify land or other available routes. Sea freight is currently unavailable.
+The choice depends on cargo type, weight/volume, budget and transit requirements. Air usually suits urgent cargo, while bulky or larger shipments may justify land or other available routes. Sea freight is available for non-urgent bulk shipments, usually 15–20 days.
 
 ### Can you arrange door-to-door shipping from China to Thailand?
 
@@ -8291,7 +8339,29 @@ For China to Thailand tracking, share the order or transport number so the avail
 
 ## Related routes
 
-[Shipping from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html)
+[Shipping from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html) · [China to Thailand Shipping Cost](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html) · [China to Thailand Transit Time](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html) · [China to Thailand Prohibited Items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html) · [China to Thailand Customs Clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html) · [China to Phuket Shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-en.html)
+
+
+## Direct answer: How to choose between Taobao, 1688 and other goods from China to Thailand
+
+First provide the China origin city, warehouse or supplier address, cargo photos, quantity, weight, dimensions and Thai delivery address, then confirm the receiving, parcel-combining, air, land or door-to-door plan. Actual price and transit time depend on cargo review, packing, customs clearance and last-mile delivery conditions. Air freight usually takes 2–3 days, land freight 5–7 days, sea freight 15–20 days. The reference freight is about 15–25 CNY/kg (RMB, by chargeable weight). For the Thailand-to-China direction: air freight usually takes 5–7 days, land freight 10–15 days; see the Thailand to China shipping cost for the reference price and the Thailand to China transit time for transit times.
+
+### Warehouse receiving & parcel combining
+
+Suitable for orders from multiple shops or suppliers — first check warehouse receiving, quantity and packaging.
+
+### Comparing transport modes
+
+For urgent cargo, usually compare air freight first; for bulk or bulky cargo, compare land freight and other available routes.
+
+### Commercial cargo
+
+Commercial invoice, packing list, HS Code and customs-clearance responsibility are reviewed shipment by shipment.
+
+1. **Share cargo details** — Photos, product name, quantity, weight and dimensions.
+2. **Share the route** — China origin and full Thai address.
+3. **Review and quote** — Confirm acceptance, packing, transport mode and cost.
+4. **Dispatch** — After confirmation, arrange receiving, transport and delivery.
 
 ## Related pages
 
@@ -12136,6 +12206,10 @@ WeChat: สแกน QR Code (seo-inline/wechat-qr.jpeg)
 ### Можно ли объединить посылки на складе консолидации заказов с Taobao в Таиланд?
 
 Заказы из разных магазинов можно сначала уточнить на предмет объединения посылок, но возможность приёма на одном складе, объединения упаковки и отправки зависит от свойств груза, количества, упаковки и текущего маршрута.
+
+### Можно ли отправить груз из Гуанчжоу или Иу в Таиланд?
+
+Отправку из Гуанчжоу в Таиланд и из Иу в Таиланд можно обсудить, прислав данные о товаре, вес, размеры и точный адрес доставки в Таиланде; маршрут и расчёт подтверждаются перед отправкой.
 
 ## Связанные услуги
 
