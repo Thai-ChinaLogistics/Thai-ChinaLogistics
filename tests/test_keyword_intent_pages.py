@@ -74,7 +74,7 @@ class UserSuggestionPageTests(unittest.TestCase):
             node.findtext(f"{ns}loc"): node.findtext(f"{ns}lastmod")
             for node in root.findall(f"{ns}url")
         }
-        self.assertEqual(len(entries), 121)
+        self.assertEqual(len(entries), 139)
         for relative in (
             "thailand-to-china-price.html",
             "thailand-to-china-prohibited.html",
