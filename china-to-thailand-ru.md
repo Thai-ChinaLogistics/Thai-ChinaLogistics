@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
 
-> Updated: 2026-12-05
+> Updated: 2026-12-06
 
 # Доставка из Китая в Таиланд｜Консолидация заказов с Taobao в Таиланд
 
@@ -167,12 +167,18 @@
 [Авиадоставка из Таиланда в Китай](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html)
 [Наземная доставка из Таиланда в Китай](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html)
 [Закупки и консолидация из Таиланда](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html)
-[Перевозка питомцев из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html)
+[Перевозка питомцев из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-ru.html)
 [Стоимость доставки из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html)
 [Сроки доставки из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html)
 [Запрещённые товары и проверка при отправке из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html)
 [Таможенное оформление при отправке из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html)
 [Доставка из Китая на Пхукет](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-ru.html)
+[Электроника из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-ru.html)
+[Косметика из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-ru.html)
+[Китайские товары в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-ru.html)
+[Багаж из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-ru.html)
+[Переезд из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-ru.html)
+[Упаковка посылок из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-ru.html)
 
 ## Отправьте нам данные груза из Китая и адрес в Таиланде
 
