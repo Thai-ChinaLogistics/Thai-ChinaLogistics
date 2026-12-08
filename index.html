@@ -111,7 +111,7 @@
       "name": "泰国发中国、中国发泰国一般多久到？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询，海运暂未开放，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。"
+        "text": "时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询；泰国寄中国海运暂未开放，中国寄泰国海运常规 15–20 天，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。"
       }
     },
     {
@@ -8060,7 +8060,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <button class="hero-dot" type="button" aria-label="显示第 5 屏"></button>
 </div>
 </section>
-<section class="section-muted" id="direct-answer" aria-label="寄件直接答案"><div class="container"><h2>直接答案：泰国寄中国要多久？</h2><p>泰国寄中国，空运常规时效 5–7 天，陆运常规时效 10–15 天，全泰国上门取件。费用根据货物类型、重量、体积、目的地及清关方式综合计算，建议提交信息获取专属报价。</p></div></section>
+<section class="section-muted" id="direct-answer" aria-label="寄件直接答案"><div class="container"><h2 id="directAnswerTitle">直接答案：泰国寄中国要多久？</h2><p id="directAnswerBody">泰国寄中国，空运常规时效 5–7 天，陆运常规时效 10–15 天，全泰国上门取件。费用根据货物类型、重量、体积、目的地及清关方式综合计算，建议提交信息获取专属报价。</p></div></section>
 <section class="transport-section" id="transport">
 <div class="container">
 <div class="section-title">
@@ -8132,7 +8132,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <div class="container">
 <div class="section-title">
 <div class="label">Cities &amp; Services</div>
-<h2>按城市与服务查看方案</h2>
+<h2 id="cityLinksTitle">按城市与服务查看方案</h2>
 <p>选择出发城市或服务类型，查看对应的寄送方案与说明。</p>
 </div>
 <h3 class="city-entry-group-title">热门出发城市</h3>
@@ -8460,7 +8460,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <div class="faq-list">
 <div class="faq-item">
 <div class="faq-question">泰国发中国、中国发泰国一般多久到？<span>+</span></div>
-<div class="faq-answer"><p>时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询，海运暂未开放，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。</p></div>
+<div class="faq-answer"><p>时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询；泰国寄中国海运暂未开放，中国寄泰国海运常规 15–20 天，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。</p></div>
 </div>
 <div class="faq-item">
 <div class="faq-question">可以上门取件吗？<span>+</span></div>
@@ -9353,6 +9353,9 @@ html[data-lang="th"] #cargo .cargo-card{
       setClearanceSection(t.clearanceSection);
       setCasesSection(t.casesSection);
       setFaqSection(t.faqSection);
+      setText('directAnswerTitle', t.directAnswer.title);
+      setText('directAnswerBody', t.directAnswer.body);
+      setText('cityLinksTitle', t.cityLinks.title);
       if (t.footer) {
         setText('footerBrandTitle', t.footer.brandTitle);
         setText('footerBrandDesc', t.footer.brandDesc);
@@ -10783,13 +10786,13 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
       en: {
         eyebrow: 'Thailand ↔ China door-to-door cross-border logistics',
         title: ['Thailand to China Shipping', 'China to Thailand Two-Way Logistics'],
-        desc: 'We specialize in two-way cross-border logistics between Thailand and China, covering air freight and land freight currently unavailable, with pickup available across key Thai cities and route advice by city, cargo type, timing and budget.',
+        desc: 'We specialize in two-way cross-border logistics between Thailand and China, currently focused on air and land freight, with professional service. We cover Bangkok, Phuket, Chiang Mai, Pattaya, Samui, Hat Yai, Chiang Rai, Rayong, Krabi, Hua Hin and other major Thai cities, with pickup available in most areas of Thailand; China-to-Thailand shipping can be consulted by city, cargo type, transit time and budget.',
         buttons: ['Get a Quote Now', 'View Services']
       },
       th: {
         eyebrow: 'บริการโลจิสติกส์ไทย ↔ จีน ถึงที่',
         title: ['ส่งไทยไปจีน', 'ส่งจีนมาไทยสองทาง'],
-        desc: 'เราเชี่ยวชาญด้านโลจิสติกส์สองทางระหว่างไทยและจีน ครอบคลุมการขนส่งทางอากาศและทางบก โดยบริการขนส่งทางทะเลยังไม่เปิด พร้อมบริการรับพัสดุถึงที่ในเมืองหลักของไทย และให้คำปรึกษาเส้นทางตามเมือง ประเภทสินค้า เวลา และงบประมาณ',
+        desc: 'เราเชี่ยวชาญด้านโลจิสติกส์ข้ามพรมแดนสองทางระหว่างไทยและจีน โดยปัจจุบันเน้นการขนส่งทางอากาศและทางบก พร้อมบริการอย่างมืออาชีพ เราให้บริการครอบคลุมกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา สมุย หาดใหญ่ เชียงราย ระยอง กระบี่ หัวหิน และเมืองสำคัญอื่น ๆ ของไทย พร้อมบริการรับพัสดุถึงที่ในหลายพื้นที่ทั่วประเทศไทย ส่วนการส่งจากจีนมาไทยสามารถสอบถามตามเมือง ประเภทสินค้า ระยะเวลา และงบประมาณ',
         buttons: ['ขอใบเสนอราคา', 'ดูบริการ']
       },
       ru: {

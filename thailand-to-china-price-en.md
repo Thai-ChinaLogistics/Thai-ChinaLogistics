@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-09
 
 # How Much Does Shipping from Thailand to China Cost?
 
@@ -40,7 +40,7 @@ Example 3: with a chargeable weight of 5 kg, the reference rate is approx. 5 × 
 | Air freight | 5–7 days | Urgent parcels, small packages, samples, restocking, tourist luggage | Fast transit, suitable for time-sensitive cargo |
 | Land freight | 10–15 days | Bulky items, multiple cartons, bulk cargo, moving goods | Suitable for large, heavy cargo with a flexible schedule |
 
-Standard transit time refers to the usual time from pickup in Thailand to delivery in China; the exact time depends on cargo review, pickup city, schedule, customs clearance and destination in China. For transit details, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html). Sea freight is not available yet; we currently focus on[Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html)and[Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html).
+Standard transit time refers to the usual time from pickup in Thailand to delivery in China; the exact time depends on cargo review, pickup city, schedule, customs clearance and destination in China. For transit details, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html). Sea freight is not available yet for Thailand-to-China shipping; we currently focus on[Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html)and[Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html).
 
 ## What is the difference between tax-included and non-tax shipping from Thailand to China?
 

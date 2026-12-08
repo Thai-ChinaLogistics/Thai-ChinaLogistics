@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-09
 
 # About Thai-China Logistics
 
@@ -58,7 +58,7 @@ Step 1, share cargo and route details: cargo photos, product name, quantity, wei
 ## What we handle
 
     
-Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods and consolidation, furniture and moving goods, electronics and battery products, amulets and Buddhist items, food and snacks, bird's nest, plants, pet transport coordination, plus Taobao consolidation from China to Thailand and everyday goods. Food, electronics, medicine, plants, pets and other special categories must all be reviewed first, confirmed by cargo and destination. Sea freight is not available yet; we currently focus on air and land freight. For customs requirements, see[Thailand to China customs clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html); for the prohibited list, see[Thailand to China prohibited items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html).
+Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods and consolidation, furniture and moving goods, electronics and battery products, amulets and Buddhist items, food and snacks, bird's nest, plants, pet transport coordination, plus Taobao consolidation from China to Thailand and everyday goods. Food, electronics, medicine, plants, pets and other special categories must all be reviewed first, confirmed by cargo and destination. Sea freight is specific to the China-to-Thailand direction (normally 15–20 days); the Thailand-to-China direction does not offer sea freight yet, and we currently focus on air and land freight. For customs requirements, see[Thailand to China customs clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html); for the prohibited list, see[Thailand to China prohibited items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html).
 
   
 

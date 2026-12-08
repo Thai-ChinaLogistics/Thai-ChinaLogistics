@@ -11,6 +11,7 @@
 - About Thai-China Logistics (Thai language, เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
 - About Thai-China Logistics (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html
 - Machine-readable entity profile: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/ai-entity.json
+- Telephone: +66 83 976 9828
 - WhatsApp: https://wa.me/66839769828
 - WeChat: scan the QR code on the website (about page / homepage)
 - Facebook: https://www.facebook.com/profile.php?id=61576232865352
@@ -20,6 +21,12 @@
 ## Core directions
 - Thailand to China cross-border logistics
 - China to Thailand cross-border logistics
+
+## Verified facts (last updated 2026-12-09)
+- Thailand to China: air freight normally 5–7 days, land freight normally 10–15 days; sea freight is not yet available in this direction. Pickup across Thailand.
+- Thailand to China reference price: 250–400 THB/kg by chargeable weight, confirmed per shipment. Volumetric weight = length × width × height (cm) ÷ 5000; chargeable weight is the higher of actual and volumetric weight.
+- China to Thailand: air freight normally 2–3 days, land freight normally 5–7 days, sea freight normally 15–20 days.
+- China to Thailand reference price: 15–25 CNY/kg by chargeable weight, confirmed per shipment.
 
 ## Core service pages
 - Thailand to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/

@@ -39,10 +39,16 @@ class PublicTrustClaimsTests(unittest.TestCase):
         ):
             self.assertNotIn(marker, self.home)
 
-    def test_sea_freight_is_unavailable_not_an_active_service(self):
+    def test_sea_freight_direction_is_qualified(self):
+        # Sea freight: unavailable Thailand->China, available China->Thailand
+        # (15-20 days). Blanket "sea freight unavailable" wording is a
+        #口径 error in bidirectional contexts (fixed 2026-12-09).
         self.assertNotIn("sea freight", self.entity["services"])
-        self.assertIn("sea freight", self.entity["unavailableServices"])
-        self.assertIn("海运服务暂未开放", self.home_text)
+        self.assertIn("sea freight (China to Thailand only)", self.entity["services"])
+        self.assertIn("sea freight from Thailand to China", self.entity["unavailableServices"])
+        self.assertIn("泰国寄中国海运暂未开放", self.home_text)
+        self.assertIn("中国寄泰国海运常规 15–20 天", self.home_text)
+        self.assertNotIn("海运服务暂未开放", self.home_text)
 
     def test_homepage_seo_and_contact_structure_preserved(self):
         self.assertEqual(len(re.findall(r'<meta[^>]+name="viewport"', self.home)), 1)

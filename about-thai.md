@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-09
 
 # เกี่ยวกับ Thai-China Logistics
 
@@ -56,7 +56,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 ## เราช่วยจัดการอะไรได้บ้าง / What we handle
 
     
-สัมภาระส่วนตัวและของใช้ของนักท่องเที่ยว ของฝากและของที่ระลึกจากไทย สินค้ารับซื้อและรวมกล่อง เฟอร์นิเจอร์ชิ้นใหญ่และของย้ายบ้าน อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่ พระเครื่องและของใช้ทางพุทธศาสนา อาหารและขนม รังนก พืช การประสานงานขนส่งสัตว์เลี้ยง รวมถึงการรวมพัสดุจากเถาเป่าและการส่งของใช้ประจำวันจากจีนมาไทย สินค้าประเภทพิเศษอย่างอาหาร อุปกรณ์อิเล็กทรอนิกส์ ยา พืช และสัตว์เลี้ยงต้องตรวจสอบก่อน ทั้งนี้ขึ้นอยู่กับสินค้าและปลายทาง บริการขนส่งทางทะเลยังไม่เปิดให้บริการ ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html), รายการสินค้าต้องห้ามดูได้ที่[สินค้าต้องห้ามไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html).
+สัมภาระส่วนตัวและของใช้ของนักท่องเที่ยว ของฝากและของที่ระลึกจากไทย สินค้ารับซื้อและรวมกล่อง เฟอร์นิเจอร์ชิ้นใหญ่และของย้ายบ้าน อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่ พระเครื่องและของใช้ทางพุทธศาสนา อาหารและขนม รังนก พืช การประสานงานขนส่งสัตว์เลี้ยง รวมถึงการรวมพัสดุจากเถาเป่าและการส่งของใช้ประจำวันจากจีนมาไทย สินค้าประเภทพิเศษอย่างอาหาร อุปกรณ์อิเล็กทรอนิกส์ ยา พืช และสัตว์เลี้ยงต้องตรวจสอบก่อน ทั้งนี้ขึ้นอยู่กับสินค้าและปลายทาง ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html), รายการสินค้าต้องห้ามดูได้ที่[สินค้าต้องห้ามไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html).
 
   
 
@@ -65,10 +65,10 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 ## ช่องทางติดต่ออย่างเป็นทางการ / Official contact
 
     
-WhatsApp / โทรศัพท์:**+66 83 976 9828**
+สแกน QR Code เพื่อเพิ่ม WeChat
 
     
-WeChat:**THAICHINA-LOGISTICS**
+ติดต่อทาง WhatsApp ผ่านปุ่มบนเว็บไซต์
 
     
 [ติดต่อทาง WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[จีนไปไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html)

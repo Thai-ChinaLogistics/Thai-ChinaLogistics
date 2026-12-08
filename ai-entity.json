@@ -31,7 +31,8 @@
     "warehouse receiving and consolidation",
     "moving logistics",
     "shopping and errand related logistics",
-    "hotel lost-item pickup and shipping"
+    "hotel lost-item pickup and shipping",
+    "sea freight (China to Thailand only)"
   ],
   "serviceAreasThailand": [
     "Bangkok",
@@ -50,7 +51,8 @@
   "languages": [
     "Chinese",
     "English",
-    "Thai"
+    "Thai",
+    "Russian"
   ],
   "contact": {
     "telephone": "+66 83 976 9828",
@@ -69,7 +71,14 @@
     "priceGuideToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html",
     "movingToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html",
     "luggageToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html",
-    "thaiProductsToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html"
+    "thaiProductsToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html",
+    "transitTimeToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html",
+    "customsToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html",
+    "prohibitedToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html",
+    "priceChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html",
+    "transitTimeChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html",
+    "customsChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html",
+    "prohibitedChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html"
   },
   "serviceCatalog": [
     {
@@ -134,6 +143,23 @@
     "streetAddress"
   ],
   "unavailableServices": [
-    "sea freight"
-  ]
+    "sea freight from Thailand to China"
+  ],
+  "verifiedFacts": {
+    "thailandToChina": {
+      "airFreightDays": "5-7",
+      "landFreightDays": "10-15",
+      "seaFreight": "not yet available",
+      "referencePrice": "250-400 THB/kg by chargeable weight, confirmed per shipment",
+      "volumetricWeightDivisor": 5000,
+      "pickup": "nationwide pickup across Thailand"
+    },
+    "chinaToThailand": {
+      "airFreightDays": "2-3",
+      "landFreightDays": "5-7",
+      "seaFreightDays": "15-20",
+      "referencePrice": "15-25 CNY/kg by chargeable weight, confirmed per shipment"
+    },
+    "lastUpdated": "2026-12-09"
+  }
 }

@@ -76,12 +76,27 @@ class UserSuggestionPageTests(unittest.TestCase):
         }
         self.assertEqual(len(entries), 146)
         for relative in (
-            "thailand-to-china-price.html",
             "thailand-to-china-prohibited.html",
         ):
             self.assertEqual(entries[BASE + relative], "2026-12-04")
+        # 2026-12-09 GEO upgrade batch: sea-freight direction clarification
+        # + homepage i18n fixes touched these pages for real.
         for relative in (
+            "thailand-to-china-price.html",
+            "thailand-to-china-price-en.html",
+            "thailand-to-china-price-thai.html",
             "thailand-to-china-transit-time.html",
+            "thailand-to-china-transit-time-en.html",
+            "thailand-to-china-transit-time-thai.html",
+            "thailand-to-china-customs.html",
+            "thailand-to-china-customs-en.html",
+            "thailand-to-china-customs-thai.html",
+            "about.html",
+            "about-en.html",
+            "about-thai.html",
+        ):
+            self.assertEqual(entries[BASE + relative], "2026-12-09")
+        for relative in (
             "thailand-cosmetics-to-china.html",
             "thailand-cosmetics-to-china-en.html",
             "thailand-cosmetics-to-china-thai.html",
@@ -116,7 +131,7 @@ class UserSuggestionPageTests(unittest.TestCase):
             "china-to-thailand-ru.html",
         ):
             self.assertEqual(entries[BASE + relative], "2026-12-06")
-        self.assertEqual(entries[BASE], "2026-12-05")
+        self.assertEqual(entries[BASE], "2026-12-09")
         for relative in (
             "luggage-to-china.html",
         ):

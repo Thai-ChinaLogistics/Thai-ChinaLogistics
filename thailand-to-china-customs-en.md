@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-09
 
 # How Does Customs Clearance Work for Thailand to China Shipping?
 
@@ -35,7 +35,7 @@ Food and snacks: ingredients, shelf life, original packaging, quantity and purpo
 
 ## How long does customs clearance take? Does it affect total transit time?
 
-Customs clearance time is included in the standard transit times: 5–7 days by air, 10–15 days by land. Complete documents, clear product names and quantities, and a consistent declared value mean shorter customs waits; incomplete documents, extra proof or a customs inspection extend total time. Preparing documents in advance and confirming shippable categories early is the most direct way to shorten the wait. Sea freight is not available yet; we currently focus on air and land freight.
+Customs clearance time is included in the standard transit times: 5–7 days by air, 10–15 days by land. Complete documents, clear product names and quantities, and a consistent declared value mean shorter customs waits; incomplete documents, extra proof or a customs inspection extend total time. Preparing documents in advance and confirming shippable categories early is the most direct way to shorten the wait. Sea freight is not available yet for Thailand-to-China shipping; we currently focus on air and land freight.
 
 ## How to start
 

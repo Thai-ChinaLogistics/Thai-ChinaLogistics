@@ -4,7 +4,7 @@
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
 
-> Updated: 2026-12-01
+> Updated: 2026-12-09
 
 # ส่งของจากไทยไปจีนราคาเท่าไหร่?
 
@@ -40,7 +40,7 @@
 | ขนส่งทางอากาศ | 5–7 วัน | ของด่วน พัสดุเล็ก ตัวอย่างสินค้า การเติมสต็อก สัมภาระนักท่องเที่ยว | รวดเร็ว เหมาะกับสินค้าที่ต้องการความรวดเร็ว |
 | ขนส่งทางบก | 10–15 วัน | ของชิ้นใหญ่ หลายกล่อง สินค้าจำนวนมาก ของย้ายบ้าน | เหมาะกับสินค้าที่มีขนาดใหญ่ น้ำหนักมาก และเวลาไม่เร่ง |
 
-ระยะเวลาปกติหมายถึงภาพรวมทั่วไปตั้งแต่รับของในไทยถึงจัดส่งในจีน จำนวนวันจริงขึ้นอยู่กับการตรวจสอบสินค้า เมืองรับของ รอบรถ พิธีการศุลกากร และปลายทางในจีน รายละเอียดระยะเวลาดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html). บริการขนส่งทางทะเลยังไม่เปิดให้บริการ ปัจจุบันให้บริการหลักคือ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html)และ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html).
+ระยะเวลาปกติหมายถึงภาพรวมทั่วไปตั้งแต่รับของในไทยถึงจัดส่งในจีน จำนวนวันจริงขึ้นอยู่กับการตรวจสอบสินค้า เมืองรับของ รอบรถ พิธีการศุลกากร และปลายทางในจีน รายละเอียดระยะเวลาดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html). เส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html)และ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html).
 
 ## ส่งของจากไทยไปจีนแบบรวมภาษีกับไม่รวมภาษีต่างกันอย่างไร?
 

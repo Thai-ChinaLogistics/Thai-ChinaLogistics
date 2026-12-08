@@ -100,7 +100,7 @@ const SITE_TRANSLATIONS = {
         processSection: {
           label: '寄件流程',
           title: '泰国发中国 / 中国发泰国，只需 6 步',
-          desc: '清晰流程，让客户第一次跨境寄件也能轻松完成。支持泰中双向空运、陆运咨询，海运暂未开放。',
+          desc: '清晰流程，让客户第一次跨境寄件也能轻松完成。支持泰中双向空运、陆运咨询；泰国寄中国海运暂未开放，中国寄泰国海运常规 15–20 天。',
           steps: [
             { title: '联系客服询价', desc: '提供货物类型、重量、尺寸、目的地及是否需要上门取件。' },
             { title: '确认运输方案', desc: '根据货物类型选择包税、不含税、商业货物或个人行李方案。' },
@@ -166,7 +166,7 @@ const SITE_TRANSLATIONS = {
         transportSection: {
           label: '运输方式',
           title: '运输方式：空运与陆运',
-          desc: '我们目前主做泰国发中国、中国发泰国双向空运与陆运服务；海运服务暂未开放，实际收货时间以通知为准。客户可根据货物紧急程度、预算和货物体积选择合适线路。',
+          desc: '我们目前主做泰国发中国、中国发泰国双向空运与陆运服务；泰国寄中国海运暂未开放，中国寄泰国海运常规 15–20 天，实际收货时间以通知为准。客户可根据货物紧急程度、预算和货物体积选择合适线路。',
           cards: [
             { badge: '主推', title: '空运极速线路', strong: '泰中双向空运', desc: '适合泰国发中国或中国发泰国的高时效需求、游客行李、代购补货、高价值商品、商业样品等货物。' },
             { badge: '经济', title: '陆运经济线路', strong: '陆运 10–15 天，逐票确认', desc: '适合大件、批量货物及长期合作客户，陆运常规时效 10–15 天，具体时效需根据货物、城市、清关和线路逐票确认，以实际情况为准。' }
@@ -244,7 +244,7 @@ const SITE_TRANSLATIONS = {
           title: '常见问题',
           desc: '提前了解寄件、计费、清关、取件与包装相关问题。',
           items: [
-            { q: '泰国发中国、中国发泰国一般多久到？', a: '时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询，海运暂未开放，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。' },
+            { q: '泰国发中国、中国发泰国一般多久到？', a: '时效需按方向、线路、城市和货物类型确认；空运、陆运可咨询；泰国寄中国海运暂未开放，中国寄泰国海运常规 15–20 天，具体以货物类型、清关情况、目的地城市、航班或船期安排和节假日为准。' },
             { q: '可以上门取件吗？', a: '可以。曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等泰国主要城市，全泰国区域均可上门取件服务，不限地区根据具体地址确认取件时间和费用。' },
             { q: '哪些东西可以寄？', a: '个人物品、衣服、食品、美妆、佛牌佛像、文件、电子产品、奢侈品等多数品类可以咨询，但不同货物要求不同。' },
             { q: '运费怎么计算？', a: '通常根据实际重量和体积重量取较大值，并结合货物类型、清关方式、目的地、包装和取件需求综合报价。' },
@@ -254,6 +254,13 @@ const SITE_TRANSLATIONS = {
             { q: '植物、电脑、笔记本、平板、手机等电子产品可以邮寄吗？', a: '部分植物、药品以及电脑、笔记本、平板、手机等电子产品可以先咨询邮寄，但需根据具体品类、是否带电池、成分、数量及中国清关要求审核确认，发货前请先提供图片与详细信息。' },
             { q: '需要提供身份证吗？', a: '部分货物和清关方式可能需要收件人身份信息，具体以实际货物类型和清关要求为准。' }
           ]
+        },
+        directAnswer: {
+          title: '直接答案：泰国寄中国要多久？',
+          body: '泰国寄中国，空运常规时效 5–7 天，陆运常规时效 10–15 天，全泰国上门取件。费用根据货物类型、重量、体积、目的地及清关方式综合计算，建议提交信息获取专属报价。'
+        },
+        cityLinks: {
+          title: '按城市与服务查看方案'
         },
         wechatModal: {
           title: '微信咨询',
@@ -299,7 +306,7 @@ const SITE_TRANSLATIONS = {
         heroEyebrow: 'Thailand ↔ China Door-to-Door Logistics',
         heroMain: 'Thailand to China Shipping',
         heroSub: 'China to Thailand Two-Way Logistics',
-        heroDesc: 'We specialize in two-way cross-border logistics between Thailand and China, covering air freight and land freight currently unavailable. Our service covers Bangkok, Phuket, Chiang Mai, Pattaya, Samui, Hat Yai, Chiang Rai and other major Thai cities, with pickup available in most areas of Thailand and China-to-Thailand shipping consultation by city and cargo type.',
+        heroDesc: 'Thai-China Logistics is the Thailand↔China door-to-door express line brand behind this website, and this site is the official website of Thai-China Logistics. We specialize in two-way cross-border logistics between Thailand and China, currently focused on air and land freight, with professional service. We cover Bangkok, Phuket, Chiang Mai, Pattaya, Samui, Hat Yai, Chiang Rai, Rayong, Krabi, Hua Hin and other major Thai cities, with pickup available in most areas of Thailand; China-to-Thailand shipping can be consulted by city, cargo type, transit time and budget.',
         heroBtns: ['Get a Quote Now','View Services'],
         heroPanel: {
           pills: ['Thailand-China Two-Way Routes', 'CN-TH Bilingual Support', 'Professional Service'],
@@ -452,7 +459,7 @@ const SITE_TRANSLATIONS = {
         transportSection: {
           label: 'Transport Mode',
           title: 'Transport Options: Air / Land Consultation',
-          desc: 'We currently focus on two-way Thailand-China air and land freight. Sea freight is currently unavailable, and actual acceptance depends on the latest notice.',
+          desc: 'We currently focus on two-way Thailand-China air and land freight. Sea freight is specific to the China-to-Thailand direction (normally 15–20 days); the Thailand-to-China direction does not offer sea freight yet, and actual acceptance depends on the latest notice.',
           cards: [
             { badge: 'Recommended', title: 'Express Air Freight', strong: 'Thailand-China Two-Way Air Freight', desc: 'Suitable for urgent Thailand-to-China or China-to-Thailand shipments, tourist luggage, restocking for personal shoppers, high-value goods and commercial samples.' },
             { badge: 'Economy', title: 'Economy Land Freight', strong: 'Land Freight: 10-15 Days, Confirm Timing', desc: 'Suitable for bulky cargo, batch shipments and long-term cooperation. Land transit time is usually 10-15 days; the exact time is subject to shipment review, depending on cargo type, city and actual route.' },
@@ -474,7 +481,7 @@ const SITE_TRANSLATIONS = {
           title: 'Pricing and Delivery Time',
           desc: 'Fees are calculated based on cargo type, weight, volume, destination and customs method. We recommend submitting your details to receive a custom quotation.',
           formulaMain: 'Charging Method:',
-          formulaSub: 'Actual weight and volumetric weight are compared, and the higher one is used as the final billable weight.',
+          formulaSub: 'Actual weight and volumetric weight are compared, and the higher one is used as the final chargeable weight.',
           timelineCards: [
             { badge: 'Timeline', title: 'Thailand-China Two-Way Air Freight', desc: 'Suitable for urgent Thailand-to-China or China-to-Thailand shipments, restocking, tourist luggage and high-value goods.' },
             { badge: 'Land Freight', title: 'Land Freight: 10-15 Days, Confirm Timing', desc: 'As the route may pass through multiple countries, customs inspection standards may vary and delivery time can be longer. Actual timing is subject to the real situation.' },
@@ -491,7 +498,7 @@ const SITE_TRANSLATIONS = {
             conclusionEnd: '.'
           },
           cards: [
-            { title: 'International Shipping Fee', desc: 'Calculated according to billable weight, route, cargo type and shipping plan.' },
+            { title: 'International Shipping Fee', desc: 'Calculated according to chargeable weight, route, cargo type and shipping plan.' },
             { title: 'Customs & Taxes', desc: 'You may choose a tax-included plan or a non-tax declaration plan. Requirements vary by cargo type.' },
             { title: 'Packing & Pickup Fee', desc: 'Calculated according to whether door pickup, cartons, reinforced packing, wooden crate packing and other services are needed.' },
             { title: 'Destination Delivery', desc: 'After customs clearance, cargo is handed over to a local courier or logistics provider in the destination country. Remote areas require separate confirmation.' }
@@ -530,7 +537,7 @@ const SITE_TRANSLATIONS = {
           title: 'Frequently Asked Questions',
           desc: 'Learn in advance about shipping time, pricing, customs clearance, pickup and packing-related questions.',
           items: [
-            { q: 'How long does Thailand-China two-way shipping usually take?', a: 'Delivery time depends on direction, route, city, cargo type, customs clearance, flight or vessel schedule and holidays. Air and land freight can be discussed; sea freight is currently unavailable.' },
+            { q: 'How long does Thailand-China two-way shipping usually take?', a: 'Delivery time depends on direction, route, city, cargo type, customs clearance, flight or vessel schedule and holidays. Air and land freight can be discussed; sea freight is specific to the China-to-Thailand direction (normally 15–20 days); the Thailand-to-China direction does not offer sea freight yet.' },
             { q: 'Can you provide door pickup?', a: 'Yes. We provide door pickup in Bangkok, Phuket, Chiang Mai, Pattaya, Samui, Hat Yai, Chiang Rai and other major cities across Thailand. Pickup time and fees are confirmed according to the specific address.' },
             { q: 'What items can be shipped?', a: 'Most categories such as personal items, clothing, food, cosmetics, amulets, documents, electronics and luxury goods can be consulted, but requirements vary depending on the cargo type.' },
             { q: 'How is shipping cost calculated?', a: 'It is usually quoted based on the greater of actual weight and volumetric weight, combined with cargo type, customs method, destination, packing and pickup requirements.' },
@@ -540,6 +547,13 @@ const SITE_TRANSLATIONS = {
             { q: 'Can plants, computers, laptops, tablets, mobile phones and other electronics be shipped?', a: 'Some plants, medicines, computers, laptops, tablets, mobile phones and other electronics can be consulted for shipping first. Final acceptance depends on the exact item category, battery status, ingredients, quantity and China customs requirements. Please provide photos and detailed information before shipping.' },
             { q: 'Is an ID card required?', a: 'Some cargo types and customs methods may require the recipient’s identity information. This depends on the actual cargo type and customs requirements.' }
           ]
+        },
+        directAnswer: {
+          title: 'Direct answer: How long does shipping from Thailand to China take?',
+          body: 'Shipping from Thailand to China normally takes 5–7 days by air freight and 10–15 days by land freight, with pickup across Thailand. The price is calculated per shipment based on cargo type, weight, volume, destination and customs clearance method — send your details for a dedicated quote.'
+        },
+        cityLinks: {
+          title: 'Browse options by city and service'
         },
         wechatModal: {
           title: 'WeChat Inquiry',
@@ -578,14 +592,14 @@ const SITE_TRANSLATIONS = {
       th: {
         topbarLine1: 'โลจิสติกส์ไทย ↔ จีน | กรุงเทพฯ · ภูเก็ต · เชียงใหม่ · พัทยา · สมุย · หาดใหญ่ · เชียงราย | รับถึงที่',
         topbarLine2: 'จีน / ไทย / อังกฤษ | ขอใบเสนอราคาออนไลน์',
-        metaTitle: 'โลจิสติกส์ไทยไปจีน | ขนส่งทางอากาศและทางบกแบบถึงที่',
+        metaTitle: 'โลจิสติกส์ไทยไปจีน | ขนส่งทางอากาศและทางบกถึงหน้าประตู',
         metaDesc: 'ส่งของจากไทยไปจีน ทางอากาศ 5–7 วัน ทางบก 10–15 วัน รับพัสดุถึงที่ทั่วประเทศไทย ราคาประเมินตามสินค้าและวิธีขนส่ง บริการโลจิสติกส์สองทางไทย-จีน',
         brandSubtitle: 'ผู้เชี่ยวชาญโลจิสติกส์สองทาง ไทย-จีน',
         nav: ['รูปแบบขนส่ง','บริการ','ราคาและระยะเวลา','ศุลกากร','จัดซื้อสินค้าไทย','เคสลูกค้า','รีวิวลูกค้า','คำถามที่พบบ่อย','ขอราคา'],
         heroEyebrow: 'โลจิสติกส์สองทางไทย-จีนถึงหน้าประตู',
         heroMain: 'ส่งไทยไปจีน',
         heroSub: 'ส่งจีนมาไทยสองทาง',
-        heroDesc: 'เราเชี่ยวชาญด้านโลจิสติกส์สองทางระหว่างไทยและจีน ครอบคลุมการขนส่งทางอากาศและทางบก โดยบริการขนส่งทางทะเลยังไม่เปิด ให้บริการครอบคลุมกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา สมุย หาดใหญ่ เชียงราย และเมืองสำคัญอื่น ๆ พร้อมบริการรับพัสดุถึงที่ในหลายพื้นที่ทั่วประเทศไทย และให้คำปรึกษาการส่งจากจีนมาไทยตามเมืองและประเภทสินค้า',
+        heroDesc: 'Thai-China Logistics คือแบรนด์บริการขนส่งด่วนถึงหน้าประตูระหว่างไทย↔จีนของเว็บไซต์นี้ และเว็บไซต์นี้คือเว็บไซต์ทางการของ Thai-China Logistics เราเชี่ยวชาญด้านโลจิสติกส์ข้ามพรมแดนสองทางระหว่างไทยและจีน โดยปัจจุบันเน้นการขนส่งทางอากาศและทางบก พร้อมบริการอย่างมืออาชีพ เราให้บริการครอบคลุมกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา สมุย หาดใหญ่ เชียงราย ระยอง กระบี่ หัวหิน และเมืองสำคัญอื่น ๆ ของไทย พร้อมบริการรับพัสดุถึงที่ในหลายพื้นที่ทั่วประเทศไทย ส่วนการส่งจากจีนมาไทยสามารถสอบถามตามเมือง ประเภทสินค้า ระยะเวลา และงบประมาณ',
         heroBtns: ['ขอใบเสนอราคา','ดูบริการ'],
         heroPanel: {
           pills: ['รับของถึงที่ทั่วประเทศไทย', 'บริการภาษาจีน-ไทย', 'บริการมืออาชีพ'],
@@ -672,7 +686,7 @@ const SITE_TRANSLATIONS = {
         processSection: {
           label: 'ขั้นตอนการส่งของ',
           title: 'ส่งไทยไปจีน / จีนมาไทย เพียง 6 ขั้นตอน',
-          desc: 'ขั้นตอนชัดเจน ทำให้ลูกค้าที่ส่งของข้ามประเทศครั้งแรกดำเนินการได้ง่าย รองรับบริการทางอากาศและทางบก ส่วนทางทะเลยังไม่เปิดให้บริการ',
+          desc: 'ขั้นตอนชัดเจน ทำให้ลูกค้าที่ส่งของข้ามประเทศครั้งแรกดำเนินการได้ง่าย รองรับบริการทางอากาศและทางบก ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล',
           steps: [
             { title: 'ติดต่อขอราคา', desc: 'แจ้งประเภทสินค้า น้ำหนัก ขนาด ปลายทาง และความต้องการรับของถึงที่' },
             { title: 'ยืนยันแผนขนส่ง', desc: 'เลือกแผนรวมภาษี ไม่รวมภาษี สินค้าเชิงพาณิชย์ หรือกระเป๋าส่วนตัวตามประเภทสินค้า' },
@@ -738,7 +752,7 @@ const SITE_TRANSLATIONS = {
         transportSection: {
           label: 'รูปแบบขนส่ง',
           title: 'รูปแบบการขนส่ง: ทางอากาศ / ทางบก',
-          desc: 'ปัจจุบันเราเน้นบริการขนส่งสองทางไทย-จีนทางอากาศและทางบก ส่วนทางทะเลยังไม่เปิดให้บริการ โดยการรับสินค้าจริงขึ้นอยู่กับประกาศล่าสุด',
+          desc: 'ปัจจุบันเราเน้นบริการขนส่งสองทางไทย-จีนทางอากาศและทางบก ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล โดยการรับสินค้าจริงขึ้นอยู่กับประกาศล่าสุด',
           cards: [
             { badge: 'แนะนำ', title: 'ขนส่งทางอากาศแบบด่วน', strong: 'ถึงจีนภายใน 5-7 วัน', desc: 'เหมาะสำหรับสินค้าที่ต้องการความรวดเร็ว กระเป๋าเดินทางนักท่องเที่ยว สินค้าเติมสต็อกของลูกค้ารับหิ้ว สินค้ามูลค่าสูง และตัวอย่างสินค้าเชิงพาณิชย์ที่ต้องส่งถึงจีนอย่างรวดเร็ว' },
             { badge: 'ประหยัด', title: 'ขนส่งทางบกแบบประหยัด', strong: 'ถึงจีนภายใน 10-15 วัน ยืนยันก่อนส่ง', desc: 'เหมาะสำหรับสินค้าขนาดใหญ่ สินค้าหลายล็อต และลูกค้าระยะยาว ระยะเวลาทางบกโดยทั่วไป 10-15 วัน ขึ้นอยู่กับประเภทสินค้า เมือง และเส้นทางจริง โปรดยืนยันระยะเวลาก่อนส่ง' },
@@ -816,7 +830,7 @@ const SITE_TRANSLATIONS = {
           title: 'คำถามที่พบบ่อย',
           desc: 'ทำความเข้าใจล่วงหน้าเกี่ยวกับระยะเวลาจัดส่ง การคิดค่าบริการ ศุลกากร การรับของ และการแพ็กสินค้า',
           items: [
-            { q: 'ส่งไทยไปจีนหรือจีนมาไทยใช้เวลากี่วัน?', a: 'ระยะเวลาขึ้นอยู่กับทิศทาง เส้นทาง เมือง ประเภทสินค้า การเคลียร์ศุลกากร ตารางบินหรือตารางเรือ และวันหยุด สอบถามแผนทางอากาศและทางบกได้ ส่วนทางทะเลยังไม่เปิดให้บริการ' },
+            { q: 'ส่งไทยไปจีนหรือจีนมาไทยใช้เวลากี่วัน?', a: 'ระยะเวลาขึ้นอยู่กับทิศทาง เส้นทาง เมือง ประเภทสินค้า การเคลียร์ศุลกากร ตารางบินหรือตารางเรือ และวันหยุด สอบถามแผนทางอากาศและทางบกได้ ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล' },
             { q: 'มีบริการรับของถึงที่หรือไม่?', a: 'มี เราให้บริการรับของถึงที่ในกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา สมุย หาดใหญ่ เชียงราย และเมืองสำคัญอื่น ๆ ทั่วไทย โดยยืนยันเวลาและค่าบริการตามที่อยู่จริง' },
             { q: 'สามารถส่งของประเภทใดได้บ้าง?', a: 'ของใช้ส่วนตัว เสื้อผ้า อาหาร เครื่องสำอาง พระเครื่อง เอกสาร อุปกรณ์อิเล็กทรอนิกส์ และสินค้าลักชัวรี่หลายประเภทสามารถสอบถามได้ แต่ข้อกำหนดจะแตกต่างกันตามประเภทสินค้า' },
             { q: 'ค่าส่งคำนวณอย่างไร?', a: 'โดยทั่วไปจะพิจารณาน้ำหนักจริงและน้ำหนักปริมาตร โดยใช้ค่าน้ำหนักที่สูงกว่า และรวมถึงประเภทสินค้า วิธีการเคลียร์ศุลกากร ปลายทาง การแพ็ก และความต้องการรับของ' },
@@ -826,6 +840,13 @@ const SITE_TRANSLATIONS = {
             { q: 'พืช คอมพิวเตอร์ โน้ตบุ๊ก แท็บเล็ต โทรศัพท์มือถือ และอุปกรณ์อิเล็กทรอนิกส์อื่น ๆ สามารถส่งได้หรือไม่?', a: 'พืชบางชนิด ยาบางประเภท รวมถึงคอมพิวเตอร์ โน้ตบุ๊ก แท็บเล็ต โทรศัพท์มือถือ และอุปกรณ์อิเล็กทรอนิกส์อื่น ๆ สามารถสอบถามการจัดส่งได้ก่อน แต่ต้องตรวจสอบตามประเภทสินค้า สถานะแบตเตอรี่ ส่วนประกอบ ปริมาณ และข้อกำหนดศุลกากรจีน กรุณาส่งรูปสินค้าและรายละเอียดก่อนจัดส่ง' },
             { q: 'จำเป็นต้องใช้บัตรประชาชนหรือไม่?', a: 'สินค้าบางประเภทและวิธีการเคลียร์ศุลกากรบางแบบอาจต้องใช้ข้อมูลยืนยันตัวตนของผู้รับ ขึ้นอยู่กับประเภทสินค้าจริงและข้อกำหนดของศุลกากร' }
           ]
+        },
+        directAnswer: {
+          title: 'คำตอบโดยตรง: ส่งของจากไทยไปจีนใช้เวลากี่วัน?',
+          body: 'ส่งของจากไทยไปจีน ทางอากาศปกติ 5–7 วัน ทางบกปกติ 10–15 วัน รับพัสดุถึงที่ทั่วประเทศไทย ค่าขนส่งคำนวณตามประเภทสินค้า น้ำหนัก ปริมาตร ปลายทาง และวิธีเคลียร์ศุลกากร แนะนำให้ส่งข้อมูลเพื่อขอใบเสนอราคาเฉพาะรายการ'
+        },
+        cityLinks: {
+          title: 'ดูแผนตามเมืองและบริการ'
         },
         wechatModal: {
           title: 'สอบถามผ่าน WeChat',
@@ -956,7 +977,7 @@ const SITE_TRANSLATIONS = {
         processSection: {
           label: 'Как отправить груз',
           title: 'Доставка Таиланд–Китай / Китай–Таиланд всего за 6 шагов',
-          desc: 'Понятный процесс: даже первая трансграничная отправка пройдёт легко. Поддерживаются консультации по авиа- и наземной доставке в обе стороны; морская доставка пока недоступна.',
+          desc: 'Понятный процесс: даже первая трансграничная отправка пройдёт легко. Поддерживаются консультации по авиа- и наземной доставке в обе стороны; морская доставка доступна только в направлении из Китая в Таиланд (обычно 15–20 дней); в обратном направлении, из Таиланда в Китай, морская доставка пока не предлагается.',
           steps: [
             { title: 'Свяжитесь с нами для расчёта цены', desc: 'Укажите тип груза, вес, размеры, пункт назначения и нужен ли забор груза на дому.'},
             { title: 'Подтвердите схему доставки', desc: 'В зависимости от типа груза выберите схему с включёнными налогами или схему декларирования без налогов — для коммерческих грузов или личного багажа.'},
@@ -1022,7 +1043,7 @@ const SITE_TRANSLATIONS = {
         transportSection: {
           label: 'Способы доставки',
           title: 'Способы доставки: авиа и наземная',
-          desc: 'Сейчас мы работаем в основном с двусторонней авиа- и наземной доставкой Таиланд–Китай; морская доставка пока недоступна, фактические сроки приёма груза — по уведомлению. Клиенты могут выбрать подходящий маршрут по срочности, бюджету и объёму груза.',
+          desc: 'Сейчас мы работаем в основном с двусторонней авиа- и наземной доставкой Таиланд–Китай; морская доставка доступна только в направлении из Китая в Таиланд (обычно 15–20 дней); в обратном направлении, из Таиланда в Китай, морская доставка пока не предлагается, фактические сроки приёма груза — по уведомлению. Клиенты могут выбрать подходящий маршрут по срочности, бюджету и объёму груза.',
           cards: [
             { badge: 'Рекомендуем', title: 'Экспресс-авиадоставка', strong: 'Двусторонняя авиадоставка Таиланд–Китай', desc: 'Подходит для срочных отправок Таиланд–Китай и Китай–Таиланд, багажа туристов, пополнения запасов при закупках, ценных товаров, коммерческих образцов и других грузов.'},
             { badge: 'Экономно', title: 'Экономная наземная доставка', strong: 'Наземная доставка 10–15 дней, срок уточняется', desc: 'Подходит для крупногабаритных грузов, оптовых отправок и долгосрочного сотрудничества; обычный срок наземной доставки — 10–15 дней, точный срок уточняется для каждой отправки в зависимости от груза, города, таможенного оформления и маршрута.'}
@@ -1100,7 +1121,7 @@ const SITE_TRANSLATIONS = {
           title: 'Частые вопросы',
           desc: 'Заранее узнайте о сроках доставки, расчёте стоимости, таможенном оформлении, заборе груза и упаковке.',
           items: [
-            { q: 'Сколько обычно занимает доставка Таиланд–Китай и Китай–Таиланд?', a: 'Срок уточняется по направлению, маршруту, городу и типу груза; доступны консультации по авиа- и наземной доставке, морская доставка пока недоступна; точный срок зависит от типа груза, таможенного оформления, города назначения, расписания рейсов или судов и праздников.'},
+            { q: 'Сколько обычно занимает доставка Таиланд–Китай и Китай–Таиланд?', a: 'Срок уточняется по направлению, маршруту, городу и типу груза; доступны консультации по авиа- и наземной доставке, морская доставка доступна только в направлении из Китая в Таиланд (обычно 15–20 дней); в обратном направлении, из Таиланда в Китай, морская доставка пока не предлагается; точный срок зависит от типа груза, таможенного оформления, города назначения, расписания рейсов или судов и праздников.'},
             { q: 'Возможен ли забор груза на дому?', a: 'Да. Бангкок, Пхукет, Чиангмай, Паттайя, Самуи, Хатъяй, Чианграй, Районг, Краби, Хуахин и другие крупные города Таиланда — забор груза на дому доступен по всему Таиланду, без ограничения региона; время забора и стоимость уточняются по конкретному адресу.'},
             { q: 'Какие товары можно отправлять?', a: 'Личные вещи, одежду, продукты, косметику, амулеты и статуи Будды, документы, электронику, люксовые товары и большинство других категорий можно уточнить, но требования различаются по типу груза.'},
             { q: 'Как рассчитывается стоимость доставки?', a: 'Обычно за основу берётся больший из фактического и объёмного веса, а также учитываются тип груза, способ таможенного оформления, пункт назначения, упаковка и необходимость забора груза.'},
@@ -1110,6 +1131,13 @@ const SITE_TRANSLATIONS = {
             { q: 'Можно ли отправлять растения, компьютеры, ноутбуки, планшеты, мобильные телефоны и другую электронику?', a: 'Некоторые растения, лекарства, а также компьютеры, ноутбуки, планшеты, мобильные телефоны и другую электронику можно предварительно уточнить для отправки, но решение зависит от конкретной категории, наличия аккумулятора, состава, количества и требований таможенного оформления Китая; перед отправкой пришлите фото и подробную информацию.'},
             { q: 'Нужен ли паспорт или удостоверение личности?', a: 'Для некоторых грузов и способов таможенного оформления могут потребоваться данные удостоверения личности получателя — в зависимости от фактического типа груза и требований таможенного оформления.'}
           ]
+        },
+        directAnswer: {
+          title: 'Прямой ответ: Сколько времени занимает доставка из Таиланда в Китай?',
+          body: 'Доставка из Таиланда в Китай: авиадоставка — обычно 5–7 дней, наземная доставка — 10–15 дней, забор груза на дому по всему Таиланду. Стоимость рассчитывается по каждой отправке по типу груза, весу, объёму, пункту назначения и способу таможенного оформления; пришлите данные для индивидуального расчёта.'
+        },
+        cityLinks: {
+          title: 'Схемы по городам и услугам'
         },
         wechatModal: {
           title: 'Запрос через WeChat',
