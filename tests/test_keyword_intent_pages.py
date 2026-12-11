@@ -74,7 +74,7 @@ class UserSuggestionPageTests(unittest.TestCase):
             node.findtext(f"{ns}loc"): node.findtext(f"{ns}lastmod")
             for node in root.findall(f"{ns}url")
         }
-        self.assertEqual(len(entries), 146)
+        self.assertEqual(len(entries), 153)
         for relative in (
             "thailand-to-china-prohibited.html",
         ):
@@ -141,8 +141,25 @@ class UserSuggestionPageTests(unittest.TestCase):
             "moving-to-china.html"
         ):
             self.assertEqual(entries[BASE + relative], "2026-12-01")
+        # 2026-12-12 hreflang C-class: 7 missing Thai pages built; 14 ?lang=th hreflang repointed.
+        for relative in (
+            "bird-nest-to-china-thai.html",
+            "buddhist-amulets-to-china-thai.html",
+            "chiang-rai-to-china-thai.html",
+            "electronics-to-china-thai.html",
+            "koh-samui-to-china-thai.html",
+            "thailand-pets-to-china-thai.html",
+            "thailand-plants-to-china-thai.html",
+        ):
+            self.assertEqual(entries[BASE + relative], "2026-12-12")
+        # 2026-12-11 GEO wrap-up: bangkok/phuket meta descriptions shortened
+        # to the validator-pinned lengths (82/81 chars); real edit, lastmod updated.
         for relative in (
             "bangkok-to-china.html",
+            "phuket-to-china.html",
+        ):
+            self.assertEqual(entries[BASE + relative], "2026-12-11")
+        for relative in (
             "rayong-to-china.html", "krabi-to-china.html",
             "hua-hin-to-china.html",
         ):
