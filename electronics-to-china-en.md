@@ -36,13 +36,17 @@ Different devices and battery configurations may face different transport restri
 **1. Share cargo details**Send photos, category, quantity, weight and dimensions.**2. Share route details**Provide the pickup address in Thailand and final destination in China.**3. Confirm acceptance and quote**The cargo is reviewed before transport mode, price, packing and estimated transit are confirmed.
 ## Frequently asked questions
 
-### Can phones be shipped from Thailand to China?
+### Can phones, computers, cameras or game consoles be shipped from Thailand to China?
 
-Send the model, quantity, battery information and photos for review against the current route.
+Share the brand and model, quantity, battery details, value and photos first; our team reviews them against the current route.
 
-### How should laptops be packed?
+### How should high-value electronics be packed?
 
-Use cushioning to protect the screen and corners and reinforce the outer carton when needed.
+Use the original packaging where possible, or ample shock-absorbing material, protecting the screen, lens, corners and ports, and reinforce the outer carton when needed.
+
+### Can a phone or computer left behind at a hotel be picked up and shipped back to China?
+
+Share the hotel address, contact person, pickup authorisation or proof and device details first; local pickup and the battery-goods route are confirmed before shipping.
 
 ### Can spare batteries be included?
 

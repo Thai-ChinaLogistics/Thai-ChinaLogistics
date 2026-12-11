@@ -8069,17 +8069,21 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 ## คำถามที่พบบ่อย
 
-### พระเครื่องไทยส่งไปจีนได้ไหม?
+### พระเครื่อง ลูกประคำ และกล่องพระเครื่องส่งไปด้วยกันได้ไหม?
 
-พระเครื่องที่เป็นสินค้าทั่วไปสามารถส่งข้อมูลให้ตรวจสอบได้ โดยการรับส่งจริงขึ้นอยู่กับข้อกำหนดปัจจุบัน
+สินค้าทั่วไปสามารถส่งรูปภาพ วัสดุ จำนวน และมูลค่าเป็นชุดให้ตรวจสอบก่อน เพื่อยืนยันการแพ็กและเส้นทาง
 
-### พระพุทธรูปแพ็กอย่างไรไม่ให้เสียหาย?
+### พระพุทธรูปและของบูชาที่แตกหักง่ายป้องกันความเสียหายระหว่างขนส่งอย่างไร?
 
-เลือกวัสดุกันกระแทก การยึด และเสริมกล่องตามวัสดุ ขนาด น้ำหนัก และความเปราะ
+เลือกวัสดุกันกระแทก การยึด การป้องกันมุม และเสริมกล่องภายนอกตามวัสดุ ขนาด และความเปราะ
+
+### ของใช้ทางศาสนาที่ซื้อจากวัดหรือร้านค้า สามารถฝากไปรับแล้วส่งไปจีนได้ไหม?
+
+กรุณาแจ้งที่อยู่รับของ ผู้ติดต่อ ข้อมูลสินค้า และหลักฐานการซื้อก่อน เพื่อยืนยันการรับของในพื้นที่และการตรวจสอบสินค้าก่อนส่งต่อ
 
 ### พระเครื่องเก่าหรือมีมูลค่าสูงทำอย่างไร?
 
-ควรแจ้งอายุ มูลค่า และข้อมูลที่มาเพื่อให้ตรวจสอบข้อกำหนดพิเศษก่อน
+ควรแจ้งอายุ มูลค่า และที่มาล่วงหน้า หากจำเป็นให้ตรวจสอบข้อกำหนดที่เกี่ยวข้องก่อน ไม่ควรดำเนินการเหมือนสินค้าใหม่ทั่วไป
 
 ## Related pages
 
@@ -8091,9 +8095,9 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 ---
 
-# ส่งของจากเชียงรายไปจีน ราคาเท่าไหร่ กี่วันถึง | Thai-China Logistics
+# ส่งของจากเชียงรายไปจีน | รับของถึงที่ ทางอากาศและทางบก | Thai-China Logistics
 
-> ส่งของจากเชียงรายไปจีน อัตราค่าขนส่งอ้างอิงประมาณ 250–400 บาทต่อกิโลกรัม ขนส่งทางอากาศ 5–7 วัน ทางบก 10–15 วัน สามารถรับของถึงที่ได้ที่โรงแรม โฮมสเตย์ บ้าน หรือร้านค้า
+> บริการส่งของจากเชียงรายไปจีน สามารถสอบถามรับของ ขนส่งทางอากาศ ทางบก และจัดส่งปลายทางในจีน เหมาะกับของใช้ส่วนตัว สัมภาระท่องเที่ยว สินค้าท้องถิ่น และการส่งเชิงพาณิชย์ โดยต้องตรวจสอบสินค้า ราคา และระยะเวลาจริงก่อนส่ง
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china-thai.html
 
@@ -8199,13 +8203,17 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 ## คำถามที่พบบ่อย
 
-### โทรศัพท์ส่งจากไทยไปจีนได้ไหม?
+### โทรศัพท์ คอมพิวเตอร์ กล้องถ่ายรูป หรือเครื่องเล่นเกมส่งจากไทยไปจีนได้ไหม?
 
-ส่งรุ่น จำนวน ข้อมูลแบตเตอรี่ และรูปเพื่อให้ตรวจสอบกับเส้นทางปัจจุบัน
+แจ้งยี่ห้อและรุ่น จำนวน ข้อมูลแบตเตอรี่ มูลค่า และรูปภาพก่อน เพื่อให้ตรวจสอบกับเส้นทางปัจจุบัน
 
-### โน้ตบุ๊กควรแพ็กอย่างไร?
+### อุปกรณ์อิเล็กทรอนิกส์มูลค่าสูงควรแพ็กอย่างไร?
 
-ใช้วัสดุกันกระแทก ป้องกันหน้าจอและมุม และเสริมกล่องภายนอกเมื่อจำเป็น
+แนะนำให้ใช้บรรจุภัณฑ์เดิมหรือวัสดุกันกระแทกอย่างเพียงพอ ป้องกันหน้าจอ เลนส์ มุม และพอร์ตเชื่อมต่อ และเสริมกล่องภายนอกเมื่อจำเป็น
+
+### โทรศัพท์หรือคอมพิวเตอร์ที่ลืมไว้ที่โรงแรม สามารถช่วยไปรับแล้วส่งกลับจีนได้ไหม?
+
+แจ้งที่อยู่โรงแรม ผู้ติดต่อ หนังสือมอบอำนาจ/หลักฐานการรับของ และข้อมูลอุปกรณ์ก่อน เพื่อยืนยันการรับของในพื้นที่และเส้นทางสินค้าที่มีแบตเตอรี่ก่อนจัดส่ง
 
 ### แบตเตอรี่สำรองส่งรวมได้หรือไม่?
 
@@ -8221,9 +8229,9 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 ---
 
-# ส่งของจากเกาะสมุยไปจีน ราคาเท่าไหร่ กี่วันถึง | Thai-China Logistics
+# ส่งของจากเกาะสมุยไปจีน | รับของถึงที่ ทางอากาศและทางบก | Thai-China Logistics
 
-> ส่งของจากเกาะสมุยไปจีน อัตราค่าขนส่งอ้างอิงประมาณ 250–400 บาทต่อกิโลกรัม ขนส่งทางอากาศ 5–7 วัน ทางบก 10–15 วัน สามารถรับของถึงที่ได้ที่โรงแรม รีสอร์ต บ้าน หรือร้านค้า
+> บริการส่งของจากเกาะสมุยไปจีน สามารถสอบถามรับของ ขนส่งทางอากาศ ทางบก และจัดส่งปลายทางในจีน เหมาะกับรับของจากโรงแรมบนเกาะ สัมภาระนักท่องเที่ยว ของใช้ส่วนตัว และสินค้าปริมาณเล็ก โดยต้องตรวจสอบสินค้า ราคา และระยะเวลาจริงก่อนส่ง
 
 > Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china-thai.html
 
@@ -12827,17 +12835,21 @@ Older, high-value or potentially regulated objects should be checked before ship
 **1. Share cargo details**Send photos, category, quantity, weight and dimensions.**2. Share route details**Provide the pickup address in Thailand and final destination in China.**3. Confirm acceptance and quote**The cargo is reviewed before transport mode, price, packing and estimated transit are confirmed.
 ## Frequently asked questions
 
-### Can Thai amulets be shipped to China?
+### Can amulets, prayer beads and amulet cases be shipped together?
 
-Commercial-type amulets can be reviewed from photos and item details; final acceptance follows current rules.
+For ordinary commercial items, share photos, material, quantity and value for the batch first; packing and the route are confirmed before shipping.
 
-### How are statues protected from damage?
+### How can Buddha statues and fragile devotional items be protected from transport damage?
 
-Packing is selected according to material, size, weight and fragility, with cushioning and reinforcement as needed.
+Choose cushioning, securing, corner protection and outer-carton reinforcement based on the material, size and fragility.
+
+### Can religious items bought at a temple or shop be picked up and shipped to China on my behalf?
+
+Share the pickup address, contact person, item details and proof of purchase first; local pickup and item review are confirmed before forwarding.
 
 ### What about old or high-value amulets?
 
-Disclose age, value and provenance where relevant so any special requirements can be checked first.
+Disclose the age, value and provenance in advance and check any applicable rules first where needed; they cannot be handled as ordinary new items.
 
 ## Related pages
 
@@ -12884,13 +12896,17 @@ Different devices and battery configurations may face different transport restri
 **1. Share cargo details**Send photos, category, quantity, weight and dimensions.**2. Share route details**Provide the pickup address in Thailand and final destination in China.**3. Confirm acceptance and quote**The cargo is reviewed before transport mode, price, packing and estimated transit are confirmed.
 ## Frequently asked questions
 
-### Can phones be shipped from Thailand to China?
+### Can phones, computers, cameras or game consoles be shipped from Thailand to China?
 
-Send the model, quantity, battery information and photos for review against the current route.
+Share the brand and model, quantity, battery details, value and photos first; our team reviews them against the current route.
 
-### How should laptops be packed?
+### How should high-value electronics be packed?
 
-Use cushioning to protect the screen and corners and reinforce the outer carton when needed.
+Use the original packaging where possible, or ample shock-absorbing material, protecting the screen, lens, corners and ports, and reinforce the outer carton when needed.
+
+### Can a phone or computer left behind at a hotel be picked up and shipped back to China?
+
+Share the hotel address, contact person, pickup authorisation or proof and device details first; local pickup and the battery-goods route are confirmed before shipping.
 
 ### Can spare batteries be included?
 

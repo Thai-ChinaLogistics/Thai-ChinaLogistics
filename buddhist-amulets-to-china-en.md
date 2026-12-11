@@ -36,17 +36,21 @@ Older, high-value or potentially regulated objects should be checked before ship
 **1. Share cargo details**Send photos, category, quantity, weight and dimensions.**2. Share route details**Provide the pickup address in Thailand and final destination in China.**3. Confirm acceptance and quote**The cargo is reviewed before transport mode, price, packing and estimated transit are confirmed.
 ## Frequently asked questions
 
-### Can Thai amulets be shipped to China?
+### Can amulets, prayer beads and amulet cases be shipped together?
 
-Commercial-type amulets can be reviewed from photos and item details; final acceptance follows current rules.
+For ordinary commercial items, share photos, material, quantity and value for the batch first; packing and the route are confirmed before shipping.
 
-### How are statues protected from damage?
+### How can Buddha statues and fragile devotional items be protected from transport damage?
 
-Packing is selected according to material, size, weight and fragility, with cushioning and reinforcement as needed.
+Choose cushioning, securing, corner protection and outer-carton reinforcement based on the material, size and fragility.
+
+### Can religious items bought at a temple or shop be picked up and shipped to China on my behalf?
+
+Share the pickup address, contact person, item details and proof of purchase first; local pickup and item review are confirmed before forwarding.
 
 ### What about old or high-value amulets?
 
-Disclose age, value and provenance where relevant so any special requirements can be checked first.
+Disclose the age, value and provenance in advance and check any applicable rules first where needed; they cannot be handled as ordinary new items.
 
 ## Related pages
 
