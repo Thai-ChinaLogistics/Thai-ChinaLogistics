@@ -36,7 +36,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 
 WhatsApp、Facebook、TikTok：点击官网关于页的链接联系
 
-微信：扫码添加（二维码：seo-inline/wechat-qr.jpeg）
+微信：扫码添加（二维码：seo-inline/wechat-qr.svg）
 
 WhatsApp 联系 Facebook 中国寄泰国
 

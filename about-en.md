@@ -70,7 +70,7 @@ Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods
 WhatsApp: [click to contact](https://wa.me/66839769828)
 
     
-WeChat: scan the QR code (seo-inline/wechat-qr.jpeg)
+WeChat: scan the QR code (seo-inline/wechat-qr.svg)
 
     
 [Contact on WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[China to Thailand](https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html)
