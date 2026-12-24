@@ -2,7 +2,7 @@
 
 > How do you ship moving goods from China to Thailand? Furniture, home appliances and household items can be shipped from China to Thailand; the exact arrangement is confirmed per shipment. Share an item list, the dimensions and weight of each item, and the transport mode and quote are confirmed after review. Standard transit: air 2–3 days, land 5–7 days, sea 15–20 days.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-en.html
 
 > Updated: 2026-12-05
 
@@ -80,9 +80,9 @@ Share the China origin, Thai destination, item list and the dimensions and weigh
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-en.html

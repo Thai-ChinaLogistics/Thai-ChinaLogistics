@@ -2,7 +2,7 @@
 
 > Таможенное оформление грузов из Китая в Таиланд подтверждается по каждой отправке исходя из груза, декларации и действующих требований таможни Таиланда; пошлины подтверждаются по факту, единой фиксированной ставки пошлины нет. Перед отправкой сообщите наименование товара, количество, заявленную стоимость и данные получателя в Таиланде, чтобы подтвердить схему таможенного оформления.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
 
 > Updated: 2026-12-05
 
@@ -74,12 +74,12 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

@@ -2,7 +2,7 @@
 
 > 中国搬家寄泰国怎么寄？家具、家用电器、生活用品可以从中国寄到泰国，具体安排按货物逐票确认。提供物品清单、每件物品的尺寸与重量，客服审核后确认运输方式与报价；常规时效空运 2–3 天、陆运 5–7 天、海运 15–20 天。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving.html
 
 > Updated: 2026-12-05
 
@@ -80,9 +80,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing.html

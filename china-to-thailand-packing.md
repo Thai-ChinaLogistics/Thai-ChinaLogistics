@@ -2,7 +2,7 @@
 
 > 中国寄泰国打包怎么做？使用结实纸箱、做好缓冲与防水、贴好标签、封箱牢固；包装不足先加固再发货，加固包装等服务按实际需求确认。提供外箱尺寸与重量才能算准计费重量，实际安排按货物逐票确认。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing.html
 
 > Updated: 2026-12-05
 
@@ -96,9 +96,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving.html

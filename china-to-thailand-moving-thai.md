@@ -2,7 +2,7 @@
 
 > ย้ายบ้านจากจีนมาไทยส่งอย่างไร? เฟอร์นิเจอร์ เครื่องใช้ไฟฟ้า และของใช้ในบ้านส่งจากจีนมาไทยได้ รายละเอียดยืนยันทีละรายการ แจ้งรายการสิ่งของ ขนาดและน้ำหนักของแต่ละชิ้น เจ้าหน้าที่ตรวจสอบแล้วจึงยืนยันวิธีขนส่งและราคา ระยะเวลาปกติทางอากาศ 2–3 วัน ทางบก 5–7 วัน ทางทะเล 15–20 วัน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-thai.html
 
 > Updated: 2026-12-05
 
@@ -80,9 +80,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-thai.html

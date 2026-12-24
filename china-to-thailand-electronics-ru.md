@@ -2,7 +2,7 @@
 
 > Как отправить электронику из Китая в Таиланд? Электроника подтверждается по каждой отправке: предоставьте название товара, фото, вес, стоимость, место отправления в Китае и пункт назначения в Таиланде — и мы рассчитаем стоимость. Для электроники с аккумулятором укажите тип и ёмкость аккумулятора; подтверждается по каждой отправке. Обычные сроки: авиадоставка 2–3 дня, наземная доставка 5–7 дней, морская доставка 15–20 дней; мы можем оплатить продавцу или поставщику в Китае в юанях (RMB) от вашего имени, услуга охватывает весь путь из Китая в Таиланд.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-ru.html
 
 > Updated: 2026-12-06
 
@@ -88,26 +88,26 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-ru.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-en.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-thai.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
+- https://thai-chinalogistics.tdac.fyi/index.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

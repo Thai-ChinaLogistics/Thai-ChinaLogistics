@@ -2,7 +2,7 @@
 
 > Как упаковать посылку из Китая в Таиланд? Используйте прочную картонную коробку, проложите амортизирующую защиту, обеспечьте защиту от воды, наклейте этикетку и надёжно заклейте коробку; при недостаточной упаковке сначала укрепите её и только потом отправляйте — услуги усиленной упаковки и другие подтверждаются по фактической необходимости. Только размеры внешней коробки и вес позволяют точно рассчитать расчётный вес; конкретная схема подтверждается по каждой отправке.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-ru.html
 
 > Updated: 2026-12-06
 
@@ -96,13 +96,13 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

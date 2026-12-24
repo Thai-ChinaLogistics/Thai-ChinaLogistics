@@ -2,7 +2,7 @@
 
 > ส่งกระเป๋าเดินทางจากจีนมาไทยอย่างไร? กระเป๋าเดินทางและของใช้ส่วนตัวส่งมาไทยได้ กระเป๋าใบใหญ่หรือขนาดเกินยืนยันทีละรายการหลังแจ้งน้ำหนักและขนาด ระยะเวลาปกติทางอากาศ 2–3 วัน ทางบก 5–7 วัน ทางทะเล 15–20 วัน ค่าใช้จ่ายจริงยืนยันทีละรายการ
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-thai.html
 
 > Updated: 2026-12-05
 
@@ -82,9 +82,9 @@
 
 ## Related pages
 
-- [ส่งของจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html)
-- [ค่าขนส่งจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html)
-- [ระยะเวลาขนส่งจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html)
-- [สินค้าต้องห้ามและการตรวจสอบจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html)
-- [พิธีการศุลกากรจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html)
-- [สินค้าจีนส่งไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-thai.html)
+- [ส่งของจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html)
+- [ค่าขนส่งจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html)
+- [ระยะเวลาขนส่งจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html)
+- [สินค้าต้องห้ามและการตรวจสอบจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html)
+- [พิธีการศุลกากรจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html)
+- [สินค้าจีนส่งไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-thai.html)

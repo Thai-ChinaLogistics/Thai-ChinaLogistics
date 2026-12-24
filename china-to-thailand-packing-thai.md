@@ -2,7 +2,7 @@
 
 > แพ็กของส่งจากจีนมาไทยอย่างไร? ใช้กล่องที่แข็งแรง ใส่กันกระแทกและกันน้ำ ติดป้ายให้ชัดเจน ปิดกล่องให้แน่น หากบรรจุภัณฑ์เดิมไม่แข็งแรงให้เสริมความแข็งแรงก่อนส่ง บริการแพ็กเสริมความแข็งแรงยืนยันตามความต้องการจริง แจ้งขนาดกล่องนอกและน้ำหนักเพื่อคำนวณน้ำหนักที่คิดค่าขนส่ง รายละเอียดยืนยันทีละรายการ
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-thai.html
 
 > Updated: 2026-12-05
 
@@ -96,9 +96,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-thai.html

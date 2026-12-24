@@ -2,7 +2,7 @@
 
 > 中国化妆品寄泰国怎么寄？化妆品逐票确认，提供品名、照片、重量、价值、中国起运地与泰国目的地即可报价。液体、乳霜、喷雾类化妆品请提供形态与详情，逐票确认。常规时效空运 2–3 天、陆运 5–7 天、海运 15–20 天；还可以帮忙向中国卖家支付人民币，全程覆盖中国到泰国。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics.html
 
 > Updated: 2026-12-05
 
@@ -84,11 +84,11 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-thai.html

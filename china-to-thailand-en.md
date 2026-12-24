@@ -2,7 +2,7 @@
 
 > Shipping from China to Thailand: Taobao and 1688 consolidation, warehouse receiving, furniture and commercial freight by air or land, with delivery in Thailand where available.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
 
 > Updated: 2026-12-05
 
@@ -130,7 +130,7 @@ Guangzhou-to-Thailand and Yiwu-to-Thailand shipments can be discussed with the p
 
 ## Related services
 
-[Request a China-to-Thailand quote](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html#contact) · [Taobao agent Thailand and consolidation service](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html)
+[Request a China-to-Thailand quote](https://thai-chinalogistics.tdac.fyi/index.html#contact) · [Taobao agent Thailand and consolidation service](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html)
 
 ## China to Thailand Tracking and Shipping Cost
 
@@ -138,7 +138,7 @@ For China to Thailand tracking, share the order or transport number so the avail
 
 ## Related routes
 
-[Shipping from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html) · [China to Thailand Shipping Cost](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html) · [China to Thailand Transit Time](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html) · [China to Thailand Prohibited Items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html) · [China to Thailand Customs Clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html) · [China to Phuket Shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-en.html)
+[Shipping from Thailand to China](https://thai-chinalogistics.tdac.fyi/thailand-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html) · [Daigou and Consolidation](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html) · [Pets from China to Thailand](https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html) · [China to Thailand Shipping Cost](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html) · [China to Thailand Transit Time](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html) · [China to Thailand Prohibited Items](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html) · [China to Thailand Customs Clearance](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html) · [China to Phuket Shipping](https://thai-chinalogistics.tdac.fyi/china-to-phuket-en.html)
 
 
 ## Direct answer: How to choose between Taobao, 1688 and other goods from China to Thailand
@@ -164,9 +164,9 @@ Commercial invoice, packing list, HS Code and customs-clearance responsibility a
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html

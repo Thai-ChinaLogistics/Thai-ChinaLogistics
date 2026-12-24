@@ -2,7 +2,7 @@
 
 > Справочная стоимость доставки из Китая в Таиланд — около 15–25 CNY/кг (в юанях, по расчётному весу), фактическая цена подтверждается по каждой отправке. Стоимость авиа-, наземной и морской доставки зависит от расчётного веса, категории груза, места отправления в Китае и пункта назначения в Таиланде; мы можем оплатить продавцу или поставщику в Китае в юанях (RMB) от вашего имени; услуга охватывает весь путь из Китая в Таиланд.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
 
 > Updated: 2026-12-05
 
@@ -98,12 +98,12 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

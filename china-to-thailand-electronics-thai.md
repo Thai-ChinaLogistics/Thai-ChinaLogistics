@@ -2,7 +2,7 @@
 
 > ส่งอุปกรณ์อิเล็กทรอนิกส์จากจีนมาไทยอย่างไร? สินค้าอิเล็กทรอนิกส์ยืนยันทีละรายการ แจ้งชื่อสินค้า รูปสินค้า น้ำหนัก มูลค่า ต้นทางในจีน และปลายทางในไทยเพื่อขอราคา สินค้าที่มีแบตเตอรี่แจ้งประเภทและความจุของแบตเตอรี่ ยืนยันทีละรายการ ระยะเวลาปกติทางอากาศ 2–3 วัน ทางบก 5–7 วัน ทางทะเล 15–20 วัน และยังช่วยชำระเงินหยวนให้ผู้ขายในจีนได้ตลอดเส้นทางจีนถึงไทย
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-thai.html
 
 > Updated: 2026-12-05
 
@@ -84,11 +84,11 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-en.html

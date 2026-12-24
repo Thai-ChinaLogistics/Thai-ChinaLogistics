@@ -2,7 +2,7 @@
 
 > How should goods be packed for shipping from China to Thailand? Use a sturdy carton, add cushioning and waterproofing, label clearly and seal firmly; reinforce weak packing before shipping — reinforced packing and similar services are confirmed by actual need. Share outer-carton dimensions and weight so chargeable weight can be calculated; the exact arrangement is confirmed per shipment.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-en.html
 
 > Updated: 2026-12-05
 
@@ -96,9 +96,9 @@ Share the China origin, Thai destination, cargo photos, weight and outer-carton 
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-en.html

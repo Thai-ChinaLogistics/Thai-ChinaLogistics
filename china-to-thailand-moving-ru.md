@@ -2,7 +2,7 @@
 
 > Как отправить вещи при переезде из Китая в Таиланд? Мебель, бытовую технику и предметы повседневного обихода можно отправить из Китая в Таиланд; конкретная схема подтверждается по каждой отправке. Пришлите список вещей, размеры и вес каждого предмета — после проверки служба поддержки подтвердит способ доставки и стоимость; обычные сроки: авиадоставка 2–3 дня, наземная доставка 5–7 дней, морская доставка 15–20 дней.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-ru.html
 
 > Updated: 2026-12-06
 
@@ -80,13 +80,13 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

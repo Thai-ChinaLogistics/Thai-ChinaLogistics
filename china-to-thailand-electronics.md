@@ -2,7 +2,7 @@
 
 > 中国电子产品寄泰国怎么寄？电子产品逐票确认，提供品名、照片、重量、价值、中国起运地与泰国目的地即可报价。含电池的电子产品请提供电池类型与容量，逐票确认。常规时效空运 2–3 天、陆运 5–7 天、海运 15–20 天；还可以帮忙向中国卖家支付人民币，全程覆盖中国到泰国。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
 
 > Updated: 2026-12-05
 
@@ -84,11 +84,11 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-thai.html

@@ -2,7 +2,7 @@
 
 > How to ship electronics from China to Thailand? Electronics are confirmed per shipment — share the product name, photos, weight, value, China origin and Thai destination for a quote. For battery-powered items, share the battery type and capacity; confirmation is per shipment. Standard transit is 2–3 days by air, 5–7 days by land and 15–20 days by sea; we can also help pay the Chinese seller in RMB for the whole China-to-Thailand journey.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-en.html
 
 > Updated: 2026-12-05
 
@@ -84,11 +84,11 @@ Share the China origin, Thai destination, cargo photos, weight and dimensions fo
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-thai.html
