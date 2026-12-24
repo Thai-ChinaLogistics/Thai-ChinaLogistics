@@ -2,7 +2,7 @@
 
 > Thailand to China air freight for time-sensitive personal items, samples, spare parts, urgent restocking and small commercial shipments. Usually 5–7 days, with door pickup and delivery in China.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@ No. Restricted or special cargo must be reviewed against current transport and c
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html

@@ -2,7 +2,7 @@
 
 > ขนส่งทางอากาศจากไทยไปจีนเหมาะกับของใช้ส่วนตัวที่ต้องการความรวดเร็ว ตัวอย่างสินค้าจากโรงงาน ชิ้นส่วนอุตสาหกรรม การเติมสต็อกฉุกเฉิน และสินค้าธุรกิจจำนวนน้อย สามารถสอบถามรับของทั่วไทย บรรจุภัณฑ์ ตารางเที่ยวบิน และจัดส่งในจีน ประเภทสินค้าที่ส่งได้และระยะเวลายึดผลการตรวจสอบสินค้า แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html

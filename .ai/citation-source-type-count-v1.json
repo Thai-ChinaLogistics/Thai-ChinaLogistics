@@ -19,7 +19,7 @@
     ]
   },
   "observed_sources": [
-    {"name":"Thai-China Logistics","domain":"thai-chinalogistics.github.io","type":"FIRST_PARTY_COMPANY_SERVICE_PAGE","intent":"China to Thailand","notes":"Own service page surfaced and its service semantics were extractable."},
+    {"name":"Thai-China Logistics","domain":"thai-chinalogistics.tdac.fyi","type":"FIRST_PARTY_COMPANY_SERVICE_PAGE","intent":"China to Thailand","notes":"Own service page surfaced and its service semantics were extractable."},
     {"name":"PTCARGO","domain":"ptcargomember.com","type":"FIRST_PARTY_COMPANY_SERVICE_PAGE","intent":"China to Thailand / Taobao / 1688","signals":["Guangzhou warehouse","Bangkok warehouse","LINE","phone","opening hours","process steps"]},
     {"name":"PUKA Logistics","domain":"pukalogistics.co","type":"FIRST_PARTY_COMPANY_ROUTE_PAGE","intent":"Thailand to China","signals":["Thailand-China route page","Bangkok branch","Chiang Mai branch","Phuket branch","phone","email","LINE","WhatsApp","Facebook"]},
     {"name":"Magic Cart","domain":"magiccartth.com","type":"FIRST_PARTY_COMPANY_SERVICE_PAGE","intent":"China to Thailand","signals":["land freight","sea freight","Taobao/1688 ordering","factory coordination","published price/time claims"]},

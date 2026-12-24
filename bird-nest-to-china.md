@@ -2,7 +2,7 @@
 
 > 泰国燕窝寄中国可咨询购买后取件、包装、邮寄回国、批量运输与资料协调。请提供燕窝类型、包装、数量、重量、泰国取件地址和中国目的地确认方案。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bird-nest-to-china.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/bird-nest-to-china.html
 
 > Updated: 2026-11-26
 
@@ -58,9 +58,9 @@ Thai Bird's Nest Shipping to China ส่งรังนกจากไทยไ
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

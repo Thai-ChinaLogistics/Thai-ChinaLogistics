@@ -164,7 +164,7 @@ index.html is 4,733,842 bytes. Its current image markup consists of one local im
 
 Direct HTTP checks and Chrome navigation used the official origin:
 
-    https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
+    https://thai-chinalogistics.tdac.fyi/
 
 | Online URL | HTTP result |
 | --- | --- |

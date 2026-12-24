@@ -2,7 +2,7 @@
 
 > ประสานการย้ายแมวและสุนัขจากจีนมาไทย รวมรับส่ง กรงเดินทาง เส้นทางบิน และการเตรียมเอกสาร ส่งข้อมูลสัตว์เลี้ยงและปลายทางมาเพื่อประเมินเส้นทาง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-thai.html
 
 > Updated: 2026-12-01
 
@@ -56,8 +56,8 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

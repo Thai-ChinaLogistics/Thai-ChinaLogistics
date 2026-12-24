@@ -13,15 +13,15 @@
 7. Same Prompts Before/After：优化前后使用同一问题集，AI Visibility Score 只能来自真实测试，不得凭 SEO 分数推算。
 8. No Guarantee：对外出售的是可发现性建设、实体建设、证据建设、监测与持续优化。
 9. Official-contact reuse：网站已经公开存在的 Facebook、WhatsApp、WeChat 等事实可以进入 Canonical Entity；未知渠道继续留空，不猜测。
-10. One Organization ID：所有服务页后续统一复用 `https://thai-chinalogistics.github.io/Thai-ChinaLogistics/#organization`，Service.provider 指回该实体。
+10. One Organization ID：所有服务页后续统一复用 `https://thai-chinalogistics.tdac.fyi/#organization`，Service.provider 指回该实体。
 
 ## 标准链路
 企业资料 → Entity Profile → 技术抓取审计 → Organization/WebSite/Service 结构化数据 → 机器可读实体页 → 搜索发现通道 → 外部实体证据 → Prompt Universe → 多 AI Benchmark → Recommendation Gap → 优化 → 同题复测。
 
 ## Thai-China Logistics Pilot V1/V1.1
 - Canonical entity: Thai-China Logistics / 泰中双向物流
-- Canonical URL: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- Entity ID: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/#organization
+- Canonical URL: https://thai-chinalogistics.tdac.fyi/
+- Entity ID: https://thai-chinalogistics.tdac.fyi/#organization
 - `/about.html`: 公开企业实体事实页，复用统一 Organization @id。
 - `/ai-entity.json`: 规范实体档案和 Entity Relations。
 - `/llms.txt`: 补充型 AI/Agent 导航文件，不作为任何 AI 平台的官方收录保证。

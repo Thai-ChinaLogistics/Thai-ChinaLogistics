@@ -2,7 +2,7 @@
 
 > Перевозка питомцев из Китая в Таиланд: консультации по въезду кошек и собак в Таиланд, перевозке питомцев, перелёту с владельцем или перевозке в качестве груза, встрече и доставке, переноске для авиаперевозки, вакцинации, документам о здоровье и координации перевозки. Конкретная схема подтверждается по данным питомца, городу отправления и пункту назначения в Таиланде. Пришлите фото питомца и адрес — схему подтвердим в личных сообщениях.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-ru.html
 
 > Updated: 2026-12-06
 
@@ -62,14 +62,14 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

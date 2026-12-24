@@ -2,7 +2,7 @@
 
 > เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง (Thai-China Logistics) โลจิสติกส์ข้ามพรมแดนสองทางระหว่างไทยกับจีน ทั้งขนส่งทางอากาศและทางบก รับของถึงที่ รวมพัสดุ ย้ายบ้าน และโลจิสติกส์เกี่ยวกับการรับซื้อ
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/about-thai.html
 
 > Updated: 2026-12-09
 
@@ -10,7 +10,7 @@
 
 Thai-China Logistics ให้บริการโลจิสติกส์ข้ามพรมแดนสำหรับความต้องการขนส่งระหว่างไทยกับจีน ทิศทางหลักคือไทย → จีน และจีน → ไทย โดยยืนยันแผนที่เหมาะสมตามประเภทสินค้า น้ำหนักและปริมาตร ต้นทาง ปลายทาง และเส้นทางปัจจุบัน
 
-[← กลับหน้าแรก / Home](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html)
+[← กลับหน้าแรก / Home](https://thai-chinalogistics.tdac.fyi/index.html)
 
   
     
@@ -56,7 +56,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 ## เราช่วยจัดการอะไรได้บ้าง / What we handle
 
     
-สัมภาระส่วนตัวและของใช้ของนักท่องเที่ยว ของฝากและของที่ระลึกจากไทย สินค้ารับซื้อและรวมกล่อง เฟอร์นิเจอร์ชิ้นใหญ่และของย้ายบ้าน อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่ พระเครื่องและของใช้ทางพุทธศาสนา อาหารและขนม รังนก พืช การประสานงานขนส่งสัตว์เลี้ยง รวมถึงการรวมพัสดุจากเถาเป่าและการส่งของใช้ประจำวันจากจีนมาไทย สินค้าประเภทพิเศษอย่างอาหาร อุปกรณ์อิเล็กทรอนิกส์ ยา พืช และสัตว์เลี้ยงต้องตรวจสอบก่อน ทั้งนี้ขึ้นอยู่กับสินค้าและปลายทาง ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html), รายการสินค้าต้องห้ามดูได้ที่[สินค้าต้องห้ามไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html).
+สัมภาระส่วนตัวและของใช้ของนักท่องเที่ยว ของฝากและของที่ระลึกจากไทย สินค้ารับซื้อและรวมกล่อง เฟอร์นิเจอร์ชิ้นใหญ่และของย้ายบ้าน อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่ พระเครื่องและของใช้ทางพุทธศาสนา อาหารและขนม รังนก พืช การประสานงานขนส่งสัตว์เลี้ยง รวมถึงการรวมพัสดุจากเถาเป่าและการส่งของใช้ประจำวันจากจีนมาไทย สินค้าประเภทพิเศษอย่างอาหาร อุปกรณ์อิเล็กทรอนิกส์ ยา พืช และสัตว์เลี้ยงต้องตรวจสอบก่อน ทั้งนี้ขึ้นอยู่กับสินค้าและปลายทาง ทางทะเลเป็นวิธีเฉพาะของเส้นทางจีนมาไทย (ปกติ 15–20 วัน) ส่วนเส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html), รายการสินค้าต้องห้ามดูได้ที่[สินค้าต้องห้ามไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html).
 
   
 
@@ -71,7 +71,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 ติดต่อทาง WhatsApp ผ่านปุ่มบนเว็บไซต์
 
     
-[ติดต่อทาง WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[จีนไปไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html)
+[ติดต่อทาง WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[จีนไปไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html)
 
   
 
@@ -84,9 +84,9 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/about.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html

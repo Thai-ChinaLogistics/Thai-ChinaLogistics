@@ -2,7 +2,7 @@
 
 > 泰国佛牌、佛像及相关工艺品寄中国可先咨询包装、取件和运输方案。材质、尺寸、价值、数量以及是否属于特殊文物类物品都需要在发货前确认。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html
 
 > Updated: 2026-11-26
 
@@ -58,19 +58,19 @@ Ship Thai Amulets and Buddhist Items to China ส่งพระเครื่�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html
+- https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/electronics-to-china.html
+- https://thai-chinalogistics.tdac.fyi/hat-yai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/koh-samui-to-china.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/pattaya-to-china.html
+- https://thai-chinalogistics.tdac.fyi/phuket-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html

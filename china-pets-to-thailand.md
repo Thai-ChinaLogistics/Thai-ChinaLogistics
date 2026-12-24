@@ -2,7 +2,7 @@
 
 > 中国宠物到泰国可咨询猫狗入境泰国、宠物托运、随人同行或货运、接送、航空箱、疫苗健康资料与运输流程协调。具体安排按宠物情况、出发城市和泰国目的地确认。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
 
 > Updated: 2026-11-26
 
@@ -58,7 +58,7 @@ Pet Transport from China to Thailand ขนส่งสัตว์เลี้�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

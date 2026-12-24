@@ -2,7 +2,7 @@
 
 > Shipping from Bangkok to China: reference freight about 250–400 THB/kg (by chargeable weight), air freight usually 5–7 days, land freight usually 10–15 days, with door pickup. For tourist luggage, hotel and condo pickup, personal items and commercial cargo. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/bangkok-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -16,9 +16,9 @@ Prepare the Bangkok hotel or home pickup address, cargo photos, product names, p
 
 ## How do I mail goods back to China from Bangkok?
 
-To mail goods back to China from Bangkok, first share cargo photos, product names, weight and dimensions, plus your Bangkok hotel or home address and the destination city in China. Once cargo acceptance and handover conditions are confirmed, choose the suitable air or land option and verify the cost. Door pickup needs the address and time confirmed, and a quote cannot be estimated by weight alone. See also [Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html) and [Hotel pickup notes](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html).
+To mail goods back to China from Bangkok, first share cargo photos, product names, weight and dimensions, plus your Bangkok hotel or home address and the destination city in China. Once cargo acceptance and handover conditions are confirmed, choose the suitable air or land option and verify the cost. Door pickup needs the address and time confirmed, and a quote cannot be estimated by weight alone. See also [Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html) and [Hotel pickup notes](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html).
 
-For standard transit times, see [Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html): air freight 5–7 days, land freight 10–15 days.
+For standard transit times, see [Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html): air freight 5–7 days, land freight 10–15 days.
 
 ## What services are available for shipping from Bangkok to China
 
@@ -52,7 +52,7 @@ Shipping from Bangkok to China: reference freight about 250–400 THB/kg (by cha
 | Chargeable weight | Chargeable weight is the greater of actual weight and volumetric weight; volumetric weight = length (cm) × width (cm) × height (cm) ÷ 5000 |
 | Pickup | Door pickup is available |
 
-Example: with a chargeable weight of 5 kg, the reference freight is about 1,250–2,000 THB (5 × 250–400), for reference only; the actual cost is confirmed in the quote after you share the cargo details. For freight and transit-time details, see [Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html) and [Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html).
+Example: with a chargeable weight of 5 kg, the reference freight is about 1,250–2,000 THB (5 × 250–400), for reference only; the actual cost is confirmed in the quote after you share the cargo details. For freight and transit-time details, see [Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html) and [Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html).
 
 ## Frequently asked questions
 
@@ -66,7 +66,7 @@ Share the pickup address, destination in China, cargo photos, category, weight a
 
 ### Can hotels, condos, malls or warehouses in Bangkok arrange pickup or collection?
 
-Ask with the specific address, contact person, pickup proof and time; for items left behind at a tourist hotel, see also [Luggage shipped from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html), for mall or shop collection, see also [Thailand daigou errands and forwarding](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html).
+Ask with the specific address, contact person, pickup proof and time; for items left behind at a tourist hotel, see also [Luggage shipped from Thailand to China](https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html), for mall or shop collection, see also [Thailand daigou errands and forwarding](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html).
 
 ### Can commercial cargo and regular restocking be shipped from Bangkok to China?
 
@@ -78,5 +78,5 @@ For food, liquids, powders, electronics, special crafts and similar goods, share
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html

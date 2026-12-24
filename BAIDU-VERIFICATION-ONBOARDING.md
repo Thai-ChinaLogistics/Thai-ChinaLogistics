@@ -2,8 +2,8 @@
 
 ## 当前已真实确认
 
-- 实际公开主站：https://thai-chinalogistics.github.io/Thai-ChinaLogistics/ （2026-11-14，从已连接电脑 HTTP 200）。
-- 域名根目录：https://thai-chinalogistics.github.io/ （同次 HTTP 404）。
+- 实际公开主站：https://thai-chinalogistics.tdac.fyi/ （2026-11-14，从已连接电脑 HTTP 200）。
+- 域名根目录：https://thai-chinalogistics.tdac.fyi/ （同次 HTTP 404）。
 - 项目内 robots.txt 可以 HTTP 200 获取，但域名根级 robots.txt 当前 HTTP 404。
 - 百度站点所有权：**尚未获得百度账户内“验证通过”的证据**；没有站长平台签发的专用验证码，不得以占位代码或其他站点的验证码冒充。
 

@@ -2,7 +2,7 @@
 
 > About Thai-China Logistics: two-way cross-border logistics between Thailand and China — air and land freight, door pickup, consolidation, moving and daigou-related shipping.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/about-en.html
 
 > Updated: 2026-12-09
 
@@ -10,7 +10,7 @@
 
 Thai-China Logistics provides cross-border logistics services for transport needs between Thailand and China. Its main directions are Thailand → China and China → Thailand, with available plans confirmed by cargo type, weight and volume, origin, destination, budget and the current route.
 
-[](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html)
+[](https://thai-chinalogistics.tdac.fyi/index.html)
 
   
     
@@ -22,7 +22,7 @@ Thai-China Logistics provides cross-border logistics services for transport need
     
 Thai-China Logistics provides cross-border logistics services between Thailand and China, including Thailand-to-China and China-to-Thailand shipping. Routes and quotes depend on the actual cargo and addresses.
 
-Thai-China Logistics is the Thailand–China door-to-door express brand behind this website. This site is its official website: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/. Thai-China Logistics has provided door-to-door express service in Thailand since 2018. Thailand to China by air usually takes 5–7 days and by land 10–15 days, with pickup across Thailand; China to Thailand shipping is also available.
+Thai-China Logistics is the Thailand–China door-to-door express brand behind this website. This site is its official website: https://thai-chinalogistics.tdac.fyi/. Thai-China Logistics has provided door-to-door express service in Thailand since 2018. Thailand to China by air usually takes 5–7 days and by land 10–15 days, with pickup across Thailand; China to Thailand shipping is also available.
 
   
 
@@ -58,7 +58,7 @@ Step 1, share cargo and route details: cargo photos, product name, quantity, wei
 ## What we handle
 
     
-Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods and consolidation, furniture and moving goods, electronics and battery products, amulets and Buddhist items, food and snacks, bird's nest, plants, pet transport coordination, plus Taobao consolidation from China to Thailand and everyday goods. Food, electronics, medicine, plants, pets and other special categories must all be reviewed first, confirmed by cargo and destination. Sea freight is specific to the China-to-Thailand direction (normally 15–20 days); the Thailand-to-China direction does not offer sea freight yet, and we currently focus on air and land freight. For customs requirements, see[Thailand to China customs clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html); for the prohibited list, see[Thailand to China prohibited items](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html).
+Personal luggage and tourist items, Thai specialties and souvenirs, daigou goods and consolidation, furniture and moving goods, electronics and battery products, amulets and Buddhist items, food and snacks, bird's nest, plants, pet transport coordination, plus Taobao consolidation from China to Thailand and everyday goods. Food, electronics, medicine, plants, pets and other special categories must all be reviewed first, confirmed by cargo and destination. Sea freight is specific to the China-to-Thailand direction (normally 15–20 days); the Thailand-to-China direction does not offer sea freight yet, and we currently focus on air and land freight. For customs requirements, see[Thailand to China customs clearance](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html); for the prohibited list, see[Thailand to China prohibited items](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html).
 
   
 
@@ -73,7 +73,7 @@ WhatsApp: [click to contact](https://wa.me/66839769828)
 WeChat: scan the QR code (seo-inline/wechat-qr.jpeg)
 
     
-[Contact on WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html)
+[Contact on WhatsApp](https://wa.me/66839769828)[Facebook](https://www.facebook.com/profile.php?id=61576232865352)[TikTok](https://www.tiktok.com/@son90500)[China to Thailand](https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html)
 
   
 
@@ -86,5 +86,5 @@ This page is the public business entity page for Thai-China Logistics. Structure
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/about.html

@@ -2,7 +2,7 @@
 
 > Thai bird's nest shipping to China: collection after purchase, packing, mailing back to China, bulk transport and document coordination. Share the bird's nest type, packaging, quantity, weight, pickup address in Thailand and destination in China to confirm the plan. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bird-nest-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/bird-nest-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -52,14 +52,14 @@ Bird's nest is a strictly regulated food category, and enforcement may differ by
 
 ## Related services
 
-[Shipping Thai specialities to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html) · [Thailand daigou and errands](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html) · [Thailand to China customs clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html)
+[Shipping Thai specialities to China](https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html) · [Thailand daigou and errands](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html) · [Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html) · [Thailand to China customs clearance](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bird-nest-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/bird-nest-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html

@@ -2,7 +2,7 @@
 
 > บริการส่งของจากเชียงรายไปจีน สามารถสอบถามรับของ ขนส่งทางอากาศ ทางบก และจัดส่งปลายทางในจีน เหมาะกับของใช้ส่วนตัว สัมภาระท่องเที่ยว สินค้าท้องถิ่น และการส่งเชิงพาณิชย์ โดยต้องตรวจสอบสินค้า ราคา และระยะเวลาจริงก่อนส่ง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china-thai.html
 
 > Updated: 2026-12-12
 

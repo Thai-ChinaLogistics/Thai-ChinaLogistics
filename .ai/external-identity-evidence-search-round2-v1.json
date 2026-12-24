@@ -7,7 +7,7 @@
   "queries": [
     {"query": "\"Thai-China Logistics\" \"+66 83 976 9828\" -github", "result": "NO_RESULT_OBSERVED"},
     {"query": "\"Thai-China Logistics\" \"THAICHINA-LOGISTICS\" -github", "result": "NO_RESULT_OBSERVED"},
-    {"query": "\"thai-chinalogistics.github.io/Thai-ChinaLogistics\" -github", "result": "NO_RESULT_OBSERVED"},
+    {"query": "\"thai-chinalogistics.tdac.fyi\" -github", "result": "NO_RESULT_OBSERVED"},
     {"query": "\"泰中双向物流\" \"0839769828\" -github", "result": "NO_RESULT_OBSERVED"},
     {"query": "\"泰中双向物流\" \"THAICHINA-LOGISTICS\" -github", "result": "NO_RESULT_OBSERVED"},
     {"query": "\"61576232865352\" logistics", "result": "NO_RESULT_OBSERVED"}

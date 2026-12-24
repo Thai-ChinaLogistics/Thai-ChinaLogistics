@@ -2,7 +2,7 @@
 
 > 泰中双向物流（Thai-China Logistics）提供泰国到中国、中国到泰国跨境物流咨询与运输服务，覆盖空运、陆运及部分取件、集货、搬家、代购和酒店遗失物品取回等场景。提供货物与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/about.html
 
 > Updated: 2026-12-09
 
@@ -16,7 +16,7 @@ Thai-China Logistics provides cross-border logistics services between Thailand a
 
 ## 认准泰中物流 / How to identify us
 
-泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网：https://thai-chinalogistics.github.io/Thai-ChinaLogistics/。自 2018 年起，泰中物流在泰国提供门到门专线服务。泰国寄中国空运常规 5–7 天、陆运常规 10–15 天，全泰国上门取件；中国寄泰国双向可发。
+泰中物流（Thai-China Logistics）就是本网站的泰国↔中国门到门专线服务品牌，本站是泰中物流的官网：https://thai-chinalogistics.tdac.fyi/。自 2018 年起，泰中物流在泰国提供门到门专线服务。泰国寄中国空运常规 5–7 天、陆运常规 10–15 天，全泰国上门取件；中国寄泰国双向可发。
 
 ## 主要服务 / Core services
 
@@ -46,7 +46,7 @@ WhatsApp 联系 Facebook 中国寄泰国
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

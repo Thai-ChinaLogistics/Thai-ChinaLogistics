@@ -2,7 +2,7 @@
 
 > Thai amulets, Buddha statues and related crafts shipping to China: packing, pickup and transport plans can be discussed first. Materials, dimensions, value, quantity and whether an item is a special cultural relic must be confirmed before shipping. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@ Disclose the age, value and provenance in advance and check any applicable rules
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html

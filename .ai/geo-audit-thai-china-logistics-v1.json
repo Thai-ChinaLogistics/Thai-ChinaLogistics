@@ -3,7 +3,7 @@
   "auditId": "thai-china-logistics-geo-audit-v1",
   "auditedAt": "2026-09-18",
   "entity": "Thai-China Logistics",
-  "site": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/",
+  "site": "https://thai-chinalogistics.tdac.fyi/",
   "repository": "Thai-ChinaLogistics/Thai-ChinaLogistics",
   "auditorSpec": ".ai/codex-geo-site-auditor-v1.json",
   "promptUniverse": ".ai/ai-visibility-benchmark-v1.json",
@@ -38,7 +38,7 @@
       "id": "OBS-003",
       "phase": "A2",
       "status": "PASS_REAL",
-      "evidence": "about.html and audited core service pages reuse the canonical Organization @id https://thai-chinalogistics.github.io/Thai-ChinaLogistics/#organization."
+      "evidence": "about.html and audited core service pages reuse the canonical Organization @id https://thai-chinalogistics.tdac.fyi/#organization."
     },
     {
       "id": "OBS-004",

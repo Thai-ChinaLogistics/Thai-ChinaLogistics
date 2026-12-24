@@ -13,7 +13,7 @@
   "observations": [
     {
       "queryCluster": "china-to-thailand",
-      "ourUrlObserved": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html",
+      "ourUrlObserved": "https://thai-chinalogistics.tdac.fyi/china-to-thailand.html",
       "ourSignalsObserved": [
         "warehouse receiving",
         "consolidation",

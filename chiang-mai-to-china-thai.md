@@ -2,7 +2,7 @@
 
 > ส่งของจากเชียงใหม่ไปจีน อัตราค่าขนส่งอ้างอิงประมาณ 250–400 บาทต่อกิโลกรัม ขนส่งทางอากาศ 5–7 วัน ทางบก 10–15 วัน สามารถรับของถึงที่ได้ที่โรงแรม โฮมสเตย์ บ้าน หรือร้านค้า
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china-thai.html
 
 > Updated: 2026-11-30
 

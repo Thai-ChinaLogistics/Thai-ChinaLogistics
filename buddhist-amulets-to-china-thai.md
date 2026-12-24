@@ -2,7 +2,7 @@
 
 > พระเครื่อง พระพุทธรูป และงานฝีมือที่เกี่ยวข้องบางประเภทสามารถสอบถามส่งจากไทยไปจีนได้ โดยต้องตรวจสอบชนิด วัสดุ ขนาด มูลค่า จำนวน และการแพ็กก่อน ของเก่าหรือของพิเศษอาจต้องตรวจสอบเพิ่มเติม
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china-thai.html
 
 > Updated: 2026-12-12
 
@@ -58,8 +58,8 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html

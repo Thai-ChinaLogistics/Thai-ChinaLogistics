@@ -9,8 +9,8 @@
     "中泰跨境物流",
     "TC Express 泰中物流"
   ],
-  "canonicalUrl": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/",
-  "aboutUrl": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html",
+  "canonicalUrl": "https://thai-chinalogistics.tdac.fyi/",
+  "aboutUrl": "https://thai-chinalogistics.tdac.fyi/about.html",
   "description": {
     "zh": "提供泰国到中国、中国到泰国双向跨境物流与相关运输咨询服务。",
     "en": "Cross-border logistics services between Thailand and China, including Thailand-to-China and China-to-Thailand shipping.",
@@ -63,78 +63,78 @@
     "tiktok": "https://www.tiktok.com/@son90500"
   },
   "officialPages": {
-    "home": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/",
-    "about": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html",
-    "chinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html",
-    "airFreightToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html",
-    "landFreightToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html",
-    "pickupToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html",
-    "priceGuideToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html",
-    "movingToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html",
-    "luggageToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html",
-    "thaiProductsToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html",
-    "transitTimeToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html",
-    "customsToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html",
-    "prohibitedToChina": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html",
-    "priceChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html",
-    "transitTimeChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html",
-    "customsChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html",
-    "prohibitedChinaToThailand": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html"
+    "home": "https://thai-chinalogistics.tdac.fyi/",
+    "about": "https://thai-chinalogistics.tdac.fyi/about.html",
+    "chinaToThailand": "https://thai-chinalogistics.tdac.fyi/china-to-thailand.html",
+    "airFreightToChina": "https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html",
+    "landFreightToChina": "https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html",
+    "pickupToChina": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html",
+    "priceGuideToChina": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html",
+    "movingToChina": "https://thai-chinalogistics.tdac.fyi/moving-to-china.html",
+    "luggageToChina": "https://thai-chinalogistics.tdac.fyi/luggage-to-china.html",
+    "thaiProductsToChina": "https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html",
+    "transitTimeToChina": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html",
+    "customsToChina": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html",
+    "prohibitedToChina": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html",
+    "priceChinaToThailand": "https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html",
+    "transitTimeChinaToThailand": "https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html",
+    "customsChinaToThailand": "https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html",
+    "prohibitedChinaToThailand": "https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html"
   },
   "serviceCatalog": [
     {
       "id": "thailand-to-china",
       "nameZh": "泰国寄中国",
       "nameEn": "Thailand to China Shipping",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
+      "url": "https://thai-chinalogistics.tdac.fyi/"
     },
     {
       "id": "china-to-thailand",
       "nameZh": "中国寄泰国",
       "nameEn": "China to Thailand Shipping",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/china-to-thailand.html"
     },
     {
       "id": "air-freight-to-china",
       "nameZh": "泰国到中国空运",
       "nameEn": "Thailand to China Air Freight",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html"
     },
     {
       "id": "land-freight-to-china",
       "nameZh": "泰国到中国陆运",
       "nameEn": "Thailand to China Land Freight",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html"
     },
     {
       "id": "pickup-to-china",
       "nameZh": "泰国上门取件寄中国",
       "nameEn": "Thailand Pickup and Shipping to China",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html"
     },
     {
       "id": "moving-to-china",
       "nameZh": "泰国搬家回中国",
       "nameEn": "Thailand to China Moving Logistics",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/moving-to-china.html"
     },
     {
       "id": "luggage-to-china",
       "nameZh": "泰国行李寄回中国",
       "nameEn": "Thailand Luggage Shipping to China",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/luggage-to-china.html"
     },
     {
       "id": "thai-products-to-china",
       "nameZh": "泰国特产寄中国",
       "nameEn": "Thai Products Shipping to China",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html"
     },
     {
       "id": "price-guide-to-china",
       "nameZh": "泰国寄中国多少钱",
       "nameEn": "Thailand to China Shipping Price Guide",
-      "url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html"
+      "url": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html"
     }
   ],
   "unknownFieldsNotInvented": [

@@ -6,7 +6,7 @@
 
 ## 所有权验证与目录边界
 
-实际官方页面前缀是 `https://thai-chinalogistics.github.io/Thai-ChinaLogistics/`，并非 `https://thai-chinalogistics.github.io/` 的根目录。IndexNow 选择官方文档的 `keyLocation` 方式，把随机 32 位十六进制密钥文件直接放在受控仓库顶层，在正式 GitHub Pages 部署后验证该文件通过 HTTP 200 返回完全一致的字节。该文件只对 `/Thai-ChinaLogistics/` 下的 URL 授权；绝不通知同一共享主机上的其他路径。
+实际官方页面前缀是 `https://thai-chinalogistics.tdac.fyi/`，并非 `https://thai-chinalogistics.tdac.fyi/` 的根目录。IndexNow 选择官方文档的 `keyLocation` 方式，把随机 32 位十六进制密钥文件直接放在受控仓库顶层，在正式 GitHub Pages 部署后验证该文件通过 HTTP 200 返回完全一致的字节。该文件只对 `/Thai-ChinaLogistics/` 下的 URL 授权；绝不通知同一共享主机上的其他路径。
 
 ## 事件与安全约束
 
