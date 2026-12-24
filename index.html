@@ -5195,6 +5195,8 @@ footer h4,
     }
 
     html[data-lang="en"] .hero-title,
+    html[data-lang="ru"] .menu a { font-size: 13px; padding-left: 6px; padding-right: 6px; white-space: nowrap; }
+    html[data-lang="ru"] .nav-cta { font-size: 13px; white-space: nowrap; }
     html[data-lang="ru"] .hero-title {
       max-width: min(100%, 760px) !important;
     }
@@ -9291,6 +9293,67 @@ html[data-lang="th"] #cargo .cargo-card{
       setPlaceholder('contactValue', t.contactPlaceholders[type]);
     };
 
+
+    function applyStaticBlockLanguage(lang) {
+      var L = {
+        zh: {desc:'选择出发城市或服务类型，查看对应的寄送方案与说明。',g1:'热门出发城市',g2:'服务与线路',
+          cities:['曼谷寄中国','普吉岛寄中国','清迈寄中国','芭提雅寄中国','苏梅岛寄中国','合艾寄中国','清莱寄中国','罗勇寄中国','甲米寄中国','华欣寄中国'],
+          services:['运费怎么算','上门取件','快递小包','空运线路','陆运线路','搬家回国','包装加固','行李寄送','代购集运','中国寄泰国'],
+          hot:'热门品类：',hotLinks:['佛牌佛像寄中国','电子产品寄中国','泰国寄中国清关说明'],
+          revT:'服务反馈与案例核实',revD:'当前暂不公开未经核验的客户评分和评价。物流方案请以货物品类、取件地址及实际审核条件为准；如需了解真实业务办理流程，可通过页面联系方式咨询。',
+          legal:'法律信息',privacy:'隐私政策',terms:'服务条款'},
+        en: {desc:'Choose a departure city or service type to see the matching shipping options.',g1:'Popular departure cities',g2:'Services & routes',
+          cities:['Bangkok to China','Phuket to China','Chiang Mai to China','Pattaya to China','Koh Samui to China','Hat Yai to China','Chiang Rai to China','Rayong to China','Krabi to China','Hua Hin to China'],
+          services:['How shipping is priced','Door pickup','Express parcels','Air freight route','Land freight route','Moving back to China','Packing & reinforcement','Luggage shipping','Daigou consolidation','China to Thailand'],
+          hot:'Popular categories: ',hotLinks:['Buddhist amulets to China','Electronics to China','Thailand-to-China customs guide'],
+          revT:'Service Feedback & Case Verification',revD:'Unverified customer ratings and reviews are not published for now. Shipping plans depend on the goods, pickup address and actual review conditions; contact us on this page for the real process.',
+          legal:'Legal',privacy:'Privacy Policy',terms:'Terms of Service'},
+        th: {desc:'เลือกเมืองต้นทางหรือประเภทบริการ เพื่อดูรูปแบบการจัดส่งที่ตรงกัน',g1:'เมืองต้นทางยอดนิยม',g2:'บริการและเส้นทาง',
+          cities:['กรุงเทพฯ ไปจีน','ภูเก็ตไปจีน','เชียงใหม่ไปจีน','พัทยาไปจีน','เกาะสมุยไปจีน','หาดใหญ่ไปจีน','เชียงรายไปจีน','ระยองไปจีน','กระบี่ไปจีน','หัวหินไปจีน'],
+          services:['คิดค่าส่งอย่างไร','รับของถึงที่','พัสดุด่วน','เส้นทางทางอากาศ','เส้นทางทางบก','ย้ายบ้านกลับจีน','แพ็กเสริมความแข็งแรง','ส่งสัมภาระ','รวมของรับหิ้ว','จีนไปไทย'],
+          hot:'หมวดยอดนิยม: ',hotLinks:['พระเครื่องไปจีน','อิเล็กทรอนิกส์ไปจีน','คู่มือศุลกากรไทยไปจีน'],
+          revT:'การตรวจสอบรีวิวและเคสลูกค้า',revD:'ขณะนี้ยังไม่เผยแพร่คะแนนและรีวิวที่ยังไม่ผ่านการตรวจสอบ แผนการจัดส่งขึ้นอยู่กับประเภทสินค้า ที่อยู่รับของ และเงื่อนไขการตรวจสอบจริง สอบถามขั้นตอนจริงได้ทางช่องทางติดต่อในหน้านี้',
+          legal:'ข้อมูลกฎหมาย',privacy:'นโยบายความเป็นส่วนตัว',terms:'เงื่อนไขการใช้บริการ'},
+        ru: {desc:'Выберите город отправления или тип услуги, чтобы посмотреть подходящие варианты доставки.',g1:'Популярные города отправления',g2:'Услуги и маршруты',
+          cities:['Бангкок → Китай','Пхукет → Китай','Чиангмай → Китай','Паттайя → Китай','Самуи → Китай','Хатъяй → Китай','Чианграй → Китай','Районг → Китай','Краби → Китай','Хуахин → Китай'],
+          services:['Как рассчитывается стоимость','Забор на дому','Экспресс-посылки','Авиамаршрут','Наземный маршрут','Переезд в Китай','Упаковка и усиление','Доставка багажа','Консолидация закупок','Китай → Таиланд'],
+          hot:'Популярные категории: ',hotLinks:['Буддийские амулеты в Китай','Электроника в Китай','Таможня Таиланд → Китай'],
+          revT:'Проверка отзывов и кейсов',revD:'Непроверенные оценки и отзывы клиентов пока не публикуются. Схема доставки зависит от типа груза, адреса забора и фактических условий проверки; реальный порядок работы уточняйте по контактам на этой странице.',
+          legal:'Правовая информация',privacy:'Политика конфиденциальности',terms:'Условия обслуживания'}
+      };
+      var t = L[lang] || L.zh;
+      var sec = document.getElementById('city-service-links');
+      if (sec) {
+        var desc = sec.querySelector('.section-title p'); if (desc) desc.textContent = t.desc;
+        var titles = sec.querySelectorAll('.city-entry-group-title');
+        if (titles[0]) titles[0].textContent = t.g1;
+        if (titles[1]) titles[1].textContent = t.g2;
+        var groups = sec.querySelectorAll('.city-entry-links');
+        [t.cities, t.services].forEach(function(list, gi) {
+          if (!groups[gi]) return;
+          groups[gi].querySelectorAll('a').forEach(function(a, i) { if (list[i]) a.textContent = list[i]; });
+        });
+      }
+      var hot = document.querySelector('.hot-categories');
+      if (hot) {
+        var links = hot.querySelectorAll('a');
+        if (hot.firstChild) hot.firstChild.textContent = t.hot;
+        links.forEach(function(a, i) { if (t.hotLinks[i]) a.textContent = t.hotLinks[i]; });
+      }
+      var rev = document.getElementById('reviews');
+      if (rev) {
+        var h = rev.querySelector('h2'); if (h) h.textContent = t.revT;
+        var d = rev.querySelector('p'); if (d) d.textContent = t.revD;
+      }
+      document.querySelectorAll('footer .footer-grid > div').forEach(function(div) {
+        var h4 = div.querySelector('h4');
+        var a = div.querySelectorAll('a');
+        if (h4 && a.length === 2 && a[0].getAttribute('href') === 'privacy.html') {
+          h4.textContent = t.legal; a[0].textContent = t.privacy; a[1].textContent = t.terms;
+        }
+      });
+    }
+
     window.switchLanguage = function(lang) {
       const t = SITE_TRANSLATIONS[lang] || SITE_TRANSLATIONS.zh;
       document.documentElement.setAttribute('lang', lang);
@@ -9358,6 +9421,7 @@ html[data-lang="th"] #cargo .cargo-card{
       setText('directAnswerTitle', t.directAnswer.title);
       setText('directAnswerBody', t.directAnswer.body);
       setText('cityLinksTitle', t.cityLinks.title);
+      applyStaticBlockLanguage(lang);
       if (t.footer) {
         setText('footerBrandTitle', t.footer.brandTitle);
         setText('footerBrandDesc', t.footer.brandDesc);
