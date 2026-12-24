@@ -2,7 +2,7 @@
 
 > สั่งของจากจีนมาไทย รับสินค้าจากหลายร้าน รวมพัสดุ แล้วเลือกขนส่งทางอากาศหรือทางบก จัดส่งถึงหน้าบ้านในไทย ยืนยันเส้นทาง ราคา และเวลาประมาณการจากสินค้าและที่อยู่ปลายทาง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
 
 > Updated: 2026-12-05
 
@@ -130,9 +130,9 @@ Taobao / 1688 / ร้านค้าออนไลน์: ตรวจสอ�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-thai.html

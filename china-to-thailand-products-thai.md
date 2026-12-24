@@ -2,7 +2,7 @@
 
 > ส่งสินค้าจีนมาไทยอย่างไร? ขนม ชา ของใช้ประจำวัน และของฝากจากจีนส่งมาไทยได้ รวมถึงสินค้าที่ซื้อจาก Taobao และ 1688 พร้อมบริการรับของ รวมพัสดุ และช่วยชำระเงินหยวน ระยะเวลาปกติทางอากาศ 2–3 วัน ทางบก 5–7 วัน ทางทะเล 15–20 วัน ค่าใช้จ่ายจริงและการรับส่งยืนยันทีละรายการ
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-thai.html
 
 > Updated: 2026-12-05
 
@@ -82,9 +82,9 @@
 
 ## Related pages
 
-- [ส่งของจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html)
-- [ค่าขนส่งจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html)
-- [ระยะเวลาขนส่งจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html)
-- [สินค้าต้องห้ามและการตรวจสอบจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html)
-- [พิธีการศุลกากรจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html)
-- [กระเป๋าเดินทางจากจีนมาไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-thai.html)
+- [ส่งของจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html)
+- [ค่าขนส่งจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html)
+- [ระยะเวลาขนส่งจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html)
+- [สินค้าต้องห้ามและการตรวจสอบจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html)
+- [พิธีการศุลกากรจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html)
+- [กระเป๋าเดินทางจากจีนมาไทย](https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-thai.html)

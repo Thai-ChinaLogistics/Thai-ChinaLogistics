@@ -2,7 +2,7 @@
 
 > Единого списка запрещённых к отправке товаров из Китая в Таиланд, который можно просто скопировать, не существует: правила вывоза из Китая и правила ввоза в Таиланд — это два разных свода правил. Можно ли отправить груз, проверяется по каждой отправке отдельно — по наименованию, составу и назначению. Перед отправкой пришлите наименование и фото для подтверждения, не отправляйте груз напрямую.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
 
 > Updated: 2026-12-05
 
@@ -74,12 +74,12 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

@@ -2,7 +2,7 @@
 
 > Thailand daigou, errand pickup and consolidation to China: purchasing support, store collection, parcel receiving, consolidation and forwarding for travelers, purchasing teams and online sellers.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@ Share expected frequency, typical volume, cargo categories and reconciliation ne
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html

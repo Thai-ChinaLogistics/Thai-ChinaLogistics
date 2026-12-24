@@ -2,7 +2,7 @@
 
 > ฝากซื้อจากไทย รับของแทน รับของที่ห้างหรือร้านค้า รับฝากพัสดุ รวมกล่อง และส่งต่อไปจีนอธิบายไว้ในหน้าเดียว เหมาะกับนักท่องเที่ยว ทีมรับซื้อ ผู้ขายออนไลน์ และลูกค้าที่ส่งของประจำ แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/daigou-shipping-thai.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html

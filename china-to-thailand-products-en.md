@@ -2,7 +2,7 @@
 
 > How to ship Chinese products to Thailand? Snacks, tea, daily goods and Chinese specialties can be shipped to Thailand, including Taobao and 1688 purchases, with warehouse receiving, consolidation and RMB payment help. Standard transit is 2–3 days by air, 5–7 days by land and 15–20 days by sea; the actual cost and acceptance are confirmed per shipment.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-en.html
 
 > Updated: 2026-12-05
 
@@ -82,9 +82,9 @@ Share the China origin, Thai destination, product photos, weight and dimensions 
 
 ## Related pages
 
-- [China to Thailand shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html)
-- [China to Thailand shipping cost](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html)
-- [China to Thailand transit time](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html)
-- [China to Thailand prohibited items and review](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html)
-- [China to Thailand customs guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html)
-- [China luggage to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-en.html)
+- [China to Thailand shipping](https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html)
+- [China to Thailand shipping cost](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html)
+- [China to Thailand transit time](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html)
+- [China to Thailand prohibited items and review](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html)
+- [China to Thailand customs guide](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html)
+- [China luggage to Thailand](https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-en.html)

@@ -2,7 +2,7 @@
 
 > Как отправить китайские товары в Таиланд? Снеки, чай, товары повседневного спроса, китайские деликатесы и другие обычные товары можно отправить в Таиланд; товары, купленные на Taobao и 1688, тоже можно отправить; возможен приём груза на складе, объединение посылок, а также мы можем оплатить продавцу или поставщику в Китае в юанях (RMB) от вашего имени. Обычные сроки: авиадоставка — 2–3 дня, наземная доставка — 5–7 дней, морская доставка — 15–20 дней; фактическая цена и возможность отправки подтверждаются по каждой отправке.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-ru.html
 
 > Updated: 2026-12-06
 
@@ -84,15 +84,15 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-products.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

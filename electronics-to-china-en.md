@@ -2,7 +2,7 @@
 
 > Thai electronics shipping to China: phones, computers, tablets and other battery-powered devices can be discussed. Battery type, quantity, value and packing all affect whether an item can ship and which route applies — review before shipping is required. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/electronics-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@ Separate batteries usually face stricter rules and must be declared and approved
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/electronics-to-china.html

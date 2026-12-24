@@ -2,7 +2,7 @@
 
 > 泰国代购、跑腿代取、商场取货、代收货、集货合箱和转寄中国统一在一个页面说明，适合游客、代购团队、电商卖家及长期发货客户。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
 
 > Updated: 2026-11-26
 
@@ -64,23 +64,23 @@ Thailand Purchasing, Errand Pickup & Consolidation ฝากซื้อ รั�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html
+- https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/electronics-to-china.html
+- https://thai-chinalogistics.tdac.fyi/hat-yai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/koh-samui-to-china.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/pattaya-to-china.html
+- https://thai-chinalogistics.tdac.fyi/phuket-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html

@@ -2,7 +2,7 @@
 
 > Обычные сроки доставки из Китая в Таиланд: авиадоставка — 2–3 дня, наземная доставка — 5–7 дней, морская доставка — 15–20 дней; точный срок зависит от проверки груза, места отправления в Китае, расписания, таможенного оформления и пункта назначения в Таиланде; перед отправкой уточните предполагаемый срок по доступному маршруту.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
 
 > Updated: 2026-12-05
 
@@ -80,12 +80,12 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

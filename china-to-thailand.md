@@ -2,7 +2,7 @@
 
 > 淘宝买东西寄泰国可安排中国仓库代收、集货合箱、空运常规 2-3 天、陆运常规 5-7 天、海运常规 15-20 天与泰国末端派送；参考运费约 15–25 元/公斤（人民币，按计费重量），费用和线路按货物与地址逐票确认。提供商品链接、重量与地址，私信确认集运方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
 
 > Updated: 2026-12-05
 
@@ -168,8 +168,8 @@ Taobao to Thailand Shipping ส่งของจาก Taobao มาไทย |
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html

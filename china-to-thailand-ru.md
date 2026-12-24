@@ -2,7 +2,7 @@
 
 > Покупки на Taobao с доставкой в Таиланд: приём грузов на складе в Китае, консолидация (сборные отправки) и объединение посылок, авиадоставка обычно 2–3 дня, наземная доставка обычно 5–7 дней, морская доставка — обычно 15–20 дней, и доставка по Таиланду; справочная стоимость — около 15–25 CNY/кг (в юанях, по расчётному весу), стоимость и маршрут подтверждаются по каждой отправке. Пришлите ссылки на товары, вес и адрес — и мы подтвердим схему доставки в личных сообщениях.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
 
 > Updated: 2026-12-06
 
@@ -138,7 +138,7 @@
 
 ## Связанные услуги
 
-[Отправить данные для расчёта доставки из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html#contact) · [Посмотреть услуги закупок и сборного груза](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html)
+[Отправить данные для расчёта доставки из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/index.html#contact) · [Посмотреть услуги закупок и сборного груза](https://thai-chinalogistics.tdac.fyi/daigou-shipping.html)
 
 ## Прямой ответ: как выбрать доставку с Taobao, 1688 и грузов из Китая в Таиланд
 
@@ -163,22 +163,22 @@
 
 ## Обратный маршрут и связанные услуги
 
-[Доставка из Таиланда в Китай](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html)
-[Авиадоставка из Таиланда в Китай](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html)
-[Наземная доставка из Таиланда в Китай](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html)
-[Закупки и консолидация из Таиланда](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html)
-[Перевозка питомцев из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-ru.html)
-[Стоимость доставки из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html)
-[Сроки доставки из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html)
-[Запрещённые товары и проверка при отправке из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html)
-[Таможенное оформление при отправке из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html)
-[Доставка из Китая на Пхукет](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-ru.html)
-[Электроника из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-ru.html)
-[Косметика из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-ru.html)
-[Китайские товары в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-ru.html)
-[Багаж из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-ru.html)
-[Переезд из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-ru.html)
-[Упаковка посылок из Китая в Таиланд](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-ru.html)
+[Доставка из Таиланда в Китай](https://thai-chinalogistics.tdac.fyi/index.html)
+[Авиадоставка из Таиланда в Китай](https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html)
+[Наземная доставка из Таиланда в Китай](https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html)
+[Закупки и консолидация из Таиланда](https://thai-chinalogistics.tdac.fyi/daigou-shipping.html)
+[Перевозка питомцев из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-ru.html)
+[Стоимость доставки из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html)
+[Сроки доставки из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html)
+[Запрещённые товары и проверка при отправке из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html)
+[Таможенное оформление при отправке из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html)
+[Доставка из Китая на Пхукет](https://thai-chinalogistics.tdac.fyi/china-to-phuket-ru.html)
+[Электроника из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-ru.html)
+[Косметика из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-ru.html)
+[Китайские товары в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-ru.html)
+[Багаж из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-ru.html)
+[Переезд из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-ru.html)
+[Упаковка посылок из Китая в Таиланд](https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-ru.html)
 
 ## Отправьте нам данные груза из Китая и адрес в Таиланде
 
@@ -192,20 +192,20 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-ru.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- https://thai-chinalogistics.tdac.fyi/china-to-phuket-ru.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/privacy.html
+- https://thai-chinalogistics.tdac.fyi/terms.html

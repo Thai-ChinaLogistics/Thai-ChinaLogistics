@@ -2,7 +2,7 @@
 
 > สามารถสอบถามการส่งโทรศัพท์ โน้ตบุ๊ก แท็บเล็ต และอุปกรณ์ที่มีแบตเตอรี่จากไทยไปจีนได้ ประเภทแบตเตอรี่ จำนวน มูลค่า และการแพ็กมีผลต่อเส้นทางและต้องตรวจสอบก่อนรับส่ง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/electronics-to-china-thai.html
 
 > Updated: 2026-12-12
 
@@ -58,8 +58,8 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/electronics-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html

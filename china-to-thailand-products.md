@@ -2,7 +2,7 @@
 
 > 中国商品寄泰国怎么寄？零食、茶叶、日用品、中国特产等一般货物可以寄泰国，淘宝、1688 购买的商品也可以寄，还可以代收、合箱与帮忙支付人民币。常规时效空运 2–3 天、陆运 5–7 天、海运 15–20 天，实际费用与可寄情况按票确认。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/china-to-thailand-products.html
 
 > Updated: 2026-12-05
 
@@ -82,9 +82,9 @@
 
 ## Related pages
 
-- [中国寄泰国](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html)
-- [中国寄泰国运费](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html)
-- [中国寄泰国时效说明](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html)
-- [中国寄泰国禁运与审核](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html)
-- [中国寄泰国清关说明](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html)
-- [中国行李寄泰国](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage.html)
+- [中国寄泰国](https://thai-chinalogistics.tdac.fyi/china-to-thailand.html)
+- [中国寄泰国运费](https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html)
+- [中国寄泰国时效说明](https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html)
+- [中国寄泰国禁运与审核](https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html)
+- [中国寄泰国清关说明](https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html)
+- [中国行李寄泰国](https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage.html)
