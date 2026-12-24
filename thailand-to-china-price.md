@@ -2,7 +2,7 @@
 
 > 泰国寄中国多少钱？参考运费约 250–400 泰铢/公斤（按计费重量），实际价格按货物、重量、取件城市与中国目的地逐票确认。提供货物照片、重量与地址，私信确认报价。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
 
 > Updated: 2026-12-09
 
@@ -96,9 +96,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html

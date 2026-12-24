@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit, unquote
 
-ORIGIN = "https://thai-chinalogistics.github.io"
+ORIGIN = "https://thai-chinalogistics.tdac.fyi"
 PROJECT_PATH = "/Thai-ChinaLogistics/"
 PROMISES = (
     ("AIR_TRANSIT_UNVERIFIED", "48小时到达中国"),

@@ -2,7 +2,7 @@
 
 > ส่งของจากไทยไปจีน อัตราค่าขนส่งอ้างอิงประมาณ 250–400 บาทต่อกิโลกรัม ขนส่งทางอากาศ 5–7 วัน ทางบก 10–15 วัน สามารถรับของถึงที่ได้
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-thai.html
 
 > Updated: 2026-11-30
 

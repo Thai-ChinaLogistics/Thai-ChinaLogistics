@@ -2,7 +2,7 @@
 
 > ส่งของจากไทยไปจีนใช้เวลากี่วัน ขนส่งทางอากาศใช้เวลาปกติ 5–7 วัน ขนส่งทางบกใช้เวลาปกติ 10–15 วัน ขึ้นอยู่กับการตรวจสอบสินค้า เมืองรับของ รอบรถ พิธีการศุลกากร และปลายทางในจีน แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามเวลาโดยประมาณ
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
 
 > Updated: 2026-12-09
 
@@ -21,7 +21,7 @@
 | ขนส่งทางอากาศ | 5–7 วัน | ของด่วน พัสดุเล็ก ตัวอย่างสินค้า การเติมสต็อก สัมภาระนักท่องเที่ยว | รวดเร็ว เหมาะกับสินค้าที่ต้องการความรวดเร็ว |
 | ขนส่งทางบก | 10–15 วัน | ของชิ้นใหญ่ หลายกล่อง สินค้าจำนวนมาก ของย้ายบ้าน | เหมาะกับสินค้าที่มีขนาดใหญ่ น้ำหนักมาก และเวลาไม่เร่ง |
 
-เส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ค่าขนส่งคำนวณตามน้ำหนักที่คิดค่าขนส่งและเงื่อนไขทั้งชุด ดูได้ที่[อัตราค่าขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html); แผนการรับของดูได้ที่[ข้อมูลการรับของถึงที่ในไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html), พัสดุเล็กและเอกสารสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html).
+เส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือขนส่งทางอากาศและทางบก ค่าขนส่งคำนวณตามน้ำหนักที่คิดค่าขนส่งและเงื่อนไขทั้งชุด ดูได้ที่[อัตราค่าขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html); แผนการรับของดูได้ที่[ข้อมูลการรับของถึงที่ในไทย](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html), พัสดุเล็กและเอกสารสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html).
 
 ## ปัจจัยใดบ้างที่มีผลต่อระยะเวลาขนส่งจากไทยไปจีน?
 
@@ -33,7 +33,7 @@
 
 ## จะตรวจสอบได้อย่างไรว่าพัสดุของฉันจากไทยไปจีนใช้เวลากี่วัน?
 
-แจ้งรูปสินค้า ชื่อสินค้า น้ำหนัก ขนาดกล่องนอก ที่อยู่รับของในไทย และที่อยู่รับของในจีน ฝ่ายบริการลูกค้าจะแจ้งเวลาประมาณการตามเส้นทางปัจจุบัน หากไม่มีข้อมูลสินค้าและที่อยู่ จะอ้างอิงได้เพียงช่วงปกติคือขนส่งทางอากาศ 5–7 วัน ขนส่งทางบก 10–15 วัน และไม่สามารถยืนยันจำนวนวันที่แน่นอนได้ ของด่วนแนะนำให้เปรียบเทียบ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html), ของชิ้นใหญ่และสินค้าจำนวนมากสามารถเปรียบเทียบ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html).
+แจ้งรูปสินค้า ชื่อสินค้า น้ำหนัก ขนาดกล่องนอก ที่อยู่รับของในไทย และที่อยู่รับของในจีน ฝ่ายบริการลูกค้าจะแจ้งเวลาประมาณการตามเส้นทางปัจจุบัน หากไม่มีข้อมูลสินค้าและที่อยู่ จะอ้างอิงได้เพียงช่วงปกติคือขนส่งทางอากาศ 5–7 วัน ขนส่งทางบก 10–15 วัน และไม่สามารถยืนยันจำนวนวันที่แน่นอนได้ ของด่วนแนะนำให้เปรียบเทียบ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html), ของชิ้นใหญ่และสินค้าจำนวนมากสามารถเปรียบเทียบ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html).
 
 ## คำถามที่พบบ่อย
 
@@ -59,10 +59,10 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html

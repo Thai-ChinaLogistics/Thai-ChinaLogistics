@@ -2,7 +2,7 @@
 
 > 泰中物流提供泰国上门取件寄中国服务：酒店、公寓、别墅、商场、门店和仓库取件，以及遗失物转寄。曼谷、普吉、清迈等地可咨询；具体地址、货物与费用先确认，提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
 
 > Updated: 2026-11-27
 
@@ -66,12 +66,12 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html
+- https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/phuket-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html

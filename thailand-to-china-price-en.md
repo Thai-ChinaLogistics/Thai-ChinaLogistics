@@ -2,7 +2,7 @@
 
 > Thailand to China shipping rates: reference 250–400 THB/kg by chargeable weight. How chargeable weight is calculated, air 5–7 days, land 10–15 days, and what affects your quote.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html
 
 > Updated: 2026-12-09
 
@@ -40,7 +40,7 @@ Example 3: with a chargeable weight of 5 kg, the reference rate is approx. 5 × 
 | Air freight | 5–7 days | Urgent parcels, small packages, samples, restocking, tourist luggage | Fast transit, suitable for time-sensitive cargo |
 | Land freight | 10–15 days | Bulky items, multiple cartons, bulk cargo, moving goods | Suitable for large, heavy cargo with a flexible schedule |
 
-Standard transit time refers to the usual time from pickup in Thailand to delivery in China; the exact time depends on cargo review, pickup city, schedule, customs clearance and destination in China. For transit details, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html). Sea freight is not available yet for Thailand-to-China shipping; we currently focus on[Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html)and[Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html).
+Standard transit time refers to the usual time from pickup in Thailand to delivery in China; the exact time depends on cargo review, pickup city, schedule, customs clearance and destination in China. For transit details, see[Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html). Sea freight is not available yet for Thailand-to-China shipping; we currently focus on[Thailand to China Air Freight](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html)and[Thailand to China Land Freight](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html).
 
 ## What is the difference between tax-included and non-tax shipping from Thailand to China?
 
@@ -55,7 +55,7 @@ Tax-included and non-tax are not a price difference — they differ in what fees
 
 First, chargeable weight: actual weight and volumetric weight are compared and the larger value is used; light bulky cargo is charged by volumetric weight, so carton size directly affects the fee. Second, cargo type: food, electronics, amulets, cosmetics and other categories have different review requirements, and packing and customs conditions differ too. Third, pickup city and distance: pickup conditions differ by city, such as Bangkok, Phuket and Chiang Mai, and remote addresses may need extra coordination. Fourth, destination in China: the receiving city and last-mile delivery method affect the total cost. Fifth, transport mode: air freight usually takes 5–7 days and land freight 10–15 days, with different transit times and suitable cargo. Sixth, packing and value-added services: wooden crate packing, reinforced packing, photo inspection and similar services are confirmed per actual need.
 
-The fee for the same shipment can differ with a different pickup city or transport mode, so complete information is essential before a quote. You can also check[Thailand pickup service guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html)to confirm pickup arrangements, then follow the[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html) process to submit an inquiry.
+The fee for the same shipment can differ with a different pickup city or transport mode, so complete information is essential before a quote. You can also check[Thailand pickup service guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html)to confirm pickup arrangements, then follow the[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html) process to submit an inquiry.
 
 ## What information is needed before a quote?
 
@@ -85,5 +85,5 @@ Cargo photos or name, quantity, actual weight, outer carton dimensions, pickup a
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html

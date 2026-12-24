@@ -2,7 +2,7 @@
 
 > ส่งของจากไทยไปจีนราคาเท่าไหร่ อัตราค่าขนส่งอ้างอิงประมาณ 250–400 บาทต่อกิโลกรัม (ตามน้ำหนักที่คิดค่าขนส่ง) ราคาจริงยืนยันทีละรายการตามสินค้า น้ำหนัก เมืองรับของ และปลายทางในจีน แจ้งรูปสินค้า น้ำหนัก และที่อยู่เพื่อสอบถามราคา
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
 
 > Updated: 2026-12-09
 
@@ -40,7 +40,7 @@
 | ขนส่งทางอากาศ | 5–7 วัน | ของด่วน พัสดุเล็ก ตัวอย่างสินค้า การเติมสต็อก สัมภาระนักท่องเที่ยว | รวดเร็ว เหมาะกับสินค้าที่ต้องการความรวดเร็ว |
 | ขนส่งทางบก | 10–15 วัน | ของชิ้นใหญ่ หลายกล่อง สินค้าจำนวนมาก ของย้ายบ้าน | เหมาะกับสินค้าที่มีขนาดใหญ่ น้ำหนักมาก และเวลาไม่เร่ง |
 
-ระยะเวลาปกติหมายถึงภาพรวมทั่วไปตั้งแต่รับของในไทยถึงจัดส่งในจีน จำนวนวันจริงขึ้นอยู่กับการตรวจสอบสินค้า เมืองรับของ รอบรถ พิธีการศุลกากร และปลายทางในจีน รายละเอียดระยะเวลาดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html). เส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html)และ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html).
+ระยะเวลาปกติหมายถึงภาพรวมทั่วไปตั้งแต่รับของในไทยถึงจัดส่งในจีน จำนวนวันจริงขึ้นอยู่กับการตรวจสอบสินค้า เมืองรับของ รอบรถ พิธีการศุลกากร และปลายทางในจีน รายละเอียดระยะเวลาดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html). เส้นทางไทยไปจีนยังไม่เปิดให้บริการทางทะเล ปัจจุบันให้บริการหลักคือ[ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html)และ[ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html).
 
 ## ส่งของจากไทยไปจีนแบบรวมภาษีกับไม่รวมภาษีต่างกันอย่างไร?
 
@@ -55,7 +55,7 @@
 
 หนึ่ง น้ำหนักที่คิดค่าขนส่ง: ใช้น้ำหนักจริงกับน้ำหนักตามปริมาตรค่าที่มากกว่า สินค้าเบาแต่มีปริมาตรมากคิดตามน้ำหนักตามปริมาตร ขนาดกล่องนอกมีผลต่อค่าใช้จ่ายโดยตรง สอง ประเภทสินค้า: อาหาร อุปกรณ์อิเล็กทรอนิกส์ พระเครื่อง เครื่องสำอาง และประเภทอื่น ๆ มีข้อกำหนดการตรวจสอบที่แตกต่างกัน ทั้งบรรจุภัณฑ์และเงื่อนไขศุลกากรก็ต่างกัน สาม เมืองรับของและระยะทาง: กรุงเทพ ภูเก็ต เชียงใหม่ และเมืองอื่น ๆ มีเงื่อนไขการรับของที่แตกต่างกัน ที่อยู่ที่ห่างไกลอาจต้องประสานงานเพิ่มเติม สี่ ปลายทางในจีน: เมืองผู้รับและวิธีจัดส่งปลายทางมีผลต่อค่าใช้จ่ายรวม ห้า วิธีขนส่ง: ขนส่งทางอากาศใช้เวลาปกติ 5–7 วัน ขนส่งทางบกใช้เวลาปกติ 10–15 วัน ระยะเวลาและสินค้าที่เหมาะสมแตกต่างกัน หก บรรจุภัณฑ์และบริการเสริม: การทำโครงไม้ เสริมความแข็งแรงของบรรจุภัณฑ์ ถ่ายรูปตรวจสอบสินค้า และบริการอื่น ๆ ยืนยันตามความต้องการจริง
 
-สินค้าชุดเดียวกัน หากเปลี่ยนเมืองรับของหรือเปลี่ยนวิธีขนส่ง ค่าใช้จ่ายก็อาจต่างกัน ดังนั้นก่อนขอราคาต้องแจ้งข้อมูลให้ครบถ้วน สามารถดูเพิ่มเติมได้ที่[ข้อมูลการรับของถึงที่ในไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html)ยืนยันแผนการรับของ แล้วดำเนินการตาม[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html)ตามขั้นตอนเพื่อส่งคำขอราคา
+สินค้าชุดเดียวกัน หากเปลี่ยนเมืองรับของหรือเปลี่ยนวิธีขนส่ง ค่าใช้จ่ายก็อาจต่างกัน ดังนั้นก่อนขอราคาต้องแจ้งข้อมูลให้ครบถ้วน สามารถดูเพิ่มเติมได้ที่[ข้อมูลการรับของถึงที่ในไทย](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html)ยืนยันแผนการรับของ แล้วดำเนินการตาม[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html)ตามขั้นตอนเพื่อส่งคำขอราคา
 
 ## ต้องเตรียมข้อมูลอะไรก่อนขอราคา
 
@@ -85,10 +85,10 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html

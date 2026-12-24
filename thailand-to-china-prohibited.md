@@ -2,7 +2,7 @@
 
 > 泰国寄中国什么不能寄？可寄、禁寄、需审核三张清单一次看清。拿不准的品类先发照片与资料，私信确认再发货，不要先寄出。具体以承运方与海关最新规定为准。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html
 
 > Updated: 2026-12-04
 
@@ -155,9 +155,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html

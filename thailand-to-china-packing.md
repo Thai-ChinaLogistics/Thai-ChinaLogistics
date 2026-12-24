@@ -2,7 +2,7 @@
 
 > 泰国寄中国打包可咨询普通包装、加固包装、易碎品包装、木架包装与防潮包装，提供纸箱、气泡膜、防震包装、木架、分箱合箱与拍照确认。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing.html
 
 > Updated: 2026-12-01
 
@@ -77,11 +77,11 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/electronics-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

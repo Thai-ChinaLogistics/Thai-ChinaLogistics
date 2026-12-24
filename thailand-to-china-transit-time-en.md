@@ -2,7 +2,7 @@
 
 > Thailand to China transit times: air freight 5–7 days, land freight 10–15 days. What affects the actual time, from cargo review to customs clearance and destination.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html
 
 > Updated: 2026-12-09
 
@@ -21,7 +21,7 @@ Shipping from Thailand to China usually takes 5–7 days by air and 10–15 days
 | Air freight | 5–7 days | Urgent parcels, small packages, samples, restocking, tourist luggage | Fast transit, suitable for time-sensitive cargo |
 | Land freight | 10–15 days | Bulky items, multiple cartons, bulk cargo, moving goods | Suitable for large, heavy cargo with a flexible schedule |
 
-Sea freight is not available yet for Thailand-to-China shipping; we currently focus on air and land freight. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html); for pickup arrangements, see[Thailand pickup service guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html), and small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html).
+Sea freight is not available yet for Thailand-to-China shipping; we currently focus on air and land freight. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html); for pickup arrangements, see[Thailand pickup service guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html), and small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html).
 
 ## What factors affect Thailand to China transit time?
 
@@ -33,7 +33,7 @@ The standard transit times of 5–7 days (air) and 10–15 days (land) cover the
 
 ## How can I check how long my parcel from Thailand to China will take?
 
-Share cargo photos, product name, weight, outer carton dimensions, pickup address in Thailand and delivery address in China, and customer service will give an estimated time for the current route. Without cargo and address details, only the standard ranges of 5–7 days by air and 10–15 days by land can be used as a reference — no exact time can be confirmed. For urgent shipments, compare[Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html), and bulky or bulk cargo can be compared with[Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html).
+Share cargo photos, product name, weight, outer carton dimensions, pickup address in Thailand and delivery address in China, and customer service will give an estimated time for the current route. Without cargo and address details, only the standard ranges of 5–7 days by air and 10–15 days by land can be used as a reference — no exact time can be confirmed. For urgent shipments, compare[Thailand to China Air Freight](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html), and bulky or bulk cargo can be compared with[Thailand to China Land Freight](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html).
 
 ## Frequently asked questions
 
@@ -59,5 +59,5 @@ Share cargo photos, product name, weight, outer carton dimensions, pickup addres
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html

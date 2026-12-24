@@ -2,7 +2,7 @@
 
 > Customs clearance for Thailand to China shipping: tax-included and tax-excluded options, documents to prepare, and how to shorten customs waits. Special categories reviewed case by case.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html
 
 > Updated: 2026-12-09
 
@@ -23,7 +23,7 @@ Customs clearance for Thailand to China shipping comes in two forms, tax-include
 | Suitable cargo | Personal effects, tourist luggage, general local specialties and ordinary cargo | Confirmed by cargo and destination; commercial cargo needs separate confirmation |
 | Notes | Ask before shipping which fees the quote includes | Ask before shipping which fees are charged separately, to avoid cash-on-delivery disputes |
 
-There is no fixed standard for the exact fee breakdown and coverage of either form — both are confirmed by cargo and destination. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html); for standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html).
+There is no fixed standard for the exact fee breakdown and coverage of either form — both are confirmed by cargo and destination. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html); for standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html).
 
 ## What documents and information are needed for customs clearance?
 
@@ -31,7 +31,7 @@ First, cargo photos: clear photos of the outer packaging and contents to confirm
 
 ## What special customs requirements apply to different categories?
 
-Food and snacks: ingredients, shelf life, original packaging, quantity and purpose are reviewed; small personal amounts and commercial batches follow different rules — review before shipping. Electronics and battery products: battery type, quantity, value and packaging are reviewed; battery products must be reviewed before shipping. Amulets and Buddhist items: material, size, value and whether they count as special cultural relics are checked in advance. Bird's nest, plants, pets and[medicine](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-en.html): these are strictly regulated categories, reviewed case by case under the latest customs rules — not every item is guaranteed shippable. Liquids, powders, creams and sprays: reviewed case by case by ingredients, form and packaging. For categories you are unsure about, check[Thailand to China prohibited items list](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html) first, then send photos and details for confirmation.
+Food and snacks: ingredients, shelf life, original packaging, quantity and purpose are reviewed; small personal amounts and commercial batches follow different rules — review before shipping. Electronics and battery products: battery type, quantity, value and packaging are reviewed; battery products must be reviewed before shipping. Amulets and Buddhist items: material, size, value and whether they count as special cultural relics are checked in advance. Bird's nest, plants, pets and[medicine](https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-en.html): these are strictly regulated categories, reviewed case by case under the latest customs rules — not every item is guaranteed shippable. Liquids, powders, creams and sprays: reviewed case by case by ingredients, form and packaging. For categories you are unsure about, check[Thailand to China prohibited items list](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html) first, then send photos and details for confirmation.
 
 ## How long does customs clearance take? Does it affect total transit time?
 
@@ -39,7 +39,7 @@ Customs clearance time is included in the standard transit times: 5–7 days by 
 
 ## How to start
 
-Step 1, share cargo details: cargo photos, product name, quantity, weight and outer carton dimensions. Step 2, share route details: pickup address in Thailand and delivery address in China, and whether door pickup is needed. Step 3, confirm customs and quote: after review, confirm the tax-included or non-tax method, transport mode and estimated transit time, then arrange shipping. Small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html), and travel shopping can ask about[Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html).
+Step 1, share cargo details: cargo photos, product name, quantity, weight and outer carton dimensions. Step 2, share route details: pickup address in Thailand and delivery address in China, and whether door pickup is needed. Step 3, confirm customs and quote: after review, confirm the tax-included or non-tax method, transport mode and estimated transit time, then arrange shipping. Small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html), and travel shopping can ask about[Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html).
 
 ## Frequently asked questions
 
@@ -65,5 +65,5 @@ Simply provide the extra documents customs or the carrier asks for and cooperate
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html

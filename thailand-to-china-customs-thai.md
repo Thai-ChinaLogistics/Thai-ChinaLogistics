@@ -2,7 +2,7 @@
 
 > ส่งของจากไทยไปจีนต้องผ่านศุลกากรอย่างไร ความแตกต่างระหว่างแบบรวมภาษีกับไม่รวมภาษี รายการเอกสารที่ต้องใช้ และข้อกำหนดพิเศษตามประเภทสินค้าอย่างอาหารและอุปกรณ์อิเล็กทรอนิกส์อธิบายไว้ในหน้าเดียว แจ้งรูปสินค้า ชื่อสินค้า และจำนวนเพื่อสอบถามแผนศุลกากร โปรดยืนยันก่อนส่ง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
 
 > Updated: 2026-12-09
 
@@ -23,7 +23,7 @@
 | สินค้าที่เหมาะสม | ของใช้ส่วนตัว สัมภาระนักท่องเที่ยว ของฝากทั่วไป และสินค้าทั่วไป | ยืนยันตามสินค้าและปลายทาง สินค้าเชิงพาณิชย์ต้องยืนยันแยกต่างหาก |
 | ข้อควรระวัง | ก่อนส่งควรถามให้ชัดเจนว่าราคาที่เสนอรวมค่าใช้จ่ายใดบ้าง | ก่อนส่งควรถามให้ชัดเจนว่าค่าใช้จ่ายใดคิดแยก เพื่อหลีกเลี่ยงข้อพิพาทเรื่องชำระปลายทาง |
 
-องค์ประกอบค่าใช้จ่ายและขอบเขตที่รวมอยู่ของทั้งสองแบบไม่มีมาตรฐานตายตัว ต้องยืนยันตามสินค้าและปลายทาง ค่าขนส่งคำนวณตามน้ำหนักที่คิดค่าขนส่งและเงื่อนไขทั้งชุด ดูได้ที่[อัตราค่าขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html); ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html).
+องค์ประกอบค่าใช้จ่ายและขอบเขตที่รวมอยู่ของทั้งสองแบบไม่มีมาตรฐานตายตัว ต้องยืนยันตามสินค้าและปลายทาง ค่าขนส่งคำนวณตามน้ำหนักที่คิดค่าขนส่งและเงื่อนไขทั้งชุด ดูได้ที่[อัตราค่าขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html); ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html).
 
 ## ศุลกากรต้องเตรียมเอกสารและข้อมูลอะไรบ้าง?
 
@@ -31,7 +31,7 @@
 
 ## สินค้าแต่ละประเภทมีข้อกำหนดศุลกากรพิเศษอะไรบ้าง?
 
-อาหารและขนม: ดูส่วนประกอบ วันหมดอายุ บรรจุภัณฑ์เดิม จำนวน และวัตถุประสงค์ ของใช้ส่วนตัวจำนวนน้อยกับสินค้าเชิงพาณิชย์จำนวนมากใช้กฎที่แตกต่างกัน ต้องตรวจสอบก่อนส่ง อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่: ดูประเภทแบตเตอรี่ จำนวน มูลค่า และบรรจุภัณฑ์ สินค้าที่มีแบตเตอรี่ต้องตรวจสอบก่อนส่ง พระเครื่องและของใช้ทางพุทธศาสนา: ดูวัสดุ ขนาด มูลค่า และว่าเป็นวัตถุโบราณพิเศษหรือไม่ ต้องยืนยันล่วงหน้า รังนก พืช สัตว์เลี้ยง[ยา](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-thai.html): เป็นสินค้าประเภทที่ถูกกำกับดูแลอย่างเข้มงวด ต้องตรวจสอบทีละรายการตามข้อกำหนดล่าสุดของศุลกากร ไม่รับประกันว่าสินค้าทุกชิ้นส่งได้ ของเหลว ผง ครีม และสเปรย์: ตรวจสอบทีละรายการตามส่วนประกอบ รูปแบบ และบรรจุภัณฑ์ หากไม่แน่ใจเกี่ยวกับประเภทสินค้า โปรดดูที่[รายการสินค้าต้องห้ามจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html), แล้วจึงส่งรูปและข้อมูลเพื่อยืนยัน
+อาหารและขนม: ดูส่วนประกอบ วันหมดอายุ บรรจุภัณฑ์เดิม จำนวน และวัตถุประสงค์ ของใช้ส่วนตัวจำนวนน้อยกับสินค้าเชิงพาณิชย์จำนวนมากใช้กฎที่แตกต่างกัน ต้องตรวจสอบก่อนส่ง อุปกรณ์อิเล็กทรอนิกส์และสินค้าที่มีแบตเตอรี่: ดูประเภทแบตเตอรี่ จำนวน มูลค่า และบรรจุภัณฑ์ สินค้าที่มีแบตเตอรี่ต้องตรวจสอบก่อนส่ง พระเครื่องและของใช้ทางพุทธศาสนา: ดูวัสดุ ขนาด มูลค่า และว่าเป็นวัตถุโบราณพิเศษหรือไม่ ต้องยืนยันล่วงหน้า รังนก พืช สัตว์เลี้ยง[ยา](https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-thai.html): เป็นสินค้าประเภทที่ถูกกำกับดูแลอย่างเข้มงวด ต้องตรวจสอบทีละรายการตามข้อกำหนดล่าสุดของศุลกากร ไม่รับประกันว่าสินค้าทุกชิ้นส่งได้ ของเหลว ผง ครีม และสเปรย์: ตรวจสอบทีละรายการตามส่วนประกอบ รูปแบบ และบรรจุภัณฑ์ หากไม่แน่ใจเกี่ยวกับประเภทสินค้า โปรดดูที่[รายการสินค้าต้องห้ามจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html), แล้วจึงส่งรูปและข้อมูลเพื่อยืนยัน
 
 ## ศุลกากรใช้เวลานานแค่ไหน มีผลต่อระยะเวลารวมหรือไม่?
 
@@ -39,7 +39,7 @@
 
 ## เริ่มส่งของอย่างไร
 
-ขั้นตอนที่หนึ่ง แจ้งข้อมูลสินค้า: รูปสินค้า ชื่อสินค้า จำนวน น้ำหนัก และขนาดกล่องนอก ขั้นตอนที่สอง แจ้งข้อมูลเส้นทาง: ที่อยู่รับของในไทยกับที่อยู่รับของในจีน และแจ้งว่าต้องการรับของถึงที่หรือไม่ ขั้นตอนที่สาม ยืนยันศุลกากรและราคา: หลังตรวจสอบแล้วจึงยืนยันแบบรวมภาษีหรือไม่รวมภาษี วิธีขนส่ง และเวลาประมาณการ แล้วจึงจัดเตรียมส่งออก พัสดุเล็กและเอกสารสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html), สินค้าที่ซื้อขณะท่องเที่ยวสามารถสอบถามได้[รับของถึงที่ในไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html).
+ขั้นตอนที่หนึ่ง แจ้งข้อมูลสินค้า: รูปสินค้า ชื่อสินค้า จำนวน น้ำหนัก และขนาดกล่องนอก ขั้นตอนที่สอง แจ้งข้อมูลเส้นทาง: ที่อยู่รับของในไทยกับที่อยู่รับของในจีน และแจ้งว่าต้องการรับของถึงที่หรือไม่ ขั้นตอนที่สาม ยืนยันศุลกากรและราคา: หลังตรวจสอบแล้วจึงยืนยันแบบรวมภาษีหรือไม่รวมภาษี วิธีขนส่ง และเวลาประมาณการ แล้วจึงจัดเตรียมส่งออก พัสดุเล็กและเอกสารสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html), สินค้าที่ซื้อขณะท่องเที่ยวสามารถสอบถามได้[รับของถึงที่ในไทย](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html).
 
 ## คำถามที่พบบ่อย
 
@@ -65,11 +65,11 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html

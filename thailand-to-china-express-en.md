@@ -2,7 +2,7 @@
 
 > Mailing parcels, documents and personal items from Thailand to China: shippable scope, transport options by weight and cargo type, customs clearance and final delivery.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html
 
 > Updated: 2026-12-01
 
@@ -42,7 +42,7 @@ Documents and small parcels usually need a clear product name, quantity and send
 
 The quote may consider both actual weight and volumetric weight, and is also affected by packing, pickup, destination and cargo type. Do not estimate by kilos alone — submitting complete details first is more accurate.
 
-For standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html): air freight 5–7 days, land freight 10–15 days.
+For standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html): air freight 5–7 days, land freight 10–15 days.
 
 ## Frequently asked questions
 
@@ -72,9 +72,9 @@ To send a parcel back to China from Phuket or Bangkok, first confirm hotel or ho
 
 ## Related services
 
-[About Thai-China Logistics](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html) · [Phuket to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html) · [Bangkok to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html) · [Door Pickup in Thailand for Shipping to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html) · [Luggage shipped from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html)
+[About Thai-China Logistics](https://thai-chinalogistics.tdac.fyi/about-en.html) · [Phuket to China](https://thai-chinalogistics.tdac.fyi/phuket-to-china.html) · [Bangkok to China](https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html) · [Door Pickup in Thailand for Shipping to China](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html) · [Luggage shipped from Thailand to China](https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html) · [Thailand to China Land Freight](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html

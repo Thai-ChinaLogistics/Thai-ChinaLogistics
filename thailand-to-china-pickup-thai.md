@@ -2,7 +2,7 @@
 
 > Thai-China Logistics ให้บริการรับของถึงที่ในไทยเพื่อส่งไปจีน ทั้งโรงแรม คอนโด วิลล่า ห้าง ร้านค้า และคลังสินค้า รวมถึงรับของที่ลืมไว้ สามารถสอบถามได้จากกรุงเทพ ภูเก็ต เชียงใหม่ และพื้นที่อื่น โปรดยืนยันที่อยู่ สินค้า และค่าใช้จ่ายก่อน แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
 
 > Updated: 2026-12-01
 
@@ -36,7 +36,7 @@ Thai-China Logistics ให้บริการรับของถึงท�
 
 หลังรับของเสร็จแล้ว จึงยืนยันแผนขนส่งทางอากาศ ทางบก ศุลกากร และจัดส่งปลายทางตามสินค้า น้ำหนักจริง น้ำหนักตามปริมาตร และที่อยู่รับของในจีน ค่าบริการรับของกับค่าขนส่งระหว่างประเทศคิดแยกกัน
 
-พัสดุเล็กและเอกสารสามารถส่งได้[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html); ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html).
+พัสดุเล็กและเอกสารสามารถส่งได้[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html); ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html).
 
 ## คำถามที่พบบ่อย
 
@@ -62,16 +62,16 @@ Thai-China Logistics ให้บริการรับของถึงท�
 
 ## หน้าที่เกี่ยวข้อง
 
-[ส่งของจากกรุงเทพไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html) · [ส่งของจากภูเก็ตไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html) · [ส่งของจากเชียงใหม่ไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-thai.html) · [ฝากซื้อและรวมพัสดุจากไทยเพื่อส่งต่อ](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-thai.html) · [ดูปัจจัยที่มีผลต่อราคา](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html)
+[ส่งของจากกรุงเทพไปจีน](https://thai-chinalogistics.tdac.fyi/bangkok-to-china-thai.html) · [ส่งของจากภูเก็ตไปจีน](https://thai-chinalogistics.tdac.fyi/phuket-to-china-thai.html) · [ส่งของจากเชียงใหม่ไปจีน](https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china-thai.html) · [ฝากซื้อและรวมพัสดุจากไทยเพื่อส่งต่อ](https://thai-chinalogistics.tdac.fyi/daigou-shipping-thai.html) · [ดูปัจจัยที่มีผลต่อราคา](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/phuket-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html

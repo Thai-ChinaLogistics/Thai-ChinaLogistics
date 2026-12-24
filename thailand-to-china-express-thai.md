@@ -2,7 +2,7 @@
 
 > กำลังหาบริษัทส่งพัสดุจากไทยไปจีนอยู่ใช่ไหม Thai-China Logistics ให้คำปรึกษาโลจิสติกส์สำหรับพัสดุ สัมภาระ และเอกสารจากไทยไปจีน จับคู่แผนตามเมืองรับของ สินค้า และปลายทาง ค่าใช้จ่ายและขอบเขตสินค้าที่ส่งได้ยึดผลการตรวจสอบ แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
 
 > Updated: 2026-12-01
 
@@ -42,7 +42,7 @@
 
 ราคาอาจอ้างอิงทั้งน้ำหนักจริงและน้ำหนักตามปริมาตร และอาจได้รับผลจากบรรจุภัณฑ์ การรับของ ปลายทาง และคุณสมบัติสินค้า อย่าประเมินจากจำนวนกิโลกรัมเพียงอย่างเดียว แจ้งข้อมูลให้ครบถ้วนก่อนจะแม่นยำกว่า
 
-ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html): ขนส่งทางอากาศ 5–7 วัน ขนส่งทางบก 10–15 วัน
+ระยะเวลาปกติดูได้ที่[ระยะเวลาขนส่งจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html): ขนส่งทางอากาศ 5–7 วัน ขนส่งทางบก 10–15 วัน
 
 ## คำถามที่พบบ่อย
 
@@ -72,17 +72,17 @@
 
 ## บริการที่เกี่ยวข้อง
 
-[เกี่ยวกับ Thai-China Logistics](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html) · [ส่งของจากภูเก็ตไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html) · [ส่งของจากกรุงเทพไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html) · [รับของถึงที่ในไทยเพื่อส่งไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html) · [สัมภาระจากไทยส่งกลับจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html) · [ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html) · [ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html)
+[เกี่ยวกับ Thai-China Logistics](https://thai-chinalogistics.tdac.fyi/about-thai.html) · [ส่งของจากภูเก็ตไปจีน](https://thai-chinalogistics.tdac.fyi/phuket-to-china-thai.html) · [ส่งของจากกรุงเทพไปจีน](https://thai-chinalogistics.tdac.fyi/bangkok-to-china-thai.html) · [รับของถึงที่ในไทยเพื่อส่งไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html) · [สัมภาระจากไทยส่งกลับจีน](https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html) · [ขนส่งทางอากาศจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html) · [ขนส่งทางบกจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/about-thai.html
+- https://thai-chinalogistics.tdac.fyi/phuket-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/bangkok-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html

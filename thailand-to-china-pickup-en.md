@@ -2,7 +2,7 @@
 
 > Door pickup in Thailand for shipping to China: hotels, condos, villas, malls, shops and warehouses, plus errand pickup and hotel lost-item forwarding. Pickup availability, fees and timing confirmed by address and cargo.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
 
 > Updated: 2026-12-01
 
@@ -36,7 +36,7 @@ If you cannot go to the shop in person, share the order, pickup proof or lost-it
 
 After pickup, the air or land plan, customs clearance and last-mile delivery are confirmed from the cargo, actual weight, volumetric weight and delivery address in China. Pickup service and international shipping fees are calculated separately.
 
-Small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html); for standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html).
+Small parcels and documents can use[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html); for standard transit times, see[Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html).
 
 ## Frequently asked questions
 
@@ -62,9 +62,9 @@ After pickup, the air or land plan is confirmed by cargo and destination; air fr
 
 ## Related pages
 
-[Bangkok to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html) · [Phuket to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html) · [Chiang Mai to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china.html) · [Thailand daigou consolidation and forwarding](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html) · [What affects the quote](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html)
+[Bangkok to China](https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html) · [Phuket to China](https://thai-chinalogistics.tdac.fyi/phuket-to-china.html) · [Chiang Mai to China](https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china.html) · [Thailand daigou consolidation and forwarding](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html) · [What affects the quote](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html

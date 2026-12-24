@@ -2,7 +2,7 @@
 
 > Packing for Thailand to China shipping: standard, reinforced, fragile-item, wooden crate and moisture-proof packing, with cartons, bubble wrap, shockproof packing and photo confirmation.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-en.html
 
 > Updated: 2026-12-01
 
@@ -74,5 +74,5 @@ We provide standard packing, reinforced packing, fragile-item protection, wooden
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing.html

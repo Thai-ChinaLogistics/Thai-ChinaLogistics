@@ -2,7 +2,7 @@
 
 > แพ็กของส่งจากไทยไปจีน สามารถสอบถามบรรจุภัณฑ์ทั่วไป บรรจุภัณฑ์เสริมความแข็งแรง บรรจุภัณฑ์สำหรับของแตกหักง่าย บรรจุภัณฑ์ไม้ และบรรจุภัณฑ์กันชื้น พร้อมกล่องกระดาษ บับเบิล ฟิล์มกันกระแทก โครงไม้ การแยกหรือรวมกล่อง และการถ่ายรูปยืนยัน แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-thai.html
 
 > Updated: 2026-12-01
 
@@ -74,5 +74,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing.html

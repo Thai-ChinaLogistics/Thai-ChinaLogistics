@@ -2,7 +2,7 @@
 
 > Shipping from Thailand to China: reference rates about 250–400 THB/kg by chargeable weight, air freight 5–7 days, land freight 10–15 days, door pickup across Thailand. Send cargo photos, weight and dimensions for an exact quote.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -56,4 +56,4 @@ Cargo photos or product name, quantity, actual weight, carton size, pickup addre
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
+- https://thai-chinalogistics.tdac.fyi/

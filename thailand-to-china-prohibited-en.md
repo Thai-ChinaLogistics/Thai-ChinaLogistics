@@ -2,7 +2,7 @@
 
 > What cannot be shipped from Thailand to China: dangerous and prohibited goods, review-required categories such as food, liquids, batteries, medicine, plants and pets, and the generally shippable list.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html
 
 > Updated: 2026-12-04
 
@@ -28,10 +28,10 @@ Whether an item can be shipped must pass three checks. First, Thai customs categ
 | Reviewed ordinary electronics | Phones, computers and tablets without problem batteries | Battery type, quantity and packaging must be reviewed before shipping |
 | Amulets and Buddhist items | Amulets, Buddha images and Buddhist crafts | Check material, size and value; items with cultural-relic status need Fine Arts Department permission — confirm in advance |
 
-“Generally shippable” above means the category can be discussed — it does not mean every item can be shipped; each item is still reviewed by cargo photos, quantity and destination. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html).
+“Generally shippable” above means the category can be discussed — it does not mean every item can be shipped; each item is still reviewed by cargo photos, quantity and destination. Shipping cost is calculated by chargeable weight and whole-shipment conditions; see[Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html).
 
 ## Review-required list
-[Thailand medicine shipping to China guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-en.html)
+[Thailand medicine shipping to China guide](https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-en.html)
 | Category | What is checked | Notes |
 | --- | --- | --- |
 | Food and snacks | Product name, ingredients, shelf life, original packaging, quantity and purpose | Regulated by the Thai Food and Drug Administration (Thai FDA); small personal amounts and commercial batches follow different rules |
@@ -63,7 +63,7 @@ The prohibited list is for reference only; final rules follow the carrier and th
 
 ## How to start
 
-Step 1, share cargo details: cargo photos, product name, ingredients, quantity, weight and packing condition. Step 2, share route details: pickup address in Thailand and delivery address in China. Step 3, confirm acceptance and plan: after review, confirm the shippable route, packing, fees and estimated transit time, then arrange shipping. Travel shopping can ask about[Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html), and small parcels can use[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html); for customs requirements, see[Thailand to China customs clearance guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html).
+Step 1, share cargo details: cargo photos, product name, ingredients, quantity, weight and packing condition. Step 2, share route details: pickup address in Thailand and delivery address in China. Step 3, confirm acceptance and plan: after review, confirm the shippable route, packing, fees and estimated transit time, then arrange shipping. Travel shopping can ask about[Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html), and small parcels can use[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html); for customs requirements, see[Thailand to China customs clearance guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html).
 
 ## Frequently asked questions
 
@@ -101,5 +101,5 @@ Items with lithium batteries are dangerous goods and need a UN38.3 test report, 
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

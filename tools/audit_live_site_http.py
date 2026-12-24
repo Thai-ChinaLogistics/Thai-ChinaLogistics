@@ -20,7 +20,7 @@ from audit_sitemap_pages import BASE_URL, PageParser
 
 MAX_BYTES = 2_000_000
 TIMEOUT_SECONDS = 12
-HOST_ROOT = "https://thai-chinalogistics.github.io"
+HOST_ROOT = "https://thai-chinalogistics.tdac.fyi"
 # Compare the deployed bytes with the checked-out branch, not merely HTTP 200.
 # On pull requests a mismatch can be expected: source edits may not yet be live.
 SOURCE_PATHS = {

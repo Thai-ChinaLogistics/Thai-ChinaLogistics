@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
-BASE_URL = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
+BASE_URL = "https://thai-chinalogistics.tdac.fyi/"
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
