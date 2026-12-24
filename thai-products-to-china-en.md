@@ -2,7 +2,7 @@
 
 > Shipping Thai products to China: snacks, packaged food, beauty items, souvenirs and everyday products. Category review, prices by shipment type, and how to start.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@ Send photos, approximate quantities, weight and pickup city so the cargo mix can
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html

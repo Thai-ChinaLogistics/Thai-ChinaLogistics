@@ -2,7 +2,7 @@
 
 > Moving from Thailand back to China: household goods, furniture and appliances, door pickup, packing coordination, air and land freight, and delivery in China. How quotes work.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/moving-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@ Requirements vary by cargo and clearance method and are confirmed before shipmen
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html

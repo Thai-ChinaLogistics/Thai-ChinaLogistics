@@ -2,7 +2,7 @@
 
 > 泰国植物发中国可咨询苗木、盆栽、鲜切花、种子与繁殖材料的取件、包装、运输和资料协调。具体品种、数量、目的地与所需资料按实际情况确认。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china.html
 
 > Updated: 2026-11-26
 
@@ -62,8 +62,8 @@ Plants from Thailand to China ส่งพืชจากไทยไปจี�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

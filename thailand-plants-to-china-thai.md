@@ -2,7 +2,7 @@
 
 > บริการประสานการรับของ บรรจุ ขนส่ง และเอกสารสำหรับพืช ต้นไม้กระถาง ดอกไม้ เมล็ดพันธุ์ และวัสดุขยายพันธุ์จากไทยไปจีน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china-thai.html
 
 > Updated: 2026-12-12
 
@@ -58,8 +58,8 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html

@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 
 from scripts.submit_indexnow import prepare_changed_urls, run_submission
 
-ORIGIN = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
+ORIGIN = "https://thai-chinalogistics.tdac.fyi/"
 KEY = "a" * 32
 
 
@@ -76,7 +76,7 @@ class IndexNowTests(unittest.TestCase):
                 if request.full_url == ORIGIN + KEY + ".txt":
                     return FakeResponse(request.full_url, KEY.encode())
                 payload = json.loads(request.data.decode())
-                self.assertEqual(payload["host"], "thai-chinalogistics.github.io")
+                self.assertEqual(payload["host"], "thai-chinalogistics.tdac.fyi")
                 self.assertEqual(payload["urlList"], [ORIGIN + "luggage-to-china.html"])
                 self.assertEqual(payload["keyLocation"], ORIGIN + KEY + ".txt")
                 return FakeResponse(request.full_url, b"", 202)

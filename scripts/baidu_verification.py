@@ -19,8 +19,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-OFFICIAL_SITE_URL = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
-DOMAIN_ROOT_URL = "https://thai-chinalogistics.github.io/"
+OFFICIAL_SITE_URL = "https://thai-chinalogistics.tdac.fyi/"
+DOMAIN_ROOT_URL = "https://thai-chinalogistics.tdac.fyi/"
 VALID_CODE = re.compile(r"[A-Za-z0-9_-]{8,96}\Z")
 HEAD = re.compile(r"<head\b[^>]*>", re.IGNORECASE)
 

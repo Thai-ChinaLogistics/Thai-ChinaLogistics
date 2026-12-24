@@ -10,7 +10,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
+BASE = "https://thai-chinalogistics.tdac.fyi/"
 
 
 class VisibleHTML(HTMLParser):

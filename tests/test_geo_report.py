@@ -19,7 +19,7 @@ def record(platform="kimi", query_id=2, **kwargs):
         "exact_prompt": "泰国寄中国上门取件如何选择？",
         "run_status": "OBSERVED",
         "search_enabled": True,
-        "matched_url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html",
+        "matched_url": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html",
         "search_hit": True,
         "cited": True,
         "mentioned": True,

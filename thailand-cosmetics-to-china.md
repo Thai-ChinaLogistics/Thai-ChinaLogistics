@@ -2,7 +2,7 @@
 
 > 泰国化妆品寄中国可咨询护肤品、面膜、防晒、洗发水、彩妆等美妆产品。液体类按成分、形态、包装与数量逐票审核，发货前先提供品名与照片确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china.html
 
 > Updated: 2026-12-05
 
@@ -66,13 +66,13 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/index.html

@@ -2,7 +2,7 @@
 
 > Domestic moving in Thailand: intercity routes including Phuket–Bangkok, Bangkok–Chiang Mai and Chiang Mai–Phuket, plus other cities. What to share for a quote.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-en.html
 
 > Updated: 2026-12-01
 
@@ -52,14 +52,14 @@ Share dimensions, photos, floor and whether disassembly is needed first, so movi
 
 ## Related services
 
-[Moving from Thailand to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-en.html) · [Luggage to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html) · [Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html) · [Pet Shipping to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html) · [Reinforced Packing](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-en.html)
+[Moving from Thailand to China](https://thai-chinalogistics.tdac.fyi/moving-to-china-en.html) · [Luggage to China](https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html) · [Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html) · [Pet Shipping to China](https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html) · [Reinforced Packing](https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-en.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-en.html

@@ -19,7 +19,7 @@ FIELDS = {
     "run_status", "search_enabled", "matched_url", "search_hit",
     "cited", "mentioned", "recommended", "source_url_or_artifact",
 }
-TARGET_HOST = "thai-chinalogistics.github.io"
+TARGET_HOST = "thai-chinalogistics.tdac.fyi"
 TARGET_PREFIX = "/Thai-ChinaLogistics/"
 
 

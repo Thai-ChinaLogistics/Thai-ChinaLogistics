@@ -58,4 +58,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/sitemap.xml
+Sitemap: https://thai-chinalogistics.tdac.fyi/sitemap.xml

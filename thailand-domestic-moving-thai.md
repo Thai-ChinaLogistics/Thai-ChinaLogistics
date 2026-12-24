@@ -2,7 +2,7 @@
 
 > ย้ายบ้านภายในประเทศไทย สามารถสอบถามย้ายบ้านระหว่างเมืองอย่างภูเก็ต–กรุงเทพ กรุงเทพ–เชียงใหม่ และเชียงใหม่–ภูเก็ต รวมถึงเมืองอื่น ๆ แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามราคา
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-thai.html
 
 > Updated: 2026-12-01
 
@@ -52,14 +52,14 @@
 
 ## บริการที่เกี่ยวข้อง
 
-[ย้ายบ้านจากไทยกลับจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-thai.html) · [สัมภาระไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html) · [รับของถึงที่](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html) · [สัตว์เลี้ยงจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html) · [เสริมความแข็งแรงของบรรจุภัณฑ์](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-thai.html)
+[ย้ายบ้านจากไทยกลับจีน](https://thai-chinalogistics.tdac.fyi/moving-to-china-thai.html) · [สัมภาระไปจีน](https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html) · [รับของถึงที่](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html) · [สัตว์เลี้ยงจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html) · [เสริมความแข็งแรงของบรรจุภัณฑ์](https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-thai.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-thai.html

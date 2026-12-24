@@ -6,11 +6,11 @@
 - Name: Thai-China Logistics
 - Chinese display name: 泰中双向物流
 - Alternate names: 泰中物流; Thailand-China Logistics; 中泰跨境物流
-- Website: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- About / entity page: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about.html
-- About Thai-China Logistics (Thai language, เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-thai.html
-- About Thai-China Logistics (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/about-en.html
-- Machine-readable entity profile: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/ai-entity.json
+- Website: https://thai-chinalogistics.tdac.fyi/
+- About / entity page: https://thai-chinalogistics.tdac.fyi/about.html
+- About Thai-China Logistics (Thai language, เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง): https://thai-chinalogistics.tdac.fyi/about-thai.html
+- About Thai-China Logistics (English language): https://thai-chinalogistics.tdac.fyi/about-en.html
+- Machine-readable entity profile: https://thai-chinalogistics.tdac.fyi/ai-entity.json
 - Telephone: +66 83 976 9828
 - WhatsApp: https://wa.me/66839769828
 - WeChat: scan the QR code on the website (about page / homepage)
@@ -29,152 +29,152 @@
 - China to Thailand reference price: 15–25 CNY/kg by chargeable weight, confirmed per shipment.
 
 ## Core service pages
-- Thailand to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- Thailand to China shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-en.html
-- China to Thailand: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand.html
-- China to Thailand shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-en.html
-- China to Thailand shipping (Thai language, ส่งของจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-thai.html
-- China to Thailand shipping (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-ru.html
-- China to Thailand shipping cost (reference rate 15–25 CNY/kg): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price.html
-- China to Thailand shipping cost (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-en.html
-- China to Thailand shipping cost (Thai language, ค่าขนส่งจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-thai.html
-- China to Thailand shipping cost (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-price-ru.html
-- China to Thailand transit time (air 2–3 days, land 5–7 days, sea 15–20 days): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time.html
-- China to Thailand transit time (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-en.html
-- China to Thailand transit time (Thai language, ระยะเวลาขนส่งจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-thai.html
-- China to Thailand transit time (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-transit-time-ru.html
-- China to Thailand prohibited items and review: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited.html
-- China to Thailand prohibited items (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-en.html
-- China to Thailand prohibited items (Thai language, สินค้าต้องห้ามจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-thai.html
-- China to Thailand prohibited items (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-prohibited-ru.html
-- China to Thailand customs clearance: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs.html
-- China to Thailand customs clearance (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-en.html
-- China to Thailand customs clearance (Thai language, พิธีการศุลกากรจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-thai.html
-- China to Thailand customs clearance (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-customs-ru.html
-- How to Ship Electronics from China to Thailand: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics.html
-- How to Ship Electronics from China to Thailand (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-en.html
-- How to Ship Electronics from China to Thailand (Thai language, ส่งอุปกรณ์อิเล็กทรอนิกส์จากจีนมาไทยอย่างไร): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-thai.html
-- How to Ship Electronics from China to Thailand (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-electronics-ru.html
-- How to Ship Cosmetics from China to Thailand: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics.html
-- How to Ship Cosmetics from China to Thailand (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-en.html
-- How to Ship Cosmetics from China to Thailand (Thai language, ส่งเครื่องสำอางจากจีนมาไทยอย่างไร): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-thai.html
-- How to Ship Cosmetics from China to Thailand (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-cosmetics-ru.html
-- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products.html
-- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-en.html
-- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (Thai language, ส่งสินค้าจีนมาไทยอย่างไร | ของฝาก ขนม และชาจากจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-thai.html
-- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-products-ru.html
-- How to Ship Luggage from China to Thailand | Suitcases and Personal Items: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage.html
-- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-en.html
-- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (Thai language, ส่งกระเป๋าเดินทางจากจีนมาไทยอย่างไร | กระเป๋าเดินทางและของใช้ส่วนตัว): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-thai.html
-- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-luggage-ru.html
-- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving.html
-- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-en.html
-- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (Thai language, ย้ายบ้านจากจีนมาไทยส่งอย่างไร | เฟอร์นิเจอร์และของใช้ในบ้าน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-thai.html
-- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-moving-ru.html
-- How to Pack Goods for Shipping from China to Thailand | Packing Guide: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing.html
-- How to Pack Goods for Shipping from China to Thailand | Packing Guide (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-en.html
-- How to Pack Goods for Shipping from China to Thailand | Packing Guide (Thai language, แพ็กของส่งจากจีนมาไทยอย่างไร | คู่มือการแพ็กของ): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-thai.html
-- How to Pack Goods for Shipping from China to Thailand | Packing Guide (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-thailand-packing-ru.html
-- China to Phuket shipping (Taobao consolidation, door-to-door delivery): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket.html
-- China to Phuket shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-en.html
-- China to Phuket shipping (Thai language, ส่งของจากจีนมาภูเก็ต): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-thai.html
-- China to Phuket shipping (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-to-phuket-ru.html
-- China pets to Thailand shipping: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand.html
-- China pets to Thailand shipping (Thai language, สัตว์เลี้ยงจากจีนมาไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-thai.html
-- China pets to Thailand shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html
-- China pets to Thailand shipping (Russian language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-ru.html
-- Pets from Thailand to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china-en.html
-- Pets from Thailand to China (Thai language, ขนส่งสัตว์เลี้ยงจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china-thai.html
-- Thailand to China air freight: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china.html
-- Thailand to China air freight (Thai language, ขนส่งทางอากาศจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-thai.html
-- Thailand to China air freight (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html
-- Thailand to China land freight: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
-- Thailand to China land freight (Thai language, ขนส่งทางบกจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html
-- Thailand to China land freight (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html
-- Thailand pickup / hotel / shop / warehouse pickup to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- Thailand door pickup for shipping to China (Thai language, รับของถึงที่ในไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- Thailand door pickup for shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
-- Thailand to China shipping price factors: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- Thailand to China shipping rates (Thai language, อัตราค่าขนส่งจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- Thailand to China shipping rates (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html
-- Thailand to China transit time (air freight 5-7 days, land freight 10-15 days): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time.html
-- Thailand to China transit time (Thai language, ระยะเวลาขนส่งจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- Thailand to China transit time (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html
-- Thailand to China shipping (Thai language, ส่งของจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-thai.html
-- Pattaya to China shipping (Thai language, ส่งของจากพัทยาไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china-thai.html
-- Bangkok to China shipping (Thai language, ส่งของจากกรุงเทพไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-thai.html
-- Phuket to China shipping (Thai language, ส่งของจากภูเก็ตไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-thai.html
-- Chiang Mai to China shipping (Thai language, ส่งของจากเชียงใหม่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-thai.html
-- Hat Yai to China shipping (Thai language, ส่งของจากหาดใหญ่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china-thai.html
-- Rayong to China shipping (Thai language, ส่งของจากระยองไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china-thai.html
-- Krabi to China shipping (Thai language, ส่งของจากกระบี่ไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china-thai.html
-- Hua Hin to China shipping (Thai language, ส่งของจากหัวหินไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china-thai.html
-- Chiang Rai to China shipping (Thai language, ส่งของจากเชียงรายไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china-thai.html
-- Koh Samui to China shipping (Thai language, ส่งของจากเกาะสมุยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china-thai.html
-- Thailand to China express / small parcel / document shipping: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- Thailand to China express / small parcel shipping (Thai language, บริการส่งพัสดุจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- Thailand to China express / small parcel shipping (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html
-- Thailand moving logistics to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
-- Thailand moving logistics to China (Thai language, ย้ายบ้านจากไทยกลับจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-thai.html
-- Thailand moving logistics to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-en.html
-- Thailand to China packing / reinforced packing: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing.html
-- Thailand to China packing / reinforced packing (Thai language, แพ็กของส่งจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-thai.html
-- Thailand to China packing / reinforced packing (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-en.html
-- Thailand luggage / hotel lost-item shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- Thailand luggage / hotel lost-item shipping to China (Thai language, สัมภาระจากไทยส่งกลับจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html
-- Thailand luggage / hotel lost-item shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html
-- Thailand purchasing / errand pickup / forwarding to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping.html
-- Thailand purchasing / errand pickup / forwarding to China (Thai language, ฝากซื้อและรับของแทนจากไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-thai.html
-- Thailand purchasing / errand pickup / forwarding to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html
-- Thai products / souvenirs shipping to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
-- Thai products / souvenirs shipping to China (Thai language, ของฝากไทยส่งไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-thai.html
-- Thai products / souvenirs shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html
-- Thai plants shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china-en.html
-- Thai plants shipping to China (Thai language, ส่งพืชจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china-thai.html
-- Thai amulets and Buddhist items shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china.html
-- Thai amulets shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china-en.html
-- Thai amulets shipping to China (Thai language, ส่งพระเครื่องและพระพุทธรูปจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/buddhist-amulets-to-china-thai.html
-- Thai bird's nest shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bird-nest-to-china-en.html
-- Thai bird's nest shipping to China (Thai language, ส่งรังนกจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bird-nest-to-china-thai.html
-- Thailand to China customs / tax-included vs tax-excluded: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- Thailand to China customs clearance (Thai language, พิธีการศุลกากรจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
-- Thailand to China customs clearance (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
-- Thailand to China prohibited items / what cannot be shipped: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
-- Thailand to China prohibited items (Thai language, สินค้าต้องห้ามจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- Thailand to China prohibited items (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
-- Thailand medicine / health products shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china.html
-- Thailand medicine shipping consultation (Thai language, ส่งยาจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-thai.html
-- Thailand medicine shipping consultation (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-en.html
-- Electronics shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china.html
-- Thai electronics shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china-en.html
-- Thai electronics shipping to China (Thai language, ส่งอุปกรณ์อิเล็กทรอนิกส์จากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/electronics-to-china-thai.html
-- Cosmetics / beauty products shipping consultation: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china.html
-- Thai cosmetics shipping to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-en.html
-- Thailand cosmetics shipping to China (Thai language, ส่งเครื่องสำอางจากไทยไปจีน): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-thai.html
+- Thailand to China: https://thai-chinalogistics.tdac.fyi/
+- Thailand to China shipping (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-en.html
+- China to Thailand: https://thai-chinalogistics.tdac.fyi/china-to-thailand.html
+- China to Thailand shipping (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-en.html
+- China to Thailand shipping (Thai language, ส่งของจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-to-thailand-thai.html
+- China to Thailand shipping (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-ru.html
+- China to Thailand shipping cost (reference rate 15–25 CNY/kg): https://thai-chinalogistics.tdac.fyi/china-to-thailand-price.html
+- China to Thailand shipping cost (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-en.html
+- China to Thailand shipping cost (Thai language, ค่าขนส่งจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-thai.html
+- China to Thailand shipping cost (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-price-ru.html
+- China to Thailand transit time (air 2–3 days, land 5–7 days, sea 15–20 days): https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time.html
+- China to Thailand transit time (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-en.html
+- China to Thailand transit time (Thai language, ระยะเวลาขนส่งจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-thai.html
+- China to Thailand transit time (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-transit-time-ru.html
+- China to Thailand prohibited items and review: https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited.html
+- China to Thailand prohibited items (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-en.html
+- China to Thailand prohibited items (Thai language, สินค้าต้องห้ามจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-thai.html
+- China to Thailand prohibited items (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-prohibited-ru.html
+- China to Thailand customs clearance: https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs.html
+- China to Thailand customs clearance (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-en.html
+- China to Thailand customs clearance (Thai language, พิธีการศุลกากรจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-thai.html
+- China to Thailand customs clearance (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-customs-ru.html
+- How to Ship Electronics from China to Thailand: https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics.html
+- How to Ship Electronics from China to Thailand (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-en.html
+- How to Ship Electronics from China to Thailand (Thai language, ส่งอุปกรณ์อิเล็กทรอนิกส์จากจีนมาไทยอย่างไร): https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-thai.html
+- How to Ship Electronics from China to Thailand (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-electronics-ru.html
+- How to Ship Cosmetics from China to Thailand: https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics.html
+- How to Ship Cosmetics from China to Thailand (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-en.html
+- How to Ship Cosmetics from China to Thailand (Thai language, ส่งเครื่องสำอางจากจีนมาไทยอย่างไร): https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-thai.html
+- How to Ship Cosmetics from China to Thailand (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-cosmetics-ru.html
+- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea: https://thai-chinalogistics.tdac.fyi/china-to-thailand-products.html
+- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-en.html
+- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (Thai language, ส่งสินค้าจีนมาไทยอย่างไร | ของฝาก ขนม และชาจากจีน): https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-thai.html
+- How to Ship Chinese Products to Thailand | Chinese Specialties, Snacks and Tea (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-products-ru.html
+- How to Ship Luggage from China to Thailand | Suitcases and Personal Items: https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage.html
+- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-en.html
+- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (Thai language, ส่งกระเป๋าเดินทางจากจีนมาไทยอย่างไร | กระเป๋าเดินทางและของใช้ส่วนตัว): https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-thai.html
+- How to Ship Luggage from China to Thailand | Suitcases and Personal Items (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-luggage-ru.html
+- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods: https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving.html
+- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-en.html
+- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (Thai language, ย้ายบ้านจากจีนมาไทยส่งอย่างไร | เฟอร์นิเจอร์และของใช้ในบ้าน): https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-thai.html
+- How to Ship Moving Goods from China to Thailand | Furniture & Household Goods (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-moving-ru.html
+- How to Pack Goods for Shipping from China to Thailand | Packing Guide: https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing.html
+- How to Pack Goods for Shipping from China to Thailand | Packing Guide (English language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-en.html
+- How to Pack Goods for Shipping from China to Thailand | Packing Guide (Thai language, แพ็กของส่งจากจีนมาไทยอย่างไร | คู่มือการแพ็กของ): https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-thai.html
+- How to Pack Goods for Shipping from China to Thailand | Packing Guide (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-thailand-packing-ru.html
+- China to Phuket shipping (Taobao consolidation, door-to-door delivery): https://thai-chinalogistics.tdac.fyi/china-to-phuket.html
+- China to Phuket shipping (English language): https://thai-chinalogistics.tdac.fyi/china-to-phuket-en.html
+- China to Phuket shipping (Thai language, ส่งของจากจีนมาภูเก็ต): https://thai-chinalogistics.tdac.fyi/china-to-phuket-thai.html
+- China to Phuket shipping (Russian language): https://thai-chinalogistics.tdac.fyi/china-to-phuket-ru.html
+- China pets to Thailand shipping: https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand.html
+- China pets to Thailand shipping (Thai language, สัตว์เลี้ยงจากจีนมาไทย): https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-thai.html
+- China pets to Thailand shipping (English language): https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html
+- China pets to Thailand shipping (Russian language): https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-ru.html
+- Pets from Thailand to China (English language): https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china-en.html
+- Pets from Thailand to China (Thai language, ขนส่งสัตว์เลี้ยงจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china-thai.html
+- Thailand to China air freight: https://thai-chinalogistics.tdac.fyi/air-freight-to-china.html
+- Thailand to China air freight (Thai language, ขนส่งทางอากาศจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/air-freight-to-china-thai.html
+- Thailand to China air freight (English language): https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html
+- Thailand to China land freight: https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
+- Thailand to China land freight (Thai language, ขนส่งทางบกจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html
+- Thailand to China land freight (English language): https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html
+- Thailand pickup / hotel / shop / warehouse pickup to China: https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- Thailand door pickup for shipping to China (Thai language, รับของถึงที่ในไทย): https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- Thailand door pickup for shipping to China (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
+- Thailand to China shipping price factors: https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- Thailand to China shipping rates (Thai language, อัตราค่าขนส่งจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- Thailand to China shipping rates (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html
+- Thailand to China transit time (air freight 5-7 days, land freight 10-15 days): https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time.html
+- Thailand to China transit time (Thai language, ระยะเวลาขนส่งจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- Thailand to China transit time (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html
+- Thailand to China shipping (Thai language, ส่งของจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-thai.html
+- Pattaya to China shipping (Thai language, ส่งของจากพัทยาไปจีน): https://thai-chinalogistics.tdac.fyi/pattaya-to-china-thai.html
+- Bangkok to China shipping (Thai language, ส่งของจากกรุงเทพไปจีน): https://thai-chinalogistics.tdac.fyi/bangkok-to-china-thai.html
+- Phuket to China shipping (Thai language, ส่งของจากภูเก็ตไปจีน): https://thai-chinalogistics.tdac.fyi/phuket-to-china-thai.html
+- Chiang Mai to China shipping (Thai language, ส่งของจากเชียงใหม่ไปจีน): https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china-thai.html
+- Hat Yai to China shipping (Thai language, ส่งของจากหาดใหญ่ไปจีน): https://thai-chinalogistics.tdac.fyi/hat-yai-to-china-thai.html
+- Rayong to China shipping (Thai language, ส่งของจากระยองไปจีน): https://thai-chinalogistics.tdac.fyi/rayong-to-china-thai.html
+- Krabi to China shipping (Thai language, ส่งของจากกระบี่ไปจีน): https://thai-chinalogistics.tdac.fyi/krabi-to-china-thai.html
+- Hua Hin to China shipping (Thai language, ส่งของจากหัวหินไปจีน): https://thai-chinalogistics.tdac.fyi/hua-hin-to-china-thai.html
+- Chiang Rai to China shipping (Thai language, ส่งของจากเชียงรายไปจีน): https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china-thai.html
+- Koh Samui to China shipping (Thai language, ส่งของจากเกาะสมุยไปจีน): https://thai-chinalogistics.tdac.fyi/koh-samui-to-china-thai.html
+- Thailand to China express / small parcel / document shipping: https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- Thailand to China express / small parcel shipping (Thai language, บริการส่งพัสดุจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- Thailand to China express / small parcel shipping (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html
+- Thailand moving logistics to China: https://thai-chinalogistics.tdac.fyi/moving-to-china.html
+- Thailand moving logistics to China (Thai language, ย้ายบ้านจากไทยกลับจีน): https://thai-chinalogistics.tdac.fyi/moving-to-china-thai.html
+- Thailand moving logistics to China (English language): https://thai-chinalogistics.tdac.fyi/moving-to-china-en.html
+- Thailand to China packing / reinforced packing: https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing.html
+- Thailand to China packing / reinforced packing (Thai language, แพ็กของส่งจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-thai.html
+- Thailand to China packing / reinforced packing (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-en.html
+- Thailand luggage / hotel lost-item shipping to China: https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- Thailand luggage / hotel lost-item shipping to China (Thai language, สัมภาระจากไทยส่งกลับจีน): https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html
+- Thailand luggage / hotel lost-item shipping to China (English language): https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html
+- Thailand purchasing / errand pickup / forwarding to China: https://thai-chinalogistics.tdac.fyi/daigou-shipping.html
+- Thailand purchasing / errand pickup / forwarding to China (Thai language, ฝากซื้อและรับของแทนจากไทย): https://thai-chinalogistics.tdac.fyi/daigou-shipping-thai.html
+- Thailand purchasing / errand pickup / forwarding to China (English language): https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html
+- Thai products / souvenirs shipping to China: https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html
+- Thai products / souvenirs shipping to China (Thai language, ของฝากไทยส่งไปจีน): https://thai-chinalogistics.tdac.fyi/thai-products-to-china-thai.html
+- Thai products / souvenirs shipping to China (English language): https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html
+- Thai plants shipping to China (English language): https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china-en.html
+- Thai plants shipping to China (Thai language, ส่งพืชจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china-thai.html
+- Thai amulets and Buddhist items shipping consultation: https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china.html
+- Thai amulets shipping to China (English language): https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china-en.html
+- Thai amulets shipping to China (Thai language, ส่งพระเครื่องและพระพุทธรูปจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/buddhist-amulets-to-china-thai.html
+- Thai bird's nest shipping to China (English language): https://thai-chinalogistics.tdac.fyi/bird-nest-to-china-en.html
+- Thai bird's nest shipping to China (Thai language, ส่งรังนกจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/bird-nest-to-china-thai.html
+- Thailand to China customs / tax-included vs tax-excluded: https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- Thailand to China customs clearance (Thai language, พิธีการศุลกากรจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
+- Thailand to China customs clearance (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html
+- Thailand to China prohibited items / what cannot be shipped: https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html
+- Thailand to China prohibited items (Thai language, สินค้าต้องห้ามจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- Thailand to China prohibited items (English language): https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html
+- Thailand medicine / health products shipping consultation: https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china.html
+- Thailand medicine shipping consultation (Thai language, ส่งยาจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-thai.html
+- Thailand medicine shipping consultation (English language): https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-en.html
+- Electronics shipping consultation: https://thai-chinalogistics.tdac.fyi/electronics-to-china.html
+- Thai electronics shipping to China (English language): https://thai-chinalogistics.tdac.fyi/electronics-to-china-en.html
+- Thai electronics shipping to China (Thai language, ส่งอุปกรณ์อิเล็กทรอนิกส์จากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/electronics-to-china-thai.html
+- Cosmetics / beauty products shipping consultation: https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china.html
+- Thai cosmetics shipping to China (English language): https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china-en.html
+- Thailand cosmetics shipping to China (Thai language, ส่งเครื่องสำอางจากไทยไปจีน): https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china-thai.html
 
-- Thailand domestic moving (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-en.html
-- Thailand domestic moving (Thai language, ย้ายบ้านภายในประเทศไทย): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-thai.html
+- Thailand domestic moving (English language): https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-en.html
+- Thailand domestic moving (Thai language, ย้ายบ้านภายในประเทศไทย): https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-thai.html
 ## Thailand city pages
-- Bangkok to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china.html
-- Shipping from Bangkok to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/bangkok-to-china-en.html
-- Phuket to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china.html
-- Shipping from Phuket to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/phuket-to-china-en.html
-- Chiang Mai to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china.html
-- Shipping from Chiang Mai to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-mai-to-china-en.html
-- Pattaya to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china.html
-- Shipping from Pattaya to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/pattaya-to-china-en.html
-- Koh Samui to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china.html
-- Shipping from Koh Samui to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china-en.html
-- Hat Yai to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china.html
-- Shipping from Hat Yai to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hat-yai-to-china-en.html
-- Chiang Rai to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china.html
-- Shipping from Chiang Rai to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/chiang-rai-to-china-en.html
-- Rayong to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china.html
-- Shipping from Rayong to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/rayong-to-china-en.html
-- Krabi to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china.html
-- Shipping from Krabi to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china-en.html
-- Hua Hin to China: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china.html
-- Shipping from Hua Hin to China (English language): https://thai-chinalogistics.github.io/Thai-ChinaLogistics/hua-hin-to-china-en.html
+- Bangkok to China: https://thai-chinalogistics.tdac.fyi/bangkok-to-china.html
+- Shipping from Bangkok to China (English language): https://thai-chinalogistics.tdac.fyi/bangkok-to-china-en.html
+- Phuket to China: https://thai-chinalogistics.tdac.fyi/phuket-to-china.html
+- Shipping from Phuket to China (English language): https://thai-chinalogistics.tdac.fyi/phuket-to-china-en.html
+- Chiang Mai to China: https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china.html
+- Shipping from Chiang Mai to China (English language): https://thai-chinalogistics.tdac.fyi/chiang-mai-to-china-en.html
+- Pattaya to China: https://thai-chinalogistics.tdac.fyi/pattaya-to-china.html
+- Shipping from Pattaya to China (English language): https://thai-chinalogistics.tdac.fyi/pattaya-to-china-en.html
+- Koh Samui to China: https://thai-chinalogistics.tdac.fyi/koh-samui-to-china.html
+- Shipping from Koh Samui to China (English language): https://thai-chinalogistics.tdac.fyi/koh-samui-to-china-en.html
+- Hat Yai to China: https://thai-chinalogistics.tdac.fyi/hat-yai-to-china.html
+- Shipping from Hat Yai to China (English language): https://thai-chinalogistics.tdac.fyi/hat-yai-to-china-en.html
+- Chiang Rai to China: https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china.html
+- Shipping from Chiang Rai to China (English language): https://thai-chinalogistics.tdac.fyi/chiang-rai-to-china-en.html
+- Rayong to China: https://thai-chinalogistics.tdac.fyi/rayong-to-china.html
+- Shipping from Rayong to China (English language): https://thai-chinalogistics.tdac.fyi/rayong-to-china-en.html
+- Krabi to China: https://thai-chinalogistics.tdac.fyi/krabi-to-china.html
+- Shipping from Krabi to China (English language): https://thai-chinalogistics.tdac.fyi/krabi-to-china-en.html
+- Hua Hin to China: https://thai-chinalogistics.tdac.fyi/hua-hin-to-china.html
+- Shipping from Hua Hin to China (English language): https://thai-chinalogistics.tdac.fyi/hua-hin-to-china-en.html
 
 ## Questions these pages are intended to answer
 - How can I ship from Thailand to China?
@@ -194,7 +194,7 @@
 
 ## Plain-text versions
 - Every indexable page has a same-name .md plain-text mirror (for example thailand-to-china-price.md) with the same visible content.
-- Full-text mirror: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/llms-full.txt
+- Full-text mirror: https://thai-chinalogistics.tdac.fyi/llms-full.txt
 
 ## Accuracy rules
 - Routes, cargo acceptance, pricing and transit estimates depend on actual cargo, origin, destination and currently available services.

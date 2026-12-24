@@ -2,7 +2,7 @@
 
 > ประสานการขนส่งแมวและสุนัขจากไทยไปจีน รวมรับส่ง กรงเดินทาง เที่ยวบิน และการเตรียมเอกสารตามสัตว์และเส้นทางจริง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china-thai.html
 
 > Updated: 2026-12-12
 
@@ -56,8 +56,8 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html

@@ -2,7 +2,7 @@
 
 > Pets from Thailand to China: cats and dogs returning home, pet check-in, travelling with the owner or by cargo, pickup, crates, vaccination and health documents, and transport coordination. The specific arrangement is confirmed by the pet's situation, departure city and destination. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -56,13 +56,13 @@ Whether quarantine is needed depends on the destination and the quarantine arran
 
 ## Related services
 
-[Pet Transport from China to Thailand](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html) · [Thailand Domestic Moving](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html) · [Thailand to China customs clearance](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html)
+[Pet Transport from China to Thailand](https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html) · [Thailand Domestic Moving](https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html) · [Thailand to China customs clearance](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/china-pets-to-thailand-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/china-pets-to-thailand-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html

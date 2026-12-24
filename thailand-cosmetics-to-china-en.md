@@ -2,7 +2,7 @@
 
 > Cosmetics shipping from Thailand to China covers skincare, face masks, sunscreen, shampoo, makeup and other beauty products. Liquid items are reviewed by ingredient, form, packaging and quantity — share the product name and photos to confirm a plan before shipping.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china-en.html
 
 > Updated: 2026-12-05
 
@@ -60,13 +60,13 @@ Share the product name, ingredients, form, quantity, packaging and photos first;
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/index.html

@@ -22,13 +22,13 @@ class GeoServiceClaimAuditTests(unittest.TestCase):
         )
         profile = {
             "canonicalName": "Thai-China Logistics",
-            "canonicalUrl": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/",
+            "canonicalUrl": "https://thai-chinalogistics.tdac.fyi/",
             "contact": {"telephone": "+66 83 976 9828",
                         "whatsapp": "https://wa.me/66839769828"},
             "services": ["air freight", "land freight"],
             "officialPages": {
-                "home": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/",
-                "service": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/service.html"
+                "home": "https://thai-chinalogistics.tdac.fyi/",
+                "service": "https://thai-chinalogistics.tdac.fyi/service.html"
             }
         }
         (base / "ai-entity.json").write_text(json.dumps(profile), encoding="utf-8")
@@ -90,7 +90,7 @@ class GeoServiceClaimAuditTests(unittest.TestCase):
 
     def test_encoded_path_escape_is_rejected(self):
         self.assertIsNone(mod._local_official_path(
-            "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/dir/%2e%2e/outside.html"
+            "https://thai-chinalogistics.tdac.fyi/dir/%2e%2e/outside.html"
         ))
 
 

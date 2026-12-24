@@ -2,7 +2,7 @@
 
 > Thai-China Logistics 隐私政策：说明通过网站或即时通信咨询泰中跨境物流时的信息收集、使用及联系更正方式。如需更正信息，请通过网站联系方式咨询。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/privacy.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/privacy.html
 
 > Updated: 2026-11-26
 
@@ -34,4 +34,4 @@ WhatsApp：[点击联系](https://wa.me/66839769828)；微信：请到关于我�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/./terms.html
+- https://thai-chinalogistics.tdac.fyi/./terms.html

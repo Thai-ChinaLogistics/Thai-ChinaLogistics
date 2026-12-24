@@ -12,8 +12,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-ORIGIN = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
-HOST = "thai-chinalogistics.github.io"
+ORIGIN = "https://thai-chinalogistics.tdac.fyi/"
+HOST = "thai-chinalogistics.tdac.fyi"
 INDEXNOW_API = "https://api.indexnow.org/indexnow"
 MAX_URLS_PER_RUN = 25
 

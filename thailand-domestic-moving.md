@@ -2,7 +2,7 @@
 
 > 泰国国内搬家可咨询普吉、曼谷、清迈、芭提雅、苏梅、合艾、清莱等城市之间的跨城市搬家、家具家电、大件运输、上门搬运与打包。提供货物照片与地址，私信确认方案。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-domestic-moving.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-domestic-moving.html
 
 > Updated: 2026-11-26
 
@@ -54,8 +54,8 @@ Thailand Domestic & Intercity Moving บริการย้ายบ้าน�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-pets-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-pets-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html

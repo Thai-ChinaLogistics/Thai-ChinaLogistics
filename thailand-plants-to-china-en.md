@@ -2,7 +2,7 @@
 
 > Thai plants shipping to China: seedlings, potted plants, fresh cut flowers, seeds and propagation materials — pickup, packing, transport and document coordination can be discussed. Variety, quantity, destination and required documents are confirmed case by case. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -56,13 +56,13 @@ Seeds and propagation materials are reviewed case by case by name, purpose, quan
 
 ## Related services
 
-[Shipping Thai specialities to China](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html) · [Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html)
+[Shipping Thai specialities to China](https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html) · [Thailand to China Air Freight](https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html) · [Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html) · [Thailand to China prohibited items list](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html)
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-plants-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/air-freight-to-china-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-plants-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/air-freight-to-china-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html

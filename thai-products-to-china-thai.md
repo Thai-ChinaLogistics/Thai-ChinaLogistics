@@ -2,7 +2,7 @@
 
 > ของฝากไทยส่งกลับจีน สามารถสอบถามขนส่งขนม อาหาร เครื่องสำอาง ของที่ระลึก และผลิตภัณฑ์ไทยอื่น ๆ แต่ละประเภทมีข้อกำหนดการขนส่งและศุลกากรที่แตกต่างกัน ต้องตรวจสอบก่อนส่ง แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thai-products-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china.html

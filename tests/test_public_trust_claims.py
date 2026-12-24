@@ -52,7 +52,7 @@ class PublicTrustClaimsTests(unittest.TestCase):
 
     def test_homepage_seo_and_contact_structure_preserved(self):
         self.assertEqual(len(re.findall(r'<meta[^>]+name="viewport"', self.home)), 1)
-        self.assertIn('<link rel="canonical" href="https://thai-chinalogistics.github.io/Thai-ChinaLogistics/">', self.home)
+        self.assertIn('<link rel="canonical" href="https://thai-chinalogistics.tdac.fyi/">', self.home)
         self.assertIn('id="faq"', self.home)
         self.assertIn('onsubmit="submitInquiry(event)"', self.home)
         self.assertIn('id="reviews"', self.home)

@@ -2,7 +2,7 @@
 
 > 泰国药品、保健品寄中国怎么咨询？逐票审核、个案确认，不承诺具体药品可寄。提供药品名称、成分、包装与数量，私信确认方案。先发资料问，不要直接寄出。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china.html
 
 > Updated: 2026-11-26
 
@@ -72,9 +72,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited.html
+- https://thai-chinalogistics.tdac.fyi/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited.html

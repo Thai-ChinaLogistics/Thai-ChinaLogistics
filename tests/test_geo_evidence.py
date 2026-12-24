@@ -17,7 +17,7 @@ def sample(**changes):
         "exact_prompt": "在普吉岛寄包裹回中国，怎么找可以上门取件的物流？",
         "run_status": "OBSERVED",
         "search_enabled": True,
-        "matched_url": "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express.html",
+        "matched_url": "https://thai-chinalogistics.tdac.fyi/thailand-to-china-express.html",
         "search_hit": True,
         "cited": True,
         "mentioned": True,
@@ -54,7 +54,7 @@ class GeoEvidenceValidationTests(unittest.TestCase):
         self.assertTrue(module.validate_record(sample(matched_url="https://example.com/"), 1))
 
     def test_unrelated_github_pages_path_rejected(self):
-        self.assertTrue(module.validate_record(sample(matched_url="https://thai-chinalogistics.github.io/other/"), 1))
+        self.assertTrue(module.validate_record(sample(matched_url="https://thai-chinalogistics.tdac.fyi/other/"), 1))
 
     def test_citation_requires_specific_url(self):
         self.assertTrue(module.validate_record(sample(matched_url=None), 1))

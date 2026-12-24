@@ -9,7 +9,7 @@ spec = importlib.util.spec_from_file_location("audit_sitemap_pages", SCRIPT)
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 
-BASE = "https://thai-chinalogistics.github.io/Thai-ChinaLogistics/"
+BASE = "https://thai-chinalogistics.tdac.fyi/"
 GOOD = ('<html><head><title>Shipping</title>'
         '<meta name="description" content="Logistics services">'
         '<link rel="canonical" href="' + BASE + '"></head>'

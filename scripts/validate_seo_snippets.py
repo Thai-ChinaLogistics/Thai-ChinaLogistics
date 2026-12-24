@@ -42,7 +42,7 @@ for filename, (keyword, expected_len) in PAGES.items():
     assert len(parser.canonicals) == 1, f"{filename}: expected one canonical"
     assert keyword in parser.metas[0], f"{filename}: missing location intent"
     assert len(parser.metas[0]) == expected_len, f"{filename}: unexpected description length"
-    assert parser.canonicals[0] == f"https://thai-chinalogistics.github.io/Thai-ChinaLogistics/{filename}", f"{filename}: canonical mismatch"
+    assert parser.canonicals[0] == f"https://thai-chinalogistics.tdac.fyi/{filename}", f"{filename}: canonical mismatch"
     assert "TCL_SEO_PAGE_META" in content, f"{filename}: runtime language metadata missing"
     for lang in ('"zh"', '"en"', '"th"'):
         assert lang in content, f"{filename}: missing {lang} language metadata"

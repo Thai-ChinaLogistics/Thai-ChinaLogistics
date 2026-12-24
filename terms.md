@@ -2,7 +2,7 @@
 
 > Thai-China Logistics 服务条款：说明泰中跨境物流咨询的业务范围、报价与运输限制以及用户应提供的信息。发货前请先阅读，疑问可通过网站联系方式咨询。
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/terms.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/terms.html
 
 > Updated: 2026-11-26
 
@@ -30,4 +30,4 @@ WhatsApp：[点击联系](https://wa.me/66839769828)；微信：请到关于我�
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/./privacy.html
+- https://thai-chinalogistics.tdac.fyi/./privacy.html

@@ -15,7 +15,7 @@ from scripts.baidu_verification import (
 
 BASE = ('<!DOCTYPE html><html lang="zh-CN"><head>'
         '<meta charset="utf-8"><title>泰中物流</title>'
-        '<link rel="canonical" href="https://thai-chinalogistics.github.io/Thai-ChinaLogistics/">'
+        '<link rel="canonical" href="https://thai-chinalogistics.tdac.fyi/">'
         '</head><body><h1>泰中物流</h1></body></html>')
 CODE = "code-OwnerGenerated567890"
 

@@ -2,7 +2,7 @@
 
 > สัมภาระจากไทยส่งกลับจีน ครอบคลุมสัมภาระนักท่องเที่ยว รับของที่ลืมไว้ที่โรงแรม รับของที่โรงแรมหรือคอนโด ของใช้ส่วนตัว และสัมภาระเกินพิกัด สามารถสอบถามบรรจุภัณฑ์และแผนขนส่งทางอากาศหรือทางบก แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/luggage-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html

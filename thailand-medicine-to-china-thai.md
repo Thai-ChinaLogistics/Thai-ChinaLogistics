@@ -2,7 +2,7 @@
 
 > ยาจากไทยส่งไปจีนต้องสอบถามอย่างไร ตรวจสอบทีละรายการและยืนยันเป็นรายกรณี ไม่รับประกันว่ายาชนิดใดชนิดหนึ่งส่งได้แน่นอน แจ้งชื่อยา ส่วนประกอบ บรรจุภัณฑ์ และจำนวนเพื่อสอบถามแผน โปรดส่งข้อมูลมาสอบถามก่อน อย่าส่งออกไปโดยตรง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -28,7 +28,7 @@
 | ยาจีนสำเร็จรูป | ชื่อยา ส่วนประกอบ บรรจุภัณฑ์ จำนวน วัตถุประสงค์ | ไม่รับประกันว่าผลิตภัณฑ์ชนิดใดชนิดหนึ่งส่งได้แน่นอน |
 | ยาภายนอก | ชื่อยา ส่วนประกอบ รูปแบบ จำนวน | รูปแบบของเหลว ครีม และสเปรย์ต้องตรวจสอบแยกต่างหาก |
 
-ตารางข้างต้นเป็นเพียงคำอธิบายประเด็นการตรวจสอบ ไม่ใช่คำรับประกันว่าส่งได้ ยาและผลิตภัณฑ์เสริมอาหารทั้งหมดยึดตามผลการตรวจสอบทีละรายการ ทั้งนี้ขึ้นอยู่กับข้อกำหนดล่าสุดของศุลกากร ส่วนสินค้าประเภทอื่นที่ส่งได้ดูได้ที่[รายการสินค้าต้องห้ามจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html), ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html).
+ตารางข้างต้นเป็นเพียงคำอธิบายประเด็นการตรวจสอบ ไม่ใช่คำรับประกันว่าส่งได้ ยาและผลิตภัณฑ์เสริมอาหารทั้งหมดยึดตามผลการตรวจสอบทีละรายการ ทั้งนี้ขึ้นอยู่กับข้อกำหนดล่าสุดของศุลกากร ส่วนสินค้าประเภทอื่นที่ส่งได้ดูได้ที่[รายการสินค้าต้องห้ามจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html), ข้อกำหนดศุลกากรดูได้ที่[พิธีการศุลกากรไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html).
 
 ## การขนส่งยาไม่รับประกันอะไรบ้าง?
 
@@ -36,7 +36,7 @@
 
 ## เริ่มส่งของอย่างไร
 
-ขั้นตอนที่หนึ่ง แจ้งข้อมูลยา: รูปยา ชื่อยา ส่วนประกอบ บรรจุภัณฑ์ จำนวน และวัตถุประสงค์ ขั้นตอนที่สอง แจ้งข้อมูลเส้นทาง: ที่อยู่รับของในไทยกับที่อยู่รับของในจีน ขั้นตอนที่สาม ยืนยันแผน: หลังตรวจสอบแล้วจึงยืนยันแผนที่ดำเนินการได้ ข้อกำหนดบรรจุภัณฑ์ และเวลาประมาณการ แล้วจึงจัดเตรียมส่งออก พัสดุเล็กสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html), สินค้าที่ซื้อขณะท่องเที่ยวสามารถสอบถามได้[รับของถึงที่ในไทย](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html).
+ขั้นตอนที่หนึ่ง แจ้งข้อมูลยา: รูปยา ชื่อยา ส่วนประกอบ บรรจุภัณฑ์ จำนวน และวัตถุประสงค์ ขั้นตอนที่สอง แจ้งข้อมูลเส้นทาง: ที่อยู่รับของในไทยกับที่อยู่รับของในจีน ขั้นตอนที่สาม ยืนยันแผน: หลังตรวจสอบแล้วจึงยืนยันแผนที่ดำเนินการได้ ข้อกำหนดบรรจุภัณฑ์ และเวลาประมาณการ แล้วจึงจัดเตรียมส่งออก พัสดุเล็กสามารถส่งโดย[บริการส่งพัสดุจากไทยไปจีน](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html), สินค้าที่ซื้อขณะท่องเที่ยวสามารถสอบถามได้[รับของถึงที่ในไทย](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html).
 
 ## คำถามที่พบบ่อย
 
@@ -62,9 +62,9 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html

@@ -2,7 +2,7 @@
 
 > Shipping luggage from Thailand to China: travel luggage, excess baggage and hotel left items, with hotel or condo pickup, packing guidance and air or land options.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@ Food, liquids, powders, medicines, battery products and valuables should be decl
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/luggage-to-china.html

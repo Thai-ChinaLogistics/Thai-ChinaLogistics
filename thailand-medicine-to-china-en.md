@@ -2,7 +2,7 @@
 
 > Medicine and health supplements from Thailand to China: prescription, over-the-counter, supplements and Chinese patent medicine reviewed case by case. What details to share and what shipping does not promise.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -28,7 +28,7 @@ First, medicine name and ingredients: the Chinese medicine name, ingredient list
 | Chinese patent medicine | Medicine name, ingredients, packaging, quantity and purpose | No specific product is guaranteed shippable |
 | Topical medicine | Medicine name, ingredients, form and quantity | Liquid, cream and spray forms need separate review |
 
-The table above only explains review points — it is not a shippability promise. All medicine and health supplements follow the case-by-case review result, under the latest customs rules. For other categories, see[Thailand to China prohibited items list](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-en.html); for customs requirements, see[Thailand to China customs clearance guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-en.html).
+The table above only explains review points — it is not a shippability promise. All medicine and health supplements follow the case-by-case review result, under the latest customs rules. For other categories, see[Thailand to China prohibited items list](https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-en.html); for customs requirements, see[Thailand to China customs clearance guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-en.html).
 
 ## What does medicine shipping not promise?
 
@@ -36,7 +36,7 @@ First, no specific medicine is guaranteed shippable: every medicine is reviewed 
 
 ## How to start
 
-Step 1, share medicine details: medicine photos, name, ingredients, packaging, quantity and purpose. Step 2, share route details: pickup address in Thailand and delivery address in China. Step 3, confirm the plan: after review, confirm the workable plan, packing requirements and estimated transit time, then arrange shipping. Small parcels can use[Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html), and travel shopping can ask about[Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html).
+Step 1, share medicine details: medicine photos, name, ingredients, packaging, quantity and purpose. Step 2, share route details: pickup address in Thailand and delivery address in China. Step 3, confirm the plan: after review, confirm the workable plan, packing requirements and estimated transit time, then arrange shipping. Small parcels can use[Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html), and travel shopping can ask about[Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html).
 
 ## Frequently asked questions
 
@@ -62,5 +62,5 @@ Simply provide the extra documents customs or the carrier asks for and cooperate
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-medicine-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/thailand-medicine-to-china.html

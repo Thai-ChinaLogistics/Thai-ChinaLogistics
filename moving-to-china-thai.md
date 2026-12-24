@@ -2,7 +2,7 @@
 
 > ย้ายบ้านจากไทยกลับจีน ครอบคลุมของใช้ส่วนตัว ของใช้ในบ้าน เฟอร์นิเจอร์ เครื่องใช้ไฟฟ้า และของชิ้นใหญ่อื่น ๆ สามารถสอบถามรับของถึงที่ แยกประเภทบรรจุภัณฑ์ ขนส่งทางอากาศหรือทางบก และจัดส่งปลายทางในจีน แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/moving-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -54,5 +54,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/moving-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/moving-to-china.html

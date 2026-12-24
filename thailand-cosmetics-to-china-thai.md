@@ -2,7 +2,7 @@
 
 > ส่งเครื่องสำอางจากไทยไปจีนได้ ทั้งสกินแคร์ มาสก์หน้า กันแดด แชมพู เครื่องสำอาง และผลิตภัณฑ์ความงามอื่น ๆ ของเหลวตรวจสอบตามส่วนผสม รูปแบบ บรรจุภัณฑ์ และปริมาณ แจ้งชื่อสินค้าและรูปภาพเพื่อยืนยันแผนก่อนส่ง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-cosmetics-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/thailand-cosmetics-to-china-thai.html
 
 > Updated: 2026-12-05
 
@@ -60,13 +60,13 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-prohibited-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-customs-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-packing-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thai-products-to-china-thai.html
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/index.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-prohibited-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-customs-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-packing-thai.html
+- https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-thai.html
+- https://thai-chinalogistics.tdac.fyi/daigou-shipping-thai.html
+- https://thai-chinalogistics.tdac.fyi/thai-products-to-china-thai.html
+- https://thai-chinalogistics.tdac.fyi/index.html
