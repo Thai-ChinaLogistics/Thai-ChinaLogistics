@@ -2,7 +2,7 @@
 
 > Shipping from Krabi to China: reference freight about 250–400 THB/kg (by chargeable weight), air freight usually 5–7 days, land freight usually 10–15 days, with door pickup. For tourist luggage, hotel and condo pickup, personal items and commercial cargo. Share cargo photos and your address to confirm the plan by message.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/krabi-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -18,7 +18,7 @@ Shipping from Krabi to China: air freight usually 5–7 days, land freight usual
 
 Shipping from Krabi to China can be arranged for pickup at homes, hotels, guesthouses, shops and other places, depending on the actual address, then connected to air or land freight and final delivery in China. For personal luggage, local products, collected items and commercial cargo, share photos, weight, dimensions and the destination in China first, and customer service will confirm the available route, quote and estimated transit time.
 
-Shipping from Krabi to China is priced by actual weight, volumetric weight, cargo and destination; see [Krabi to China freight notes](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html); hotel and home addresses can be enquired about [Door pickup](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-pickup-en.html); small parcels and documents can go by [Thailand to China express shipping](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-express-en.html); for standard transit times, see [Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html).
+Shipping from Krabi to China is priced by actual weight, volumetric weight, cargo and destination; see [Krabi to China freight notes](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html); hotel and home addresses can be enquired about [Door pickup](https://thai-chinalogistics.tdac.fyi/thailand-to-china-pickup-en.html); small parcels and documents can go by [Thailand to China express shipping](https://thai-chinalogistics.tdac.fyi/thailand-to-china-express-en.html); for standard transit times, see [Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html).
 
 ## Key points before shipping
 
@@ -48,7 +48,7 @@ Shipping from Krabi to China: reference freight about 250–400 THB/kg (by charg
 | Chargeable weight | Chargeable weight is the greater of actual weight and volumetric weight; volumetric weight = length (cm) × width (cm) × height (cm) ÷ 5000 |
 | Pickup | Door pickup is available |
 
-Example: with a chargeable weight of 5 kg, the reference freight is about 1,250–2,000 THB (5 × 250–400), for reference only; the actual cost is confirmed in the quote after you share the cargo details. For freight and transit-time details, see [Thailand to China shipping cost guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-price-en.html) and [Thailand to China transit time guide](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/thailand-to-china-transit-time-en.html).
+Example: with a chargeable weight of 5 kg, the reference freight is about 1,250–2,000 THB (5 × 250–400), for reference only; the actual cost is confirmed in the quote after you share the cargo details. For freight and transit-time details, see [Thailand to China shipping cost guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-price-en.html) and [Thailand to China transit time guide](https://thai-chinalogistics.tdac.fyi/thailand-to-china-transit-time-en.html).
 
 ## Frequently asked questions
 
@@ -62,7 +62,7 @@ Share the pickup address, destination in China, cargo photos, category, weight a
 
 ### Can hotels, guesthouses or shops in Krabi collect goods and forward them to China?
 
-Share the exact address, contact person, pickup proof and item details first; for items left at your stay, see also [Hotel items and luggage forwarding](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/luggage-to-china-en.html), for shop collection, see also [Daigou errands and forwarding](https://thai-chinalogistics.github.io/Thai-ChinaLogistics/daigou-shipping-en.html).
+Share the exact address, contact person, pickup proof and item details first; for items left at your stay, see also [Hotel items and luggage forwarding](https://thai-chinalogistics.tdac.fyi/luggage-to-china-en.html), for shop collection, see also [Daigou errands and forwarding](https://thai-chinalogistics.tdac.fyi/daigou-shipping-en.html).
 
 ### Can local specialities or bulk cargo be shipped from Krabi to China?
 
@@ -74,5 +74,5 @@ For food, liquids, powders, electronics, special crafts and similar goods, share
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/krabi-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/krabi-to-china.html

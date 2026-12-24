@@ -2,7 +2,7 @@
 
 > บริการส่งของจากเกาะสมุยไปจีน สามารถสอบถามรับของ ขนส่งทางอากาศ ทางบก และจัดส่งปลายทางในจีน เหมาะกับรับของจากโรงแรมบนเกาะ สัมภาระนักท่องเที่ยว ของใช้ส่วนตัว และสินค้าปริมาณเล็ก โดยต้องตรวจสอบสินค้า ราคา และระยะเวลาจริงก่อนส่ง
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/koh-samui-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/koh-samui-to-china-thai.html
 
 > Updated: 2026-12-12
 

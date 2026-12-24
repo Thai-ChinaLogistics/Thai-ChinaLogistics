@@ -2,7 +2,7 @@
 
 > ขนส่งทางบกจากไทยไปจีนเหมาะกับของชิ้นใหญ่ ของหนัก เฟอร์นิเจอร์ ชิ้นส่วนโรงงาน สินค้าจำนวนมาก และการเติมสต็อกธุรกิจ เส้นทางจริงต้องยืนยันตามสินค้าและเงื่อนไขปัจจุบัน สามารถสอบถามรับของทั่วไทย รวมพัสดุ บรรจุภัณฑ์ คำแนะนำศุลกากร และจัดส่งในจีน แจ้งรูปสินค้าและที่อยู่เพื่อสอบถามแผน
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-thai.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/land-freight-to-china-thai.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html

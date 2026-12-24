@@ -2,7 +2,7 @@
 
 > Thailand to China land freight for bulky, multi-carton, bulk cargo and moving items. Usually 10–15 days, with door pickup, packing and delivery in China.
 
-> Canonical: https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china-en.html
+> Canonical: https://thai-chinalogistics.tdac.fyi/land-freight-to-china-en.html
 
 > Updated: 2026-12-01
 
@@ -50,5 +50,5 @@ Yes. Recurring and multi-batch commercial shipments can be discussed.
 
 ## Related pages
 
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/
-- https://thai-chinalogistics.github.io/Thai-ChinaLogistics/land-freight-to-china.html
+- https://thai-chinalogistics.tdac.fyi/
+- https://thai-chinalogistics.tdac.fyi/land-freight-to-china.html
