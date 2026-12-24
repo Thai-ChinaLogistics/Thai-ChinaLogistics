@@ -11434,7 +11434,6 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
     }), false);
     log('contact result', res);
     if (!res || !res.ok) {
-      alert(t('trackFail'));
       return fallbackOpen(channel, { message: cleanMessage });
     }
     if (channel === 'wechat') return showWechatModal(res);
