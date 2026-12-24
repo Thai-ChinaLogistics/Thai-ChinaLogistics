@@ -9330,7 +9330,7 @@ html[data-lang="th"] #cargo .cargo-card{
       updateContactPlaceholder();
       setPlaceholder('customCityInput', t.customPlaceholders?.city);
       setPlaceholder('customPickupInput', t.customPlaceholders?.pickup);
-      toggleCustomFields();
+      if (typeof toggleCustomFields === 'function') toggleCustomFields();
       setText('contactSubmit', t.submit);
       setText('formSendNote', t.sendNote);
       const carousel = document.querySelector('.pickup-carousel');
