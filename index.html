@@ -8459,11 +8459,16 @@ html[data-lang="th"] #cargo .cargo-card{
 </section>
 <section class="section-dark" id="reviews">
 <div class="container">
-<h2>客户常寄案例</h2><div style="display:flex;gap:16px;overflow:hidden;padding:16px 0;animation:caseScroll 18s linear infinite">
-<div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🧳 搬家行李<br>全泰国上门取件，合箱打包寄回中国。</div>
-<div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🛍️ 代购美妆<br>防震保护，物流跟踪可查。</div>
-<div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🍍 美食特产<br>密封打包，个人包裹也可寄。</div>
-<div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🛋️ 大件家具<br>二次保护，装车运输。</div></div>
+<h2>客户常寄案例</h2><div class="case-scroll-wrap"><div class="case-scroll-track">
+<div class="case-mini">🧳 <span class="cm-t">搬家行李</span><br><span class="cm-d">全泰国上门取件，合箱打包寄回中国。</span></div>
+<div class="case-mini">🛍️ <span class="cm-t">代购美妆</span><br><span class="cm-d">防震保护，物流跟踪可查。</span></div>
+<div class="case-mini">🍍 <span class="cm-t">美食特产</span><br><span class="cm-d">密封打包，个人包裹也可寄。</span></div>
+<div class="case-mini">🛋️ <span class="cm-t">大件家具</span><br><span class="cm-d">二次保护，装车运输。</span></div>
+<div class="case-mini">🧳 <span class="cm-t">搬家行李</span><br><span class="cm-d">全泰国上门取件，合箱打包寄回中国。</span></div>
+<div class="case-mini">🛍️ <span class="cm-t">代购美妆</span><br><span class="cm-d">防震保护，物流跟踪可查。</span></div>
+<div class="case-mini">🍍 <span class="cm-t">美食特产</span><br><span class="cm-d">密封打包，个人包裹也可寄。</span></div>
+<div class="case-mini">🛋️ <span class="cm-t">大件家具</span><br><span class="cm-d">二次保护，装车运输。</span></div>
+</div></div>
 </div>
 </section>
 <section class="section-muted" id="faq">
@@ -9312,25 +9317,29 @@ html[data-lang="th"] #cargo .cargo-card{
           cities:['曼谷寄中国','普吉岛寄中国','清迈寄中国','芭提雅寄中国','苏梅岛寄中国','合艾寄中国','清莱寄中国','罗勇寄中国','甲米寄中国','华欣寄中国'],
           services:['运费怎么算','上门取件','快递小包','空运线路','陆运线路','搬家回国','包装加固','行李寄送','代购集运','中国寄泰国'],
           hot:'热门品类：',hotLinks:['佛牌佛像寄中国','电子产品寄中国','泰国寄中国清关说明'],
-          revT:'服务反馈与案例核实',revD:'当前暂不公开未经核验的客户评分和评价。物流方案请以货物品类、取件地址及实际审核条件为准；如需了解真实业务办理流程，可通过页面联系方式咨询。',
+          revT:'客户常寄案例',revD:'当前暂不公开未经核验的客户评分和评价。物流方案请以货物品类、取件地址及实际审核条件为准；如需了解真实业务办理流程，可通过页面联系方式咨询。',
+          sea:['大宗','海运整柜拼箱','海运拼箱 · 整柜，逐票确认','适合大件家具、批量货物和大宗贸易，可拼箱或整柜，具体船期、时效和费用根据货物、港口和清关方式逐票确认。'],cases:[['搬家行李','全泰国上门取件，合箱打包寄回中国。'],['代购美妆','防震保护，物流跟踪可查。'],['美食特产','密封打包，个人包裹也可寄。'],['大件家具','二次保护，装车运输。']],aria:['首页服务场景轮播','泰国中国双向物流沙盘地图','泰国地图区域','中国地图区域','飞机区域','轮船区域','车辆区域','上一张 Hero','下一张 Hero','Hero 轮播分页','显示第 1 屏','显示第 2 屏','显示第 3 屏','显示第 4 屏','显示第 5 屏','物流运输方式轮播图，包含空运、陆运、码头与末端派送'],
           legal:'法律信息',privacy:'隐私政策',terms:'服务条款'},
         en: {desc:'Choose a departure city or service type to see the matching shipping options.',g1:'Popular departure cities',g2:'Services & routes',
           cities:['Bangkok to China','Phuket to China','Chiang Mai to China','Pattaya to China','Koh Samui to China','Hat Yai to China','Chiang Rai to China','Rayong to China','Krabi to China','Hua Hin to China'],
           services:['How shipping is priced','Door pickup','Express parcels','Air freight route','Land freight route','Moving back to China','Packing & reinforcement','Luggage shipping','Daigou consolidation','China to Thailand'],
           hot:'Popular categories: ',hotLinks:['Buddhist amulets to China','Electronics to China','Thailand-to-China customs guide'],
-          revT:'Service Feedback & Case Verification',revD:'Unverified customer ratings and reviews are not published for now. Shipping plans depend on the goods, pickup address and actual review conditions; contact us on this page for the real process.',
+          revT:'Common Customer Shipments',revD:'Unverified customer ratings and reviews are not published for now. Shipping plans depend on the goods, pickup address and actual review conditions; contact us on this page for the real process.',
+          sea:['Bulk','Sea freight FCL & LCL','LCL · FCL, confirmed per shipment','For large furniture, bulk goods and volume trade, LCL or FCL available. Sailing schedule, transit time and cost are confirmed per shipment by goods, port and customs method.'],cases:[['Moving luggage','Door pickup across Thailand, consolidated packing and shipping back to China.'],['Daigou beauty','Shock-proof protection with trackable logistics.'],['Food specialties','Sealed packing; personal parcels also accepted.'],['Large furniture','Double protection and secure loading for transport.']],aria:['Homepage service carousel','Thailand-China two-way logistics map','Thailand map area','China map area','Aircraft area','Ship area','Vehicle area','Previous hero slide','Next hero slide','Hero carousel pagination','Show slide 1','Show slide 2','Show slide 3','Show slide 4','Show slide 5','Logistics transport carousel: air, land, port and last-mile delivery'],
           legal:'Legal',privacy:'Privacy Policy',terms:'Terms of Service'},
         th: {desc:'เลือกเมืองต้นทางหรือประเภทบริการ เพื่อดูรูปแบบการจัดส่งที่ตรงกัน',g1:'เมืองต้นทางยอดนิยม',g2:'บริการและเส้นทาง',
           cities:['กรุงเทพฯ ไปจีน','ภูเก็ตไปจีน','เชียงใหม่ไปจีน','พัทยาไปจีน','เกาะสมุยไปจีน','หาดใหญ่ไปจีน','เชียงรายไปจีน','ระยองไปจีน','กระบี่ไปจีน','หัวหินไปจีน'],
           services:['คิดค่าส่งอย่างไร','รับของถึงที่','พัสดุด่วน','เส้นทางทางอากาศ','เส้นทางทางบก','ย้ายบ้านกลับจีน','แพ็กเสริมความแข็งแรง','ส่งสัมภาระ','รวมของรับหิ้ว','จีนไปไทย'],
           hot:'หมวดยอดนิยม: ',hotLinks:['พระเครื่องไปจีน','อิเล็กทรอนิกส์ไปจีน','คู่มือศุลกากรไทยไปจีน'],
-          revT:'การตรวจสอบรีวิวและเคสลูกค้า',revD:'ขณะนี้ยังไม่เผยแพร่คะแนนและรีวิวที่ยังไม่ผ่านการตรวจสอบ แผนการจัดส่งขึ้นอยู่กับประเภทสินค้า ที่อยู่รับของ และเงื่อนไขการตรวจสอบจริง สอบถามขั้นตอนจริงได้ทางช่องทางติดต่อในหน้านี้',
+          revT:'เคสที่ลูกค้าส่งบ่อย',revD:'ขณะนี้ยังไม่เผยแพร่คะแนนและรีวิวที่ยังไม่ผ่านการตรวจสอบ แผนการจัดส่งขึ้นอยู่กับประเภทสินค้า ที่อยู่รับของ และเงื่อนไขการตรวจสอบจริง สอบถามขั้นตอนจริงได้ทางช่องทางติดต่อในหน้านี้',
+          sea:['สินค้าจำนวนมาก','ขนส่งทางเรือ FCL และ LCL','LCL · FCL ยืนยันเป็นรายเที่ยว','เหมาะกับเฟอร์นิเจอร์ชิ้นใหญ่ สินค้าจำนวนมากและการค้าส่ง เลือก LCL หรือ FCL ได้ ตารางเรือ เวลาและค่าใช้จ่ายยืนยันเป็นรายเที่ยวตามสินค้า ท่าเรือและวิธีศุลกากร'],cases:[['สัมภาระย้ายบ้าน','รับของถึงที่ทั่วประเทศไทย รวมกล่องแพ็กส่งกลับจีน'],['เครื่องสำอางรับหิ้ว','ป้องกันการกระแทก ติดตามสถานะได้'],['ของกินของฝาก','แพ็กปิดผนึก พัสดุส่วนตัวก็ส่งได้'],['เฟอร์นิเจอร์ชิ้นใหญ่','ป้องกันสองชั้น ขนขึ้นรถอย่างปลอดภัย']],aria:['ภาพสไลด์บริการหน้าแรก','แผนที่โลจิสติกส์ไทย-จีนสองทาง','พื้นที่แผนที่ประเทศไทย','พื้นที่แผนที่จีน','พื้นที่เครื่องบิน','พื้นที่เรือ','พื้นที่รถ','สไลด์ก่อนหน้า','สไลด์ถัดไป','ตัวเลือกสไลด์','แสดงสไลด์ 1','แสดงสไลด์ 2','แสดงสไลด์ 3','แสดงสไลด์ 4','แสดงสไลด์ 5','ภาพการขนส่ง: ทางอากาศ ทางบก ท่าเรือ และการส่งปลายทาง'],
           legal:'ข้อมูลกฎหมาย',privacy:'นโยบายความเป็นส่วนตัว',terms:'เงื่อนไขการใช้บริการ'},
         ru: {desc:'Выберите город отправления или тип услуги, чтобы посмотреть подходящие варианты доставки.',g1:'Популярные города отправления',g2:'Услуги и маршруты',
           cities:['Бангкок → Китай','Пхукет → Китай','Чиангмай → Китай','Паттайя → Китай','Самуи → Китай','Хатъяй → Китай','Чианграй → Китай','Районг → Китай','Краби → Китай','Хуахин → Китай'],
           services:['Как рассчитывается стоимость','Забор на дому','Экспресс-посылки','Авиамаршрут','Наземный маршрут','Переезд в Китай','Упаковка и усиление','Доставка багажа','Консолидация закупок','Китай → Таиланд'],
           hot:'Популярные категории: ',hotLinks:['Буддийские амулеты в Китай','Электроника в Китай','Таможня Таиланд → Китай'],
-          revT:'Проверка отзывов и кейсов',revD:'Непроверенные оценки и отзывы клиентов пока не публикуются. Схема доставки зависит от типа груза, адреса забора и фактических условий проверки; реальный порядок работы уточняйте по контактам на этой странице.',
+          revT:'Что клиенты отправляют чаще всего',revD:'Непроверенные оценки и отзывы клиентов пока не публикуются. Схема доставки зависит от типа груза, адреса забора и фактических условий проверки; реальный порядок работы уточняйте по контактам на этой странице.',
+          sea:['Крупный груз','Морская доставка FCL и LCL','LCL · FCL, подтверждение по каждой отправке','Для крупной мебели, партий товаров и оптовой торговли: LCL или FCL. Расписание судов, сроки и стоимость подтверждаются по каждой отправке с учётом груза, порта и таможенного оформления.'],cases:[['Багаж при переезде','Забор по всему Таиланду, консолидация и упаковка для отправки в Китай.'],['Косметика для закупок','Противоударная защита и отслеживание доставки.'],['Продукты и деликатесы','Герметичная упаковка; личные посылки тоже принимаем.'],['Крупная мебель','Двойная защита и надёжная погрузка для перевозки.']],aria:['Карусель услуг на главной','Карта логистики Таиланд–Китай в обе стороны','Область карты Таиланда','Область карты Китая','Область самолёта','Область судна','Область автомобиля','Предыдущий слайд','Следующий слайд','Навигация карусели','Показать слайд 1','Показать слайд 2','Показать слайд 3','Показать слайд 4','Показать слайд 5','Карусель транспорта: авиа, наземная, порт и доставка до двери'],
           legal:'Правовая информация',privacy:'Политика конфиденциальности',terms:'Условия обслуживания'}
       };
       var t = L[lang] || L.zh;
@@ -9356,6 +9365,32 @@ html[data-lang="th"] #cargo .cargo-card{
       if (rev) {
         var h = rev.querySelector('h2'); if (h) h.textContent = t.revT;
         var d = rev.querySelector('p'); if (d) d.textContent = t.revD;
+      }
+      document.querySelectorAll('#reviews .case-mini').forEach(function(card, i) {
+        var item = t.cases && t.cases[i % t.cases.length]; if (!item) return;
+        var ct = card.querySelector('.cm-t'), cd = card.querySelector('.cm-d');
+        if (ct) ct.textContent = item[0]; if (cd) cd.textContent = item[1];
+      });
+      var seaCard = document.querySelectorAll('#transport .transport-card')[2];
+      if (seaCard && t.sea) {
+        var sb = seaCard.querySelector('.transport-badge'), sh = seaCard.querySelector('h3'),
+            ss = seaCard.querySelector('strong'), sp = seaCard.querySelector('p');
+        if (sb) sb.textContent = t.sea[0]; if (sh) sh.textContent = t.sea[1];
+        if (ss) ss.textContent = t.sea[2]; if (sp) sp.textContent = t.sea[3];
+      }
+      if (t.aria) {
+        var ariaEls = document.querySelectorAll('[aria-label]');
+        var ai = 0;
+        ariaEls.forEach(function(el) {
+          var v = el.getAttribute('aria-label');
+          if (v === '中文') return;
+          if (/[\u4e00-\u9fff]/.test(v) || el.dataset.ariaI18n) {
+            if (!el.dataset.ariaI18n) el.dataset.ariaI18n = ai;
+            var idx = Number(el.dataset.ariaI18n);
+            if (t.aria[idx]) el.setAttribute('aria-label', t.aria[idx]);
+            ai = idx + 1;
+          }
+        });
       }
       document.querySelectorAll('footer .footer-grid > div').forEach(function(div) {
         var h4 = div.querySelector('h4');
@@ -11547,6 +11582,21 @@ html[data-lang="th"] #pickup .pickup-slide-tag {
   html[data-lang="ru"] .nav-cta { padding: 9px 13px !important; }
   html[data-lang="ru"] .nav-right, html[data-lang="ru"] .lang-switch { flex-shrink: 0 !important; }
 }
+</style>
+<style id="ru-layout-fix">
+html,body{overflow-x:hidden!important}
+img{max-width:100%;height:auto}
+h1,h2,h3,.section-title,.section-title .label,.section-title h2,.section-title p{text-align:left!important}
+.section-title{margin-left:0!important;margin-right:auto!important}
+.section-title p{margin-left:0!important;margin-right:auto!important}
+.case-scroll-wrap{overflow:hidden;padding:16px 0}
+.case-scroll-track{display:flex;gap:16px;width:max-content;animation:caseScroll 22s linear infinite}
+.case-mini{width:260px;flex:0 0 260px;box-sizing:border-box;background:#fff;color:#111;border-radius:16px;padding:20px;line-height:1.6}
+html[data-lang="ru"] .section-title h2{font-size:clamp(26px,2.6vw,36px)!important;letter-spacing:-.5px!important}
+html[data-lang="ru"] .section-title p{font-size:15px!important}
+html[data-lang="ru"] section{padding-top:64px;padding-bottom:64px}
+html[data-lang="ru"] .case-mini{width:280px;flex-basis:280px;font-size:15px}
+@media(max-width:760px){.case-mini{width:230px;flex-basis:230px}}
 </style>
 </body>
 </html>
