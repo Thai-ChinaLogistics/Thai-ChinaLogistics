@@ -8770,8 +8770,13 @@ html[data-lang="th"] #cargo .cargo-card{
 <select id="contactType" name="contactType" onchange="updateContactPlaceholder(this.form)">
 <option value="wechat">微信</option>
 <option value="whatsapp">WhatsApp</option>
-<option value="phone">电话</option>
+<option value="facebook">Facebook</option>
 </select>
+<div class="contact-icons" role="radiogroup" aria-label="联系方式">
+<button class="contact-icon-btn selected" type="button" data-contact-type="wechat" title="微信" aria-label="微信"><img alt="微信" src="seo-inline/wechat-icon.png"/></button>
+<button class="contact-icon-btn" type="button" data-contact-type="whatsapp" title="WhatsApp" aria-label="WhatsApp"><img alt="WhatsApp" src="seo-inline/whatsapp-icon.png"/></button>
+<button class="contact-icon-btn" type="button" data-contact-type="facebook" title="Facebook" aria-label="Facebook"><img alt="Facebook" src="seo-inline/facebook-icon.png"/></button>
+</div>
 <input id="contactValue" name="contactValue" placeholder="请输入您的微信号" required="" type="text"/>
 </div>
 </div>
@@ -12035,6 +12040,16 @@ body section .container .section-title p{margin-top:12px!important}
 #inquiryModal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(3,20,40,.62);overflow:auto;padding:48px 16px;box-sizing:border-box}
 #inquiryModal.open{display:flex;align-items:center;justify-content:center}
 .inquiry-box{width:min(860px,100%);max-width:860px;max-height:calc(100vh - 96px);margin:auto;background:#fff;border-radius:22px;overflow:auto;position:relative;box-sizing:border-box}
+.footer-grid{grid-template-columns:1.25fr repeat(4,1fr)!important;gap:28px!important}
+@media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr!important}}
+.contact-split{display:flex!important;flex-direction:column;gap:10px}
+#contactType{display:none!important}
+.contact-icons{display:flex;gap:12px;align-items:center}
+.contact-icon-btn{width:48px;height:48px;border-radius:50%;border:3px solid transparent;padding:0;background:transparent;cursor:pointer;opacity:.45;filter:grayscale(.6);transition:.18s}
+.contact-icon-btn img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover}
+.contact-icon-btn:hover{opacity:.85;transform:translateY(-2px)}
+.contact-icon-btn.selected{opacity:1;filter:none;border-color:#0a7a7a;box-shadow:0 8px 20px rgba(10,122,122,.35);transform:scale(1.06)}
 #inquiryClose{position:absolute;right:14px;top:10px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#eef4fb;font-size:22px;cursor:pointer}
 @media(max-width:760px){#inquiryModal{padding:20px 12px}.inquiry-box{max-height:calc(100vh - 40px)}}
 </style>
@@ -12043,6 +12058,7 @@ body section .container .section-title p{margin-top:12px!important}
 (function(){var c=document.getElementById('contact'),m=document.getElementById('inquiryModal'),b=document.getElementById('inquiryBody');if(c&&b)b.appendChild(c);
 function open(e){if(e)e.preventDefault();m.classList.add('open');document.body.style.overflow='hidden'}
 function close(){m.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('.contact-icon-btn').forEach(function(btn){btn.addEventListener('click',function(){var sel=document.getElementById('contactType');if(sel){sel.value=btn.getAttribute('data-contact-type');if(window.updateContactPlaceholder)window.updateContactPlaceholder();}document.querySelectorAll('.contact-icon-btn').forEach(function(x){x.classList.toggle('selected',x===btn)});});});
 document.getElementById('inquirySideBtn').addEventListener('click',open);
 document.getElementById('inquiryClose').addEventListener('click',close);
 m.addEventListener('click',function(e){if(e.target===m)close()});

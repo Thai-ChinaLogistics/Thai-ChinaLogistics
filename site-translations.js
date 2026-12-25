@@ -40,12 +40,12 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: '微信' },
           { value: 'whatsapp', label: 'WhatsApp' },
-          { value: 'phone', label: '电话' }
+          { value: 'facebook', label: 'Facebook' }
         ],
         contactPlaceholders: {
           wechat: '请输入您的微信号',
           whatsapp: '请输入您的 WhatsApp 号码',
-          phone: '请输入您的电话号码'
+          facebook: '请输入您的 Facebook 账号'
         },
         customPlaceholders: {
           city: '请输入所在城市或详细地址',
@@ -360,12 +360,12 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: 'WeChat' },
           { value: 'whatsapp', label: 'WhatsApp' },
-          { value: 'phone', label: 'Phone' }
+          { value: 'facebook', label: 'Facebook' }
         ],
         contactPlaceholders: {
           wechat: 'Enter your WeChat ID',
           whatsapp: 'Enter your WhatsApp number',
-          phone: 'Enter your phone number'
+          facebook: 'Enter your Facebook account'
         },
         customPlaceholders: {
           city: 'Enter your city or detailed address',
@@ -680,12 +680,12 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: 'WeChat' },
           { value: 'whatsapp', label: 'WhatsApp' },
-          { value: 'phone', label: 'โทรศัพท์' }
+          { value: 'facebook', label: 'Facebook' }
         ],
         contactPlaceholders: {
           wechat: 'กรอก WeChat ID ของคุณ',
           whatsapp: 'กรอกหมายเลข WhatsApp ของคุณ',
-          phone: 'กรอกหมายเลขโทรศัพท์ของคุณ'
+          facebook: 'กรอกบัญชี Facebook ของคุณ'
         },
         customPlaceholders: {
           city: 'กรอกเมืองหรือที่อยู่โดยละเอียด',
@@ -1000,12 +1000,12 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: 'WeChat'},
           { value: 'whatsapp', label: 'WhatsApp'},
-          { value: 'phone', label: 'Телефон'}
+          { value: 'facebook', label: 'Facebook'}
         ],
         contactPlaceholders: {
           wechat: 'Введите ваш WeChat ID',
           whatsapp: 'Введите ваш номер WhatsApp',
-          phone: 'Введите ваш номер телефона'
+          facebook: 'Введите ваш аккаунт Facebook'
         },
         customPlaceholders: {
           city: 'Введите город или подробный адрес',
