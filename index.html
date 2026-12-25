@@ -12027,5 +12027,28 @@ body section .container .section-title .label,body section .container .section-t
 body section .container .section-title h2{margin-top:0!important}
 body section .container .section-title p{margin-top:12px!important}
 </style>
+<style id="inquiry-popup">
+#contact{display:none!important}
+#inquiryModal #contact{display:block!important}
+#inquirySideBtn{position:fixed;right:0;top:42%;z-index:9998;background:linear-gradient(180deg,#0a7a7a,#062a4a);color:#fff;border:0;border-radius:14px 0 0 14px;padding:18px 12px;font-size:17px;font-weight:800;writing-mode:vertical-rl;letter-spacing:3px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#inquiryModal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(3,20,40,.62);overflow:auto;padding:24px 14px}
+#inquiryModal.open{display:block}
+.inquiry-box{max-width:860px;margin:30px auto;background:#fff;border-radius:22px;overflow:hidden;position:relative}
+#inquiryClose{position:absolute;right:14px;top:10px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#eef4fb;font-size:22px;cursor:pointer}
+@media(max-width:760px){#inquirySideBtn{top:auto;bottom:0;left:0;right:0;width:100%;writing-mode:horizontal-tb;border-radius:0;padding:16px;letter-spacing:1px}}
+</style>
+<button id="inquirySideBtn" type="button">立即询价</button>
+<div id="inquiryModal" role="dialog" aria-modal="true"><div class="inquiry-box"><button id="inquiryClose" type="button" aria-label="关闭">×</button><div id="inquiryBody"></div></div></div>
+<script>
+(function(){var c=document.getElementById('contact'),m=document.getElementById('inquiryModal'),b=document.getElementById('inquiryBody');if(c&&b)b.appendChild(c);
+function open(e){if(e)e.preventDefault();m.classList.add('open');document.body.style.overflow='hidden'}
+function close(){m.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('inquirySideBtn').addEventListener('click',open);
+document.getElementById('inquiryClose').addEventListener('click',close);
+m.addEventListener('click',function(e){if(e.target===m)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+document.querySelectorAll('a[href="#contact"],#navCta').forEach(function(a){a.addEventListener('click',open)});
+})();
+</script>
 </body>
 </html>
