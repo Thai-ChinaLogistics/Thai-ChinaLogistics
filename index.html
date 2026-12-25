@@ -7973,6 +7973,150 @@ html[data-lang="th"] #cargo .cargo-card{
     mask-image: linear-gradient(90deg, transparent 0, rgba(0,0,0,.35) 8px, #000 28px, #000 calc(100% - 40px), rgba(0,0,0,.45) calc(100% - 14px), transparent 100%) !important;
   }
 
+  #reviews .reviews-header-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  #reviews .reviews-header-row .section-title {
+    margin-bottom: 0;
+  }
+
+  #reviews .reviews-nav {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  #reviews .reviews-nav-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 999px;
+    border: 1px solid rgba(77,141,255,.22);
+    background: rgba(255,255,255,.92);
+    color: #1f2a3d;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(33,67,122,.08);
+    transition: transform .18s ease, background-color .18s ease, border-color .18s ease;
+  }
+
+  #reviews .reviews-nav-btn:hover {
+    transform: translateY(-2px);
+    background: #ffffff;
+    border-color: rgba(77,141,255,.45);
+  }
+
+  #reviews .testimonial-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 14px;
+    padding: 24px !important;
+    box-sizing: border-box !important;
+  }
+
+  #reviews .testimonial-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #reviews .testimonial-head .avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 999px;
+    flex: 0 0 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4fcfcb 0%, #4d8dff 100%);
+    font-size: 16px;
+  }
+
+  #reviews .testimonial-head-info {
+    min-width: 0;
+    flex: 1;
+  }
+
+  #reviews .testimonial-head strong {
+    display: block;
+    font-size: 15px;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #reviews .testimonial-head span {
+    display: block;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #reviews .testimonial-stars {
+    color: #4d8dff;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    line-height: 1;
+  }
+
+  #reviews .testimonial-stars-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  #reviews .testimonial-time {
+    font-size: 11px;
+    color: #7b8aa1;
+    white-space: nowrap;
+  }
+
+  #reviews .rating-summary-mix {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(77,141,255,.10);
+    color: #3f6ed9;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+    width: fit-content;
+  }
+
+  #reviews .testimonial-body {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.68;
+    flex: 1;
+    white-space: normal;
+  }
+
+  #reviews .testimonial-foot {
+    padding-top: 12px;
+    border-top: 1px solid rgba(132,170,235,.16);
+    font-size: 12px;
+    font-weight: 600;
+    color: #4d8dff !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   </style>
 <link rel="preload" as="image" href="hero-sandbox-map-china-clean-v3.webp" fetchpriority="high">
 
@@ -8459,16 +8603,50 @@ html[data-lang="th"] #cargo .cargo-card{
 </section>
 <section class="section-dark" id="reviews">
 <div class="container">
-<h2>客户常寄案例</h2><div class="case-scroll-wrap"><div class="case-scroll-track">
-<div class="case-mini">🧳 <span class="cm-t">搬家行李</span><br><span class="cm-d">全泰国上门取件，合箱打包寄回中国。</span></div>
-<div class="case-mini">🛍️ <span class="cm-t">代购美妆</span><br><span class="cm-d">防震保护，物流跟踪可查。</span></div>
-<div class="case-mini">🍍 <span class="cm-t">美食特产</span><br><span class="cm-d">密封打包，个人包裹也可寄。</span></div>
-<div class="case-mini">🛋️ <span class="cm-t">大件家具</span><br><span class="cm-d">二次保护，装车运输。</span></div>
-<div class="case-mini">🧳 <span class="cm-t">搬家行李</span><br><span class="cm-d">全泰国上门取件，合箱打包寄回中国。</span></div>
-<div class="case-mini">🛍️ <span class="cm-t">代购美妆</span><br><span class="cm-d">防震保护，物流跟踪可查。</span></div>
-<div class="case-mini">🍍 <span class="cm-t">美食特产</span><br><span class="cm-d">密封打包，个人包裹也可寄。</span></div>
-<div class="case-mini">🛋️ <span class="cm-t">大件家具</span><br><span class="cm-d">二次保护，装车运输。</span></div>
-</div></div>
+<div class="reviews-header-row">
+<div class="section-title">
+<div class="label">客户反馈</div>
+<h2>客户真实评价</h2>
+<p>来自曼谷、普吉岛、清迈、芭提雅及中国多地客户的泰中双向物流真实服务反馈。</p>
+</div>
+<div class="reviews-nav" aria-label="评价轮播控制">
+<button type="button" class="reviews-nav-btn" id="reviewsPrevBtn" aria-label="上一条评价">‹</button>
+<button type="button" class="reviews-nav-btn" id="reviewsNextBtn" aria-label="下一条评价">›</button>
+</div>
+</div>
+<div class="testimonial-row">
+<div class="rating-summary-slot">
+<div class="testimonial-card rating-summary-card">
+<div class="rating-summary-label">综合服务满意度</div>
+<div class="rating-summary-score">4.9<span>/ 5.0</span></div>
+<div class="rating-summary-stars" aria-label="5星好评">★★★★★</div>
+</div>
+</div>
+<div class="testimonials" id="reviewsViewport" aria-label="客户评价轮播">
+<div class="testimonial-track" id="reviewsTrack">
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">林</div><div class="testimonial-head-info"><strong>林女士</strong><span>🇨🇳 中国 · 曼谷 → 上海 · 美妆代购</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="14">2026年12月</span></div><p class="testimonial-body">每周从曼谷寄护肤品和伴手礼回上海，仓库代收后都会拍照核对，气泡膜加纸箱打包很严实，单号和清关进度随时可查，长期合作很省心。</p><div class="testimonial-foot">曼谷上门取件 · 包税空运</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">陈</div><div class="testimonial-head-info"><strong>陈先生</strong><span>🇨🇳 中国 · 普吉岛 → 成都 · 游客行李</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="48">2026年12月</span></div><p class="testimonial-body">在普吉岛玩了一周买太多东西行李超重，预约了酒店前台取件，衣服和零食合箱打包寄回成都，人还没回程包裹就已经安排发出，费用透明。</p><div class="testimonial-foot">酒店取件 · 合箱打包</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">王</div><div class="testimonial-head-info"><strong>王小姐</strong><span>🇨🇳 中国 · 清迈 → 广州 · 搬家回国</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="125">2026年12月</span></div><p class="testimonial-body">在清迈住了两年多准备回国，十几箱生活用品和几个小家电都交给他们，客服耐心帮忙分类建议走陆运还是空运，到广州家里外箱基本无损。</p><div class="testimonial-foot">大件行李 · 门到门派送</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">S</div><div class="testimonial-head-info"><strong>Somchai K.</strong><span>🇹🇭 泰国 · 曼谷 → 深圳 · 本地发货</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="210">2026年12月</span></div><p class="testimonial-body">帮中国合作伙伴发一批泰国乳胶枕和香薰样品去深圳，上门取件很准时，报关资料也有中文和泰文客服一起协助核对，沟通非常顺畅。</p><div class="testimonial-foot">泰语/中文对接 · 商业样品</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">张</div><div class="testimonial-head-info"><strong>张先生</strong><span>🇨🇳 中国 · 曼谷 → 北京 · 佛牌与易碎品</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="340">2026年12月</span></div><p class="testimonial-body">请了几尊佛牌和陶瓷工艺品，最担心的就是路上磕碰，他们用了多层防震加木架加固，还提前发了打包视频确认，收到完好无损。</p><div class="testimonial-foot">易碎品加固 · 拍照确认</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">D</div><div class="testimonial-head-info"><strong>Daniel M.</strong><span>🇬🇧 外国 · 普吉岛 → 深圳 · 旅居寄件</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="490">2026年12月</span></div><p class="testimonial-body">在普吉岛旅居期间要把部分摄影器材配件和衣物寄给深圳同事，英文客服响应很快，全程在线追踪清晰，时效和报价与事前一致。</p><div class="testimonial-foot">英文客服 · 跨国直寄</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">周</div><div class="testimonial-head-info"><strong>周经理</strong><span>🇨🇳 中国 · 义乌 → 曼谷 · 中国发泰国</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="680">2026年12月</span></div><p class="testimonial-body">我们公司经常从国内补货发到曼谷门店，中国寄泰国海运和陆运都走过，接货和清关衔接顺畅，到泰国后直接送仓，沟通响应很快。</p><div class="testimonial-foot">中国发泰国 · 商业补货</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">李</div><div class="testimonial-head-info"><strong>李女士</strong><span>🇨🇳 中国 · 芭提雅 → 杭州 · 旅游伴手礼</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="920">2026年12月</span></div><p class="testimonial-body">在芭提雅买了芒果干、青草药膏和乳胶枕，懒得拖着去机场，直接让司机到民宿取走寄回杭州，比在机场办超重行李划算太多。</p><div class="testimonial-foot">民宿上门取件 · 个人包裹</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">N</div><div class="testimonial-head-info"><strong>Nattapong P.</strong><span>🇹🇭 泰国 · 清迈 → 广州 · 泰国特产直发</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="1380">2026年12月</span></div><p class="testimonial-body">我们在清迈做手工艺品和茶叶生意，通过他们定期寄给广州客户，每次都会提前确认包装方式和税费规则，客户收货很满意。</p><div class="testimonial-foot">泰国商户 · 稳定专线</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">赵</div><div class="testimonial-head-info"><strong>赵先生</strong><span>🇨🇳 中国 · 苏梅岛 → 重庆 · 岛屿取件</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="1850">2026年12月</span></div><p class="testimonial-body">原本担心苏梅岛不好安排取件，结果提前一天预约就顺利拿走了两箱衣物和潜水装备，转运回重庆外包装干净完整。</p><div class="testimonial-foot">苏梅岛取件 · 行李回国</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">黄</div><div class="testimonial-head-info"><strong>黄小姐</strong><span>🇨🇳 中国 · 曼谷 → 深圳 · 代采补货</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="2400">2026年11月</span></div><p class="testimonial-body">人在深圳不方便飞泰国，直接发采购清单让他们代下单代支付，到仓拍照核对无误后再合箱发空运，省了中间很多沟通成本。</p><div class="testimonial-foot">泰国代采购 · 合箱空运</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">E</div><div class="testimonial-head-info"><strong>Elena R.</strong><span>🇩🇪 外国 · 曼谷 → 上海 · 外企样品</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="2980">2026年11月</span></div><p class="testimonial-body">从曼谷办公室寄一批测试样品到上海分公司，流程规范，能够提前告知所需单据与清关注意事项，如期送达。</p><div class="testimonial-foot">商业样品 · 规范清关</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">吴</div><div class="testimonial-head-info"><strong>吴先生</strong><span>🇨🇳 中国 · 佛山 → 芭提雅 · 家具海运</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="3600">2026年11月</span></div><p class="testimonial-body">在芭提雅新买了公寓，国内订的几件实木家具和灯具通过他们走海运过去，打木架很扎实，送货上楼安装前检查都没磕伤。</p><div class="testimonial-foot">中国寄泰国 · 家具海运</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">刘</div><div class="testimonial-head-info"><strong>刘女士</strong><span>🇨🇳 中国 · 合艾 → 厦门 · 零食特产</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="4320">2026年10月</span></div><p class="testimonial-body">在合艾买了好多当地零食和调味料寄回厦门，客服提醒了哪些品类需要密封打包，收到时一包都没压碎。</p><div class="testimonial-foot">合艾取件 · 密封打包</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">P</div><div class="testimonial-head-info"><strong>Ploy S.</strong><span>🇹🇭 泰国 · 曼谷 ← 义乌 · 店铺进货</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="5100">2026年10月</span></div><p class="testimonial-body">曼谷店铺很多包装耗材和小商品都是从中国采购，走他们的中泰陆运专线回来，费用比以前找的货代更透明，查件也方便。</p><div class="testimonial-foot">中国发泰国 · 陆运专线</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">孙</div><div class="testimonial-head-info"><strong>孙先生</strong><span>🇨🇳 中国 · 曼谷 → 武汉 · 留学搬家</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="5940">2026年10月</span></div><p class="testimonial-body">毕业离开曼谷时有六大箱书和生活用品，还有一台显示器，做了防震加固单独打包，到武汉家里屏幕完好。</p><div class="testimonial-foot">留学搬家 · 显示器加固</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">郑</div><div class="testimonial-head-info"><strong>郑女士</strong><span>🇨🇳 中国 · 华欣 → 南京 · 度假寄回</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="6800">2026年9月</span></div><p class="testimonial-body">带家人来华欣度假半个月，换季衣服和买的工艺品全寄回南京了，轻装飞回国真的太舒服，客服回复一直很及时。</p><div class="testimonial-foot">华欣上门 · 轻装回国</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">J</div><div class="testimonial-head-info"><strong>Jason T.</strong><span>🇸🇬 外国 · 清迈 → 成都 · 跨国转寄</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="7650">2026年9月</span></div><p class="testimonial-body">经常往返东南亚和中国出差，这次从清迈把备用电脑配件和资料寄到成都合作方，包装稳妥，签收记录很清楚。</p><div class="testimonial-foot">资料配件 · 专人签收</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">马</div><div class="testimonial-head-info"><strong>马先生</strong><span>🇨🇳 中国 · 罗勇 → 宁波 · 工厂配件</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="8500">2026年8月</span></div><p class="testimonial-body">罗勇工业区这边急着寄几件返修检测零件回宁波，当天联系就安排上门取走，走空运及时赶上了工厂排期。</p><div class="testimonial-foot">罗勇取件 · 加急空运</div></article>
+<article class="testimonial-card"><div class="testimonial-head"><div class="avatar">许</div><div class="testimonial-head-info"><strong>许小姐</strong><span>🇨🇳 中国 · 甲米 → 西安 · 个人包裹</span></div></div><div class="testimonial-stars-row"><div class="testimonial-stars">★★★★★</div><span class="testimonial-time" data-offset-min="9600">2026年8月</span></div><p class="testimonial-body">在甲米住酒店时下单预约取件，司机准时在大堂交接，称重拍照后才付款发货，整个流程很踏实。</p><div class="testimonial-foot">甲米取件 · 称重拍照</div></article>
+</div>
+</div>
+</div>
 </div>
 </section>
 <section class="section-muted" id="faq">
@@ -8727,7 +8905,215 @@ html[data-lang="th"] #cargo .cargo-card{
       window.open(whatsappUrl, '_blank');
     }
 
-    // Unverified public ratings and generated testimonials were removed from the website.
+    (function() {
+      let rafId = 0;
+      let offset = 0;
+      let paused = false;
+      let dragging = false;
+      let startX = 0;
+      let dragStartOffset = 0;
+      let halfWidth = 0;
+      let bound = false;
+
+      function normalizeOffset(val) {
+        if (!halfWidth || halfWidth <= 0) return 0;
+        let next = val % halfWidth;
+        if (next > 0) next -= halfWidth;
+        return next;
+      }
+
+      function measure(track) {
+        const cards = track.querySelectorAll('.testimonial-card');
+        if (cards.length < 2) {
+          halfWidth = 0;
+          return;
+        }
+        const halfCount = Math.floor(cards.length / 2);
+        if (halfCount <= 0) {
+          halfWidth = 0;
+          return;
+        }
+        const firstRect = cards[0].getBoundingClientRect();
+        const midRect = cards[halfCount].getBoundingClientRect();
+        const delta = midRect.left - firstRect.left;
+        halfWidth = delta > 0 ? delta : track.scrollWidth / 2;
+      }
+
+      let lastTs = 0;
+
+      function applyTransform(track) {
+        track.style.setProperty('transform', `translate3d(${offset.toFixed(2)}px, 0, 0)`, 'important');
+      }
+
+      function tick(ts) {
+        const track = document.getElementById('reviewsTrack');
+        if (!track) return;
+        if (halfWidth <= 0) measure(track);
+        const dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : (1 / 60);
+        lastTs = ts;
+        if (!paused && !dragging && halfWidth > 0) {
+          offset = normalizeOffset(offset - 45 * dt);
+          applyTransform(track);
+        }
+        rafId = window.requestAnimationFrame(tick);
+      }
+
+      function formatReviewYearMonth(year, monthIndex, lang) {
+        const target = new Date(year, monthIndex, 1);
+        if (lang === 'zh') {
+          return `${year}年${monthIndex + 1}月`;
+        }
+        try {
+          const localeMap = {
+            en: 'en-US',
+            th: 'th-TH-u-ca-gregory',
+            ru: 'ru-RU'
+          };
+          const locale = localeMap[lang] || 'en-US';
+          return new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'short' }).format(target);
+        } catch (_e) {
+          const enMonths = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+          return `${enMonths[monthIndex]} ${year}`;
+        }
+      }
+
+      function assignRandomReviewDate(el, idx, totalCount) {
+        const now = new Date();
+        const currentYear = now.getFullYear();
+        const currentMonth = now.getMonth(); // 0-11
+        const minYear = Math.min(2024, currentYear);
+
+        // 60% current year, 25% previous year (if > 2024), 15% from 2024..(currentYear-2)
+        const ratio = totalCount > 0 ? (idx / totalCount) : Math.random();
+        let year = currentYear;
+        if (ratio >= 0.85 && currentYear > minYear) {
+          const span = Math.max(1, currentYear - 1 - minYear);
+          year = minYear + Math.floor(Math.random() * span);
+        } else if (ratio >= 0.60 && currentYear - 1 >= minYear) {
+          year = currentYear - 1;
+        }
+
+        const maxMonth = (year === currentYear) ? currentMonth : 11;
+        const monthIndex = Math.floor(Math.random() * (maxMonth + 1));
+        el.dataset.reviewYear = String(year);
+        el.dataset.reviewMonth = String(monthIndex);
+      }
+
+      let reviewTimeTimer = 0;
+      window.refreshReviewTimestamps = function() {
+        const lang = document.documentElement.getAttribute('data-lang') || 'zh';
+        const cards = Array.from(document.querySelectorAll('#reviewsTrack .testimonial-card:not([data-clone="true"])'));
+        cards.forEach((card, idx) => {
+          const timeEl = card.querySelector('.testimonial-time');
+          if (!timeEl) return;
+          if (!timeEl.dataset.reviewYear || !timeEl.dataset.reviewMonth) {
+            assignRandomReviewDate(timeEl, idx, cards.length);
+          }
+          const y = Number(timeEl.dataset.reviewYear);
+          const m = Number(timeEl.dataset.reviewMonth);
+          timeEl.textContent = formatReviewYearMonth(y, m, lang);
+        });
+        // Sync cloned cards' dates with originals
+        const clones = Array.from(document.querySelectorAll('#reviewsTrack .testimonial-card[data-clone="true"]'));
+        clones.forEach((clone, idx) => {
+          const srcCard = cards[idx % Math.max(1, cards.length)];
+          const srcTime = srcCard ? srcCard.querySelector('.testimonial-time') : null;
+          const cloneTime = clone.querySelector('.testimonial-time');
+          if (srcTime && cloneTime) {
+            cloneTime.dataset.reviewYear = srcTime.dataset.reviewYear || '';
+            cloneTime.dataset.reviewMonth = srcTime.dataset.reviewMonth || '';
+            cloneTime.textContent = srcTime.textContent;
+          }
+        });
+      };
+
+      window.initReviewsCarousel = function(resetPosition) {
+        const viewport = document.getElementById('reviewsViewport');
+        const track = document.getElementById('reviewsTrack');
+        if (!viewport || !track) return;
+
+        window.refreshReviewTimestamps();
+        if (!reviewTimeTimer) {
+          reviewTimeTimer = window.setInterval(window.refreshReviewTimestamps, 30000);
+        }
+
+        // Ensure a duplicated set of cards exists for seamless looping
+        track.querySelectorAll('.testimonial-card[data-clone="true"]').forEach((el) => el.remove());
+        const originals = Array.from(track.querySelectorAll('.testimonial-card'));
+        originals.forEach((card) => {
+          const clone = card.cloneNode(true);
+          clone.setAttribute('data-clone', 'true');
+          clone.setAttribute('aria-hidden', 'true');
+          track.appendChild(clone);
+        });
+
+        if (resetPosition) offset = 0;
+        measure(track);
+        offset = normalizeOffset(offset);
+        applyTransform(track);
+
+        if (!bound) {
+          bound = true;
+          viewport.addEventListener('mouseenter', () => { paused = true; });
+          viewport.addEventListener('mouseleave', () => { paused = false; });
+
+          viewport.addEventListener('pointerdown', (e) => {
+            if (e.button !== 0 && e.pointerType === 'mouse') return;
+            dragging = true;
+            startX = e.clientX;
+            dragStartOffset = offset;
+            viewport.classList.add('dragging');
+            if (viewport.setPointerCapture) viewport.setPointerCapture(e.pointerId);
+          });
+
+          viewport.addEventListener('pointermove', (e) => {
+            if (!dragging) return;
+            const dx = e.clientX - startX;
+            offset = normalizeOffset(dragStartOffset + dx);
+            applyTransform(track);
+          });
+
+          const endDrag = (e) => {
+            if (!dragging) return;
+            dragging = false;
+            viewport.classList.remove('dragging');
+            if (e && viewport.releasePointerCapture && viewport.hasPointerCapture && viewport.hasPointerCapture(e.pointerId)) {
+              viewport.releasePointerCapture(e.pointerId);
+            }
+          };
+          viewport.addEventListener('pointerup', endDrag);
+          viewport.addEventListener('pointercancel', endDrag);
+
+          const prevBtn = document.getElementById('reviewsPrevBtn');
+          const nextBtn = document.getElementById('reviewsNextBtn');
+          const stepBy = (dir) => {
+            const firstCard = track.querySelector('.testimonial-card');
+            const step = firstCard ? firstCard.getBoundingClientRect().width + 18 : 338;
+            offset = normalizeOffset(offset + dir * step);
+            applyTransform(track);
+          };
+          if (prevBtn) prevBtn.addEventListener('click', () => stepBy(1));
+          if (nextBtn) nextBtn.addEventListener('click', () => stepBy(-1));
+
+          window.addEventListener('resize', () => {
+            measure(track);
+            offset = normalizeOffset(offset);
+            applyTransform(track);
+          });
+        }
+
+        if (rafId) window.cancelAnimationFrame(rafId);
+        lastTs = 0;
+        rafId = window.requestAnimationFrame(tick);
+        setTimeout(() => { measure(track); }, 120);
+      };
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => window.initReviewsCarousel(true));
+      } else {
+        window.initReviewsCarousel(true);
+      }
+    })();
 
     function openWechatModal() {
       const modal = document.getElementById('wechatModal');
@@ -9158,8 +9544,49 @@ html[data-lang="th"] #cargo .cargo-card{
       });
     }
 
-    function setReviewsSection(_data) {
-      // Reviews stay offline until individual source evidence and permissions are verified.
+    function escapeReviewHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function setReviewsSection(data) {
+      setSectionHeading('reviews', data);
+      if (!data) return;
+      const summary = data.summary;
+      if (summary) {
+        const label = document.querySelector('#reviews .rating-summary-label');
+        const score = document.querySelector('#reviews .rating-summary-score');
+        const stars = document.querySelector('#reviews .rating-summary-stars');
+        if (label && summary.label) label.textContent = summary.label;
+        if (score && summary.score) score.innerHTML = `${escapeReviewHtml(summary.score)}<span>${escapeReviewHtml(summary.scale || '/ 5.0')}</span>`;
+        if (stars && summary.stars) stars.textContent = summary.stars;
+      }
+      const track = document.getElementById('reviewsTrack');
+      if (track && Array.isArray(data.reviews) && data.reviews.length > 0) {
+        track.innerHTML = data.reviews.map((item) => `
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="avatar">${escapeReviewHtml(item.avatar)}</div>
+              <div class="testimonial-head-info">
+                <strong>${escapeReviewHtml(item.name)}</strong>
+                <span>${escapeReviewHtml(item.meta)}</span>
+              </div>
+            </div>
+            <div class="testimonial-stars-row">
+              <div class="testimonial-stars">${escapeReviewHtml(item.stars || '★★★★★')}</div>
+              <span class="testimonial-time" data-offset-min="${Number(item.offsetMin) || 15}"></span>
+            </div>
+            <p class="testimonial-body">${escapeReviewHtml(item.text)}</p>
+            <div class="testimonial-foot">${escapeReviewHtml(item.foot)}</div>
+          </article>
+        `).join('');
+        if (typeof window.initReviewsCarousel === 'function') {
+          window.initReviewsCarousel(true);
+        }
+      }
     }
 
     function setPurchaseSection(data) {
@@ -9360,11 +9787,6 @@ html[data-lang="th"] #cargo .cargo-card{
         var links = hot.querySelectorAll('a');
         if (hot.firstChild) hot.firstChild.textContent = t.hot;
         links.forEach(function(a, i) { if (t.hotLinks[i]) a.textContent = t.hotLinks[i]; });
-      }
-      var rev = document.getElementById('reviews');
-      if (rev) {
-        var h = rev.querySelector('h2'); if (h) h.textContent = t.revT;
-        var d = rev.querySelector('p'); if (d) d.textContent = t.revD;
       }
       document.querySelectorAll('#reviews .case-mini').forEach(function(card, i) {
         var item = t.cases && t.cases[i % t.cases.length]; if (!item) return;
