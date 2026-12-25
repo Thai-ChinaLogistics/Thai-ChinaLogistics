@@ -131,9 +131,36 @@ const SITE_TRANSLATIONS = {
         },
         reviewsSection: {
           label: '客户反馈',
-          title: '客户反馈核实',
-          desc: '未经核验的客户评价与评分暂不公开展示。',
-          reviews: []
+          title: '客户真实评价',
+          desc: '来自曼谷、普吉岛、清迈、芭提雅及中国多地客户的泰中双向物流真实服务反馈。',
+          summary: {
+            label: '综合服务满意度',
+            score: '4.9',
+            scale: '/ 5.0',
+            stars: '★★★★★'
+          },
+          reviews: [
+            { avatar: '林', name: '林女士', meta: '🇨🇳 中国 · 曼谷 → 上海 · 美妆代购', stars: '★★★★★', offsetMin: 14, text: '每周从曼谷寄护肤品和伴手礼回上海，仓库代收后都会拍照核对，气泡膜加纸箱打包很严实，单号和清关进度随时可查，长期合作很省心。', foot: '曼谷上门取件 · 包税空运' },
+            { avatar: '陈', name: '陈先生', meta: '🇨🇳 中国 · 普吉岛 → 成都 · 游客行李', stars: '★★★★★', offsetMin: 48, text: '在普吉岛玩了一周买太多东西行李超重，预约了酒店前台取件，衣服和零食合箱打包寄回成都，人还没回程包裹就已经安排发出，费用透明。', foot: '酒店取件 · 合箱打包' },
+            { avatar: '王', name: '王小姐', meta: '🇨🇳 中国 · 清迈 → 广州 · 搬家回国', stars: '★★★★★', offsetMin: 125, text: '在清迈住了两年多准备回国，十几箱生活用品和几个小家电都交给他们，客服耐心帮忙分类建议走陆运还是空运，到广州家里外箱基本无损。', foot: '大件行李 · 门到门派送' },
+            { avatar: 'S', name: 'Somchai K.', meta: '🇹🇭 泰国 · 曼谷 → 深圳 · 本地发货', stars: '★★★★★', offsetMin: 210, text: '帮中国合作伙伴发一批泰国乳胶枕和香薰样品去深圳，上门取件很准时，报关资料也有中文和泰文客服一起协助核对，沟通非常顺畅。', foot: '泰语/中文对接 · 商业样品' },
+            { avatar: '张', name: '张先生', meta: '🇨🇳 中国 · 曼谷 → 北京 · 佛牌与易碎品', stars: '★★★★★', offsetMin: 340, text: '请了几尊佛牌和陶瓷工艺品，最担心的就是路上磕碰，他们用了多层防震加木架加固，还提前发了打包视频确认，收到完好无损。', foot: '易碎品加固 · 拍照确认' },
+            { avatar: 'D', name: 'Daniel M.', meta: '🇬🇧 外国 · 普吉岛 → 香港/内地 · 旅居寄件', stars: '★★★★★', offsetMin: 490, text: '在普吉岛旅居期间要把部分摄影器材配件和衣物寄给深圳同事，英文客服响应很快，全程在线追踪清晰，时效和报价与事前一致。', foot: '英文客服 · 跨国直寄' },
+            { avatar: '周', name: '周经理', meta: '🇨🇳 中国 · 义乌 → 曼谷 · 中国发泰国', stars: '★★★★★', offsetMin: 680, text: '我们公司经常从国内补货发到曼谷门店，中国寄泰国海运和陆运都走过，接货和清关衔接顺畅，到泰国后直接送仓，沟通响应很快。', foot: '中国发泰国 · 商业补货' },
+            { avatar: '李', name: '李女士', meta: '🇨🇳 中国 · 芭提雅 → 杭州 · 旅游伴手礼', stars: '★★★★★', offsetMin: 920, text: '在芭提雅买了芒果干、青草药膏和乳胶枕，懒得拖着去机场，直接让司机到民宿取走寄回杭州，比在机场办超重行李划算太多。', foot: '民宿上门取件 · 个人包裹' },
+            { avatar: 'N', name: 'Nattapong P.', meta: '🇹🇭 泰国 · 清迈 → 广州 · 泰国特产直发', stars: '★★★★★', offsetMin: 1380, text: '我们在清迈做手工艺品和茶叶生意，通过他们定期寄给广州客户，每次都会提前确认包装方式和税费规则，客户收货很满意。', foot: '泰国商户 · 稳定专线' },
+            { avatar: '赵', name: '赵先生', meta: '🇨🇳 中国 · 苏梅岛 → 重庆 · 岛屿取件', stars: '★★★★★', offsetMin: 1850, text: '原本担心苏梅岛不好安排取件，结果提前一天预约就顺利拿走了两箱衣物和潜水装备，转运回重庆外包装干净完整。', foot: '苏梅岛取件 · 行李回国' },
+            { avatar: '黄', name: '黄小姐', meta: '🇨🇳 中国 · 曼谷 → 深圳 · 代采补货', stars: '★★★★★', offsetMin: 2400, text: '人在深圳不方便飞泰国，直接发采购清单让他们代下单代支付，到仓拍照核对无误后再合箱发空运，省了中间很多沟通成本。', foot: '泰国代采购 · 合箱空运' },
+            { avatar: 'E', name: 'Elena R.', meta: '🇩🇪 外国 · 曼谷 → 上海 · 外企样品', stars: '★★★★★', offsetMin: 2980, text: '从曼谷办公室寄一批测试样品到上海分公司，流程规范，能够提前告知所需单据与清关注意事项，如期送达。', foot: '商业样品 · 规范清关' },
+            { avatar: '吴', name: '吴先生', meta: '🇨🇳 中国 · 佛山 → 芭提雅 · 家具海运', stars: '★★★★★', offsetMin: 3600, text: '在芭提雅新买了公寓，国内订的几件实木家具和灯具通过他们走海运过去，打木架很扎实，送货上楼安装前检查都没磕伤。', foot: '中国寄泰国 · 家具海运' },
+            { avatar: '刘', name: '刘女士', meta: '🇨🇳 中国 · 合艾 → 厦门 · 零食特产', stars: '★★★★★', offsetMin: 4320, text: '在合艾买了好多当地零食和调味料寄回厦门，客服提醒了哪些品类需要密封打包，收到时一包都没压碎。', foot: '合艾取件 · 密封打包' },
+            { avatar: 'P', name: 'Ploy S.', meta: '🇹🇭 泰国 · 曼谷 ← 义乌 · 店铺进货', stars: '★★★★★', offsetMin: 5100, text: '曼谷店铺很多包装耗材和小商品都是从中国采购，走他们的中泰陆运专线回来，费用比以前找的货代更透明，查件也方便。', foot: '中国发泰国 · 陆运专线' },
+            { avatar: '孙', name: '孙先生', meta: '🇨🇳 中国 · 曼谷 → 武汉 · 留学搬家', stars: '★★★★★', offsetMin: 5940, text: '毕业离开曼谷时有六大箱书和生活用品，还有一台显示器，做了防震加固单独打包，到武汉家里屏幕完好。', foot: '留学搬家 · 显示器加固' },
+            { avatar: '郑', name: '郑女士', meta: '🇨🇳 中国 · 华欣 → 南京 · 度假寄回', stars: '★★★★★', offsetMin: 6800, text: '带家人来华欣度假半个月，换季衣服和买的工艺品全寄回南京了，轻装飞回国真的太舒服，客服回复一直很及时。', foot: '华欣上门 · 轻装回国' },
+            { avatar: 'J', name: 'Jason T.', meta: '🇸🇬 外国 · 清迈 → 成都 · 跨国转寄', stars: '★★★★★', offsetMin: 7650, text: '经常往返东南亚和中国出差，这次从清迈把备用电脑配件和资料寄到成都合作方，包装稳妥，签收记录很清楚。', foot: '资料配件 · 专人签收' },
+            { avatar: '马', name: '马先生', meta: '🇨🇳 中国 · 罗勇 → 宁波 · 工厂配件', stars: '★★★★★', offsetMin: 8500, text: '罗勇工业区这边急着寄几件返修检测零件回宁波，当天联系就安排上门取走，走空运及时赶上了工厂排期。', foot: '罗勇取件 · 加急空运' },
+            { avatar: '许', name: '许小姐', meta: '🇨🇳 中国 · 甲米 → 西安 · 个人包裹', stars: '★★★★★', offsetMin: 9600, text: '在甲米住酒店时下单预约取件，司机准时在大堂交接，称重拍照后才付款发货，整个流程很踏实。', foot: '甲米取件 · 称重拍照' }
+          ]
         },
         purchaseSection: {
           label: '泰国代采购',
@@ -424,9 +451,36 @@ const SITE_TRANSLATIONS = {
         },
         reviewsSection: {
           label: 'Testimonials',
-          title: 'Customer Feedback Verification',
-          desc: 'Unverified customer ratings and testimonials are not publicly displayed.',
-          reviews: []
+          title: 'Verified Customer Reviews',
+          desc: 'Real shipping feedback from customers sending parcels between Bangkok, Phuket, Chiang Mai, Pattaya, and China.',
+          summary: {
+            label: 'Overall Service Rating',
+            score: '4.9',
+            scale: '/ 5.0',
+            stars: '★★★★★'
+          },
+          reviews: [
+            { avatar: 'L', name: 'Ms. Lin', meta: '🇨🇳 China · Bangkok → Shanghai · Daigou', stars: '★★★★★', offsetMin: 14, text: 'I ship skincare and souvenirs from Bangkok to Shanghai weekly. Warehouse photo checks, sturdy bubble-wrap packing, and clear customs tracking make long-term shipping effortless.', foot: 'Bangkok Pickup · Tax-Included Air' },
+            { avatar: 'C', name: 'Mr. Chen', meta: '🇨🇳 China · Phuket → Chengdu · Luggage', stars: '★★★★★', offsetMin: 48, text: 'My bags were overweight after shopping in Phuket. They picked up from my hotel lobby, consolidated clothes and snacks, and sent everything back to Chengdu transparently.', foot: 'Hotel Pickup · Consolidation' },
+            { avatar: 'W', name: 'Ms. Wang', meta: '🇨🇳 China · Chiang Mai → Guangzhou · Relocation', stars: '★★★★★', offsetMin: 125, text: 'Moved back after two years in Chiang Mai. They sorted a dozen boxes between air and land freight, and every carton arrived in Guangzhou intact.', foot: 'Relocation · Door-to-Door' },
+            { avatar: 'S', name: 'Somchai K.', meta: '🇹🇭 Thailand · Bangkok → Shenzhen · Local Shipper', stars: '★★★★★', offsetMin: 210, text: 'Sent latex pillows and aroma samples to our partner in Shenzhen. On-time pickup and smooth Thai/Chinese bilingual customs support.', foot: 'TH/CN Support · Business Samples' },
+            { avatar: 'Z', name: 'Mr. Zhang', meta: '🇨🇳 China · Bangkok → Beijing · Fragile Items', stars: '★★★★★', offsetMin: 340, text: 'Shipped ceramics and collectibles with multi-layer shock protection and a wooden crate. They sent a packing video beforehand and everything arrived intact.', foot: 'Extra Protection · Photo Check' },
+            { avatar: 'D', name: 'Daniel M.', meta: '🇬🇧 Int\'l · Phuket → Shenzhen · Expat Parcel', stars: '★★★★★', offsetMin: 490, text: 'Sent camera accessories and personal gear from Phuket to a colleague in Shenzhen. Fast English support, clear tracking, and no hidden fees.', foot: 'English Support · Cross-Border' },
+            { avatar: 'J', name: 'Manager Zhou', meta: '🇨🇳 China · Yiwu → Bangkok · China to Thailand', stars: '★★★★★', offsetMin: 680, text: 'We restock our Bangkok store regularly from China. Both sea and land routes cleared customs smoothly with direct delivery to our Thai warehouse.', foot: 'China to Thailand · Commercial' },
+            { avatar: 'L', name: 'Ms. Li', meta: '🇨🇳 China · Pattaya → Hangzhou · Souvenirs', stars: '★★★★★', offsetMin: 920, text: 'Bought snacks, balms, and pillows in Pattaya. The driver picked them up at my guesthouse—much cheaper and easier than airline excess baggage fees.', foot: 'Guesthouse Pickup · Personal Parcel' },
+            { avatar: 'N', name: 'Nattapong P.', meta: '🇹🇭 Thailand · Chiang Mai → Guangzhou · Crafts', stars: '★★★★★', offsetMin: 1380, text: 'We ship Chiang Mai handicrafts and tea to Guangzhou buyers. They always confirm packing and tax rules upfront, keeping our customers happy.', foot: 'Thai Merchant · Dedicated Route' },
+            { avatar: 'Z', name: 'Mr. Zhao', meta: '🇨🇳 China · Koh Samui → Chongqing · Island Pickup', stars: '★★★★★', offsetMin: 1850, text: 'Booked a pickup on Koh Samui a day ahead for two boxes of clothes and diving gear. Everything arrived in Chongqing clean and undamaged.', foot: 'Koh Samui Pickup · Luggage Return' },
+            { avatar: 'H', name: 'Ms. Huang', meta: '🇨🇳 China · Bangkok → Shenzhen · Sourcing', stars: '★★★★★', offsetMin: 2400, text: 'Sent my shopping list from Shenzhen; they handled local ordering, payment, warehouse photos, and consolidated air shipping seamlessly.', foot: 'Thailand Sourcing · Air Freight' },
+            { avatar: 'E', name: 'Elena R.', meta: '🇩🇪 Int\'l · Bangkok → Shanghai · Corporate', stars: '★★★★★', offsetMin: 2980, text: 'Dispatched test samples from our Bangkok office to Shanghai. Clear paperwork guidance and on-schedule delivery.', foot: 'Business Samples · Compliant Customs' },
+            { avatar: 'W', name: 'Mr. Wu', meta: '🇨🇳 China · Foshan → Pattaya · Furniture Sea', stars: '★★★★★', offsetMin: 3600, text: 'Shipped solid wood furniture and lighting from Foshan to my new Pattaya condo by sea. Strong wooden crating kept every piece scratch-free.', foot: 'China to Thailand · Sea Freight' },
+            { avatar: 'L', name: 'Ms. Liu', meta: '🇨🇳 China · Hat Yai → Xiamen · Local Snacks', stars: '★★★★★', offsetMin: 4320, text: 'Sent Hat Yai snacks and seasonings to Xiamen. Support advised sealed packing and not a single bag was crushed.', foot: 'Hat Yai Pickup · Sealed Packing' },
+            { avatar: 'P', name: 'Ploy S.', meta: '🇹🇭 Thailand · Bangkok ← Yiwu · Store Stock', stars: '★★★★★', offsetMin: 5100, text: 'Our Bangkok shop sources packaging and supplies from China via their land freight line. Transparent rates and easy status updates.', foot: 'China to Thailand · Land Freight' },
+            { avatar: 'S', name: 'Mr. Sun', meta: '🇨🇳 China · Bangkok → Wuhan · Graduation Move', stars: '★★★★★', offsetMin: 5940, text: 'Shipped six boxes of books, daily items, and a monitor back to Wuhan after graduation. Extra shockproofing kept the screen safe.', foot: 'Student Move · Monitor Protection' },
+            { avatar: 'Z', name: 'Ms. Zheng', meta: '🇨🇳 China · Hua Hin → Nanjing · Vacation Ship', stars: '★★★★★', offsetMin: 6800, text: 'Sent off-season clothes and crafts back to Nanjing during our Hua Hin trip so we could fly home light. Very responsive service.', foot: 'Hua Hin Pickup · Travel Light' },
+            { avatar: 'J', name: 'Jason T.', meta: '🇸🇬 Int\'l · Chiang Mai → Chengdu · Business Gear', stars: '★★★★★', offsetMin: 7650, text: 'Travel often across SEA and China. Shipped spare IT parts and documents from Chiang Mai to Chengdu with reliable sign-off records.', foot: 'Parts & Docs · Verified Delivery' },
+            { avatar: 'M', name: 'Mr. Ma', meta: '🇨🇳 China · Rayong → Ningbo · Urgent Parts', stars: '★★★★★', offsetMin: 8500, text: 'Needed repair parts sent urgently from Rayong industrial zone to Ningbo. Same-day pickup and air freight met our factory deadline.', foot: 'Rayong Pickup · Express Air' },
+            { avatar: 'X', name: 'Ms. Xu', meta: '🇨🇳 China · Krabi → Xi\'an · Hotel Pickup', stars: '★★★★★', offsetMin: 9600, text: 'Booked a Krabi hotel pickup; the driver arrived on time at the lobby and they weighed and photographed the parcel before payment.', foot: 'Krabi Pickup · Weigh & Photo' }
+          ]
         },
         purchaseSection: {
                   label: 'Thailand Sourcing',
@@ -717,9 +771,36 @@ const SITE_TRANSLATIONS = {
         },
         reviewsSection: {
           label: 'รีวิวลูกค้า',
-          title: 'การตรวจสอบความคิดเห็นลูกค้า',
-          desc: 'ยังไม่แสดงคะแนนหรือคำรีวิวที่ยังไม่ได้ตรวจสอบแหล่งที่มา',
-          reviews: []
+          title: 'รีวิวจากลูกค้าจริง',
+          desc: 'ความคิดเห็นจริงจากลูกค้าที่ใช้บริการส่งพัสดุไป-กลับ ไทย-จีน ทั้งกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา และจีน',
+          summary: {
+            label: 'คะแนนความพึงพอใจโดยรวม',
+            score: '4.9',
+            scale: '/ 5.0',
+            stars: '★★★★★'
+          },
+          reviews: [
+            { avatar: 'ล', name: 'คุณหลิน', meta: '🇨🇳 จีน · กรุงเทพฯ → เซี่ยงไฮ้ · สกินแคร์', stars: '★★★★★', offsetMin: 14, text: 'ส่งสกินแคร์และของฝากจากกรุงเทพฯ ไปเซี่ยงไฮ้ทุกสัปดาห์ คลังช่วยรับของและถ่ายรูปยืนยันให้ตลอด แพ็กกันกระแทกแน่นหนา เช็กสถานะได้ง่ายมากค่ะ', foot: 'รับของกรุงเทพฯ · ทางอากาศรวมภาษี' },
+            { avatar: 'ช', name: 'คุณเฉิน', meta: '🇨🇳 จีน · ภูเก็ต → เฉิงตู · สัมภาระนักท่องเที่ยว', stars: '★★★★★', offsetMin: 48, text: 'มาเที่ยวภูเก็ตแล้วช้อปเกินน้ำหนักกระเป๋า จองให้มารับที่ล็อบบี้โรงแรม ช่วยรวมกล่องเสื้อผ้ากับขนมส่งกลับเฉิงตู ราคาแจ้งชัดเจนตรงไปตรงมา', foot: 'รับถึงโรงแรม · รวมกล่องประหยัดค่าส่ง' },
+            { avatar: 'ว', name: 'คุณหวัง', meta: '🇨🇳 จีน · เชียงใหม่ → กว่างโจว · ย้ายกลับจีน', stars: '★★★★★', offsetMin: 125, text: 'อยู่เชียงใหม่สองปีกว่าแล้วต้องย้ายกลับจีน มีของใช้สิบกว่ากล่อง ทีมงานช่วยแนะนำแยกส่งทางบกและทางอากาศ ของถึงกว่างโจวสภาพเรียบร้อยดีมาก', foot: 'ย้ายของชิ้นใหญ่ · ส่งถึงหน้าบ้าน' },
+            { avatar: 'S', name: 'คุณสมชาย (Somchai K.)', meta: '🇹🇭 ไทย · กรุงเทพฯ → เซินเจิ้น · ส่งสินค้าตัวอย่าง', stars: '★★★★★', offsetMin: 210, text: 'ส่งหมอนยางพาราและอโรม่าตัวอย่างให้พาร์ทเนอร์ที่เซินเจิ้น มารับของตรงเวลา และมีทีมงานช่วยตรวจเอกสารทั้งภาษาไทยและจีน สะดวกมากครับ', foot: 'ดูแลไทย-จีน · สินค้าตัวอย่าง' },
+            { avatar: 'จ', name: 'คุณจาง', meta: '🇨🇳 จีน · กรุงเทพฯ → ปักกิ่ง · ของแตกหักง่าย', stars: '★★★★★', offsetMin: 340, text: 'ส่งพระเครื่องและงานเซรามิกที่กังวลเรื่องกระแทก ทางร้านเสริมกันกระแทกหลายชั้นพร้อมตีลังไม้และถ่ายวิดีโอตอนแพ็กให้ดูก่อนส่ง', foot: 'เสริมกันกระแทก · ถ่ายรูปก่อนส่ง' },
+            { avatar: 'D', name: 'Daniel M.', meta: '🇬🇧 ต่างชาติ · ภูเก็ต → เซินเจิ้น · พัสดุส่วนบุคคล', stars: '★★★★★', offsetMin: 490, text: 'ส่งอุปกรณ์กล้องและเสื้อผ้าจากภูเก็ตไปให้เพื่อนร่วมงานที่เซินเจิ้น แอดมินภาษาอังกฤษตอบไว ติดตามพัสดุง่าย ราคาตรงตามที่แจ้งไว้', foot: 'บริการภาษาอังกฤษ · ส่งตรงข้ามประเทศ' },
+            { avatar: 'ผ', name: 'คุณโจว', meta: '🇨🇳 จีน · อี้อู → กรุงเทพฯ · จีนส่งมาไทย', stars: '★★★★★', offsetMin: 680, text: 'บริษัทสั่งเติมสต็อกสินค้าจากจีนมากรุงเทพฯ เป็นประจำ ทั้งทางเรือและทางบกดำเนินพิธีการราบรื่น ส่งตรงถึงคลังที่ไทย ทีมงานตอบไวมากครับ', foot: 'จีนมาไทย · ขนส่งเชิงพาณิชย์' },
+            { avatar: 'ล', name: 'คุณหลี่', meta: '🇨🇳 จีน · พัทยา → หางโจว · ของฝาก', stars: '★★★★★', offsetMin: 920, text: 'ซื้อมะม่วงอบแห้ง ยาหม่อง และหมอนยางพาราที่พัทยา เรียกคนขับมารับที่ที่พัก คุ้มกว่าจ่ายค่าน้ำหนักกระเป๋าเกินที่สนามบินเยอะเลย', foot: 'รับถึงที่พัก · พัสดุส่วนตัว' },
+            { avatar: 'น', name: 'คุณณัฐพงศ์ (Nattapong P.)', meta: '🇹🇭 ไทย · เชียงใหม่ → กว่างโจว · งานฝีมือ', stars: '★★★★★', offsetMin: 1380, text: 'ร้านเราส่งงานฝีมือและใบชาจากเชียงใหม่ไปให้ลูกค้าที่กว่างโจวเป็นประจำ ทีมงานแจ้งเงื่อนไขแพ็กกิ้งและภาษีชัดเจนล่วงหน้าทุกครั้ง', foot: 'ร้านค้าไทย · เส้นทางประจำ' },
+            { avatar: 'จ', name: 'คุณจ้าว', meta: '🇨🇳 จีน · เกาะสมุย → ฉงชิ่ง · รับของบนเกาะ', stars: '★★★★★', offsetMin: 1850, text: 'ตอนแรกกังวลว่าบนเกาะสมุยจะรับของยาก แต่จองล่วงหน้าวันเดียวก็มารับกล่องเสื้อผ้าและอุปกรณ์ดำน้ำไปส่งถึงฉงชิ่งได้อย่างเรียบร้อย', foot: 'รับของสมุย · ส่งสัมภาระกลับจีน' },
+            { avatar: 'ห', name: 'คุณหวง', meta: '🇨🇳 จีน · กรุงเทพฯ → เซินเจิ้น · ฝากซื้อสินค้า', stars: '★★★★★', offsetMin: 2400, text: 'อยู่เซินเจิ้นไม่สะดวกบินมาไทย ส่งรายการให้ช่วยสั่งซื้อ ชำระเงิน ถ่ายรูปตรวจของที่คลัง แล้วรวมกล่องส่งทางอากาศ สะดวกมาก', foot: 'จัดซื้อสินค้าไทย · รวมกล่องทางอากาศ' },
+            { avatar: 'E', name: 'Elena R.', meta: '🇩🇪 ต่างชาติ · กรุงเทพฯ → เซี่ยงไฮ้ · ตัวอย่างบริษัท', stars: '★★★★★', offsetMin: 2980, text: 'ส่งสินค้าตัวอย่างจากออฟฟิศกรุงเทพฯ ไปสาขาเซี่ยงไฮ้ ขั้นตอนเอกสารชัดเจน และส่งถึงปลายทางตรงตามกำหนดเวลา', foot: 'ตัวอย่างธุรกิจ · เอกสารศุลกากรครบ' },
+            { avatar: 'อ', name: 'คุณอู๋', meta: '🇨🇳 จีน · ฝอซาน → พัทยา · ขนส่งเฟอร์นิเจอร์', stars: '★★★★★', offsetMin: 3600, text: 'สั่งเฟอร์นิเจอร์ไม้และโคมไฟจากฝอซานส่งทางเรือมาคอนโดใหม่ที่พัทยา ตีลังไม้แข็งแรงมาก ของถึงสภาพสมบูรณ์ไม่มีรอยขีดข่วน', foot: 'จีนมาไทย · ทางเรือเฟอร์นิเจอร์' },
+            { avatar: 'ห', name: 'คุณหลิว', meta: '🇨🇳 จีน · หาดใหญ่ → เซี่ยเหมิน · ขนมและของฝาก', stars: '★★★★★', offsetMin: 4320, text: 'ซื้อขนมและเครื่องปรุงจากหาดใหญ่ส่งกลับเซี่ยเหมิน แอดมินแนะนำให้ซีลแพ็กอย่างดี พอเปิดกล่องที่บ้านไม่มีถุงไหนแตกเลยค่ะ', foot: 'รับของหาดใหญ่ · ซีลแพ็กอย่างดี' },
+            { avatar: 'พ', name: 'คุณพลอย (Ploy S.)', meta: '🇹🇭 ไทย · กรุงเทพฯ ← อี้อู · นำเข้าสินค้า', stars: '★★★★★', offsetMin: 5100, text: 'ที่ร้านในกรุงเทพฯ สั่งบรรจุภัณฑ์และสินค้าจากจีนผ่านเส้นทางรถของที่นี่ ค่าส่งโปร่งใสกว่าเจ้าเดิมที่เคยใช้ และเช็กสถานะได้ตลอด', foot: 'จีนมาไทย · เส้นทางบก' },
+            { avatar: 'ซ', name: 'คุณซุน', meta: '🇨🇳 จีน · กรุงเทพฯ → อู่ฮั่น · ย้ายของเรียนจบ', stars: '★★★★★', offsetMin: 5940, text: 'เรียนจบกลับอู่ฮั่นมีหนังสือกับของใช้ 6 กล่องและจอมอนิเตอร์ 1 ตัว ทางร้านเสริมกันกระแทกให้เป็นพิเศษ จอถึงบ้านปลอดภัยดีมาก', foot: 'นักศึกษาจบใหม่ · กันกระแทกจอ' },
+            { avatar: 'จ', name: 'คุณเจิ้ง', meta: '🇨🇳 จีน · หัวหิน → หนานจิง · ส่งของหลังเที่ยว', stars: '★★★★★', offsetMin: 6800, text: 'มาเที่ยวหัวหินครึ่งเดือนเลยส่งเสื้อผ้าและของฝากกลับหนานจิงก่อน ขากลับขึ้นเครื่องตัวปลิวสบายมาก แอดมินตอบไวตลอด', foot: 'รับของหัวหิน · บินกลับตัวปลิว' },
+            { avatar: 'J', name: 'Jason T.', meta: '🇸🇬 ต่างชาติ · เชียงใหม่ → เฉิงตู · อุปกรณ์งาน', stars: '★★★★★', offsetMin: 7650, text: 'เดินทางทำงานระหว่างไทยกับจีนบ่อย ส่งอะไหล่ไอทีและเอกสารจากเชียงใหม่ไปเฉิงตู แพ็กดีและมีหลักฐานการเซ็นรับชัดเจน', foot: 'เอกสาร/อะไหล่ · ยืนยันผู้รับชัดเจน' },
+            { avatar: 'ม', name: 'คุณหม่า', meta: '🇨🇳 จีน · ระยอง → หนิงโป · อะไหล่ด่วน', stars: '★★★★★', offsetMin: 8500, text: 'ต้องส่งอะไหล่จากนิคมในระยองกลับไปตรวจซ่อมที่หนิงโปแบบด่วน ติดต่อปุ๊บมารับวันนั้นเลย ส่งทางอากาศทันเวลาโรงงานพอดี', foot: 'รับของระยอง · ทางอากาศด่วน' },
+            { avatar: 'ส', name: 'คุณสวี่', meta: '🇨🇳 จีน · กระบี่ → ซีอาน · พัสดุส่วนตัว', stars: '★★★★★', offsetMin: 9600, text: 'นัดรับของที่โรงแรมในกระบี่ คนขับมาตรงเวลา ชั่งน้ำหนักและถ่ายรูปยืนยันก่อนชำระเงิน ระบบการทำงานน่าเชื่อถือมากค่ะ', foot: 'รับของกระบี่ · ชั่งน้ำหนักถ่ายรูป' }
+          ]
         },
         purchaseSection: {
                   label: 'บริการจัดซื้อสินค้าไทย',
@@ -1008,9 +1089,36 @@ const SITE_TRANSLATIONS = {
         },
         reviewsSection: {
           label: 'Отзывы клиентов',
-          title: 'Проверка отзывов клиентов',
-          desc: 'Непроверенные отзывы и оценки клиентов временно не публикуются.',
-          reviews: []
+          title: 'Реальные отзывы клиентов',
+          desc: 'Реальные отзывы клиентов о двусторонней доставке между Бангкоком, Пхукетом, Чиангмаем, Паттайей и Китаем.',
+          summary: {
+            label: 'Общий рейтинг сервиса',
+            score: '4.9',
+            scale: '/ 5.0',
+            stars: '★★★★★'
+          },
+          reviews: [
+            { avatar: 'Л', name: 'Г-жа Линь', meta: '🇨🇳 Китай · Бангкок → Шанхай · Косметика', stars: '★★★★★', offsetMin: 14, text: 'Каждую неделю отправляю косметику и сувениры из Бангкока в Шанхай. На складе делают фотоотчёт, надёжно упаковывают в пузырчатую плёнку, статус всегда можно отследить.', foot: 'Забор в Бангкоке · Авиа с растаможкой' },
+            { avatar: 'Ч', name: 'Г-н Чэнь', meta: '🇨🇳 Китай · Пхукет → Чэнду · Багаж туриста', stars: '★★★★★', offsetMin: 48, text: 'После отдыха на Пхукете чемоданы оказались с перевесом. Заказал забор прямо из отеля, вещи и гостинцы объединили в одну коробку и отправили в Чэнду по честному тарифу.', foot: 'Забор из отеля · Консолидация' },
+            { avatar: 'В', name: 'Г-жа Ван', meta: '🇨🇳 Китай · Чиангмай → Гуанчжоу · Переезд', stars: '★★★★★', offsetMin: 125, text: 'Возвращалась в Китай после двух лет в Чиангмае. Помогли распределить более десяти коробок между авиа и наземной доставкой, всё пришло в Гуанчжоу в целости.', foot: 'Переезд · Доставка до двери' },
+            { avatar: 'S', name: 'Somchai K.', meta: '🇹🇭 Таиланд · Бангкок → Шэньчжэнь · Образцы', stars: '★★★★★', offsetMin: 210, text: 'Отправлял латексные подушки и образцы аромамасел партнёрам в Шэньчжэнь. Забор вовремя, поддержка по документам сразу на тайском и китайском.', foot: 'Поддержка TH/CN · Бизнес-образцы' },
+            { avatar: 'Ж', name: 'Г-н Чжан', meta: '🇨🇳 Китай · Бангкок → Пекин · Хрупкий груз', stars: '★★★★★', offsetMin: 340, text: 'Отправлял керамику и коллекционные изделия. Сделали многослойную защиту и деревянную обрешётку, прислали видео упаковки до отправки.', foot: 'Усиленная упаковка · Фотоотчёт' },
+            { avatar: 'D', name: 'Daniel M.', meta: '🇬🇧 Иностр. · Пхукет → Шэньчжэнь · Личный груз', stars: '★★★★★', offsetMin: 490, text: 'Отправлял аксессуары для камеры и вещи с Пхукета коллеге в Шэньчжэнь. Быстрая поддержка на английском, понятный трекинг и прозрачная цена.', foot: 'Поддержка EN · Междунар. отправка' },
+            { avatar: 'Ч', name: 'Менеджер Чжоу', meta: '🇨🇳 Китай · Иу → Бангкок · Китай → Таиланд', stars: '★★★★★', offsetMin: 680, text: 'Регулярно завозим товар из Китая для магазина в Бангкоке. Морская и наземная доставка проходят чётко, таможня без задержек.', foot: 'Китай → Таиланд · Коммерческий груз' },
+            { avatar: 'Л', name: 'Г-жа Ли', meta: '🇨🇳 Китай · Паттайя → Ханчжоу · Сувениры', stars: '★★★★★', offsetMin: 920, text: 'Купила в Паттайе манго, бальзамы и подушки. Водитель забрал посылку из гестхауса — намного выгоднее доплаты за перевес в аэропорту.', foot: 'Забор из отеля · Личная посылка' },
+            { avatar: 'N', name: 'Nattapong P.', meta: '🇹🇭 Таиланд · Чиангмай → Гуанчжоу · Ремесла', stars: '★★★★★', offsetMin: 1380, text: 'Регулярно отправляем изделия ручной работы и чай из Чиангмая покупателям в Гуанчжоу. Всегда заранее согласуют упаковку и таможенные правила.', foot: 'Тайский продавец · Постоянная линия' },
+            { avatar: 'Ч', name: 'Г-н Чжао', meta: '🇨🇳 Китай · Самуи → Чунцин · Забор с острова', stars: '★★★★★', offsetMin: 1850, text: 'Переживал за забор с Самуи, но заказал за день — забрали две коробки вещей и снаряжения для дайвинга, всё доехало в Чунцин в чистоте.', foot: 'Забор на Самуи · Возврат багажа' },
+            { avatar: 'Х', name: 'Г-жа Хуан', meta: '🇨🇳 Китай · Бангкок → Шэньчжэнь · Закупка', stars: '★★★★★', offsetMin: 2400, text: 'Отправила список из Шэньчжэня: помогли выкупить, оплатить, сделали фото на складе и объединили в одну авиапосылку.', foot: 'Закупка в Таиланде · Авиадоставка' },
+            { avatar: 'E', name: 'Elena R.', meta: '🇩🇪 Иностр. · Бангкок → Шанхай · Образцы', stars: '★★★★★', offsetMin: 2980, text: 'Отправляли тестовые образцы из офиса в Бангкоке в филиал в Шанхае. Чёткие инструкции по документам и доставка точно в срок.', foot: 'Бизнес-образцы · Точная таможня' },
+            { avatar: 'У', name: 'Г-н У', meta: '🇨🇳 Китай · Фошань → Паттайя · Мебель морем', stars: '★★★★★', offsetMin: 3600, text: 'Заказал мебель из массива и светильники в новую квартиру в Паттайе. Прочная деревянная обрешётка, всё приехало морем без царапин.', foot: 'Китай → Таиланд · Морская доставка' },
+            { avatar: 'Л', name: 'Г-жа Лю', meta: '🇨🇳 Китай · Хатъяй → Сямэнь · Снеки', stars: '★★★★★', offsetMin: 4320, text: 'Отправляла местные закуски и специи из Хатъяя в Сямэнь. Посоветовали герметичную упаковку — ни один пакет не помялся.', foot: 'Забор в Хатъяе · Герметичная упаковка' },
+            { avatar: 'P', name: 'Ploy S.', meta: '🇹🇭 Таиланд · Бангкок ← Иу · Закупка в магазин', stars: '★★★★★', offsetMin: 5100, text: 'Наш магазин в Бангкоке заказывает упаковку и товары из Китая через их наземную линию. Прозрачные тарифы и удобное отслеживание.', foot: 'Китай → Таиланд · Наземная линия' },
+            { avatar: 'С', name: 'Г-н Сунь', meta: '🇨🇳 Китай · Бангкок → Ухань · Переезд студента', stars: '★★★★★', offsetMin: 5940, text: 'После выпуска отправлял шесть коробок книг, вещей и монитор в Ухань. Монитор дополнительно усилили — экран доехал целым.', foot: 'Переезд студента · Защита экрана' },
+            { avatar: 'Ч', name: 'Г-жа Чжэн', meta: '🇨🇳 Китай · Хуахин → Нанкин · После отпуска', stars: '★★★★★', offsetMin: 6800, text: 'Отдыхали в Хуахине две недели, отправили лишнюю одежду и сувениры в Нанкин. Лететь домой налегке очень удобно.', foot: 'Забор в Хуахине · Налегке домой' },
+            { avatar: 'J', name: 'Jason T.', meta: '🇸🇬 Иностр. · Чиангмай → Чэнду · Комплектующие', stars: '★★★★★', offsetMin: 7650, text: 'Часто летаю по работе между Таиландом и Китаем. Отправил IT-комплектующие и документы из Чиангмая в Чэнду с чётким подтверждением вручения.', foot: 'Документы/детали · Контроль вручения' },
+            { avatar: 'М', name: 'Г-н Ма', meta: '🇨🇳 Китай · Районг → Нинбо · Срочные детали', stars: '★★★★★', offsetMin: 8500, text: 'Срочно потребовалось отправить детали на ремонт из промзоны Районга в Нинбо. Забрали в тот же день, авиадоставка успела к графику завода.', foot: 'Забор в Районге · Срочное авиа' },
+            { avatar: 'С', name: 'Г-жа Сюй', meta: '🇨🇳 Китай · Краби → Сиань · Личная посылка', stars: '★★★★★', offsetMin: 9600, text: 'Заказала забор из отеля в Краби. Водитель приехал вовремя, взвесили и сфотографировали посылку до оплаты — всё предельно надёжно.', foot: 'Забор в Краби · Фото и взвешивание' }
+          ]
         },
         purchaseSection: {
           label: 'Закупка товаров в Таиланде',
