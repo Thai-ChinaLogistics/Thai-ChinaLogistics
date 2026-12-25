@@ -9137,6 +9137,7 @@ html[data-lang="th"] #cargo .cargo-card{
 <button class="social-btn wechat" data-lead-contact="wechat" data-label="微信" data-social-key="wechat" title="WeChat QR" type="button">
 <img alt="微信" class="social-logo-img" src="seo-inline/wechat-icon.png"/>
 </button>
+<button class="social-btn inquiry" id="inquirySideBtn" data-label="立即询价" title="立即询价" aria-label="立即询价" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 3.6 20.4 11.4a2 2 0 0 1 0 2.8l-6.2 6.2a2 2 0 0 1-2.8 0L3.6 12.6A2 2 0 0 1 3 11.2V5a2 2 0 0 1 2-2h6.2a2 2 0 0 1 1.4.6Z"/><circle cx="7.5" cy="7.5" r="1.3" fill="currentColor" stroke="none"/><path d="m9 15 6-6"/><circle cx="9.2" cy="9.2" r=".8" fill="currentColor" stroke="none"/><circle cx="14.8" cy="14.8" r=".8" fill="currentColor" stroke="none"/></svg></button>
 </div>
 <div class="wechat-modal" id="wechatModal" onclick="closeWechatModal(event)">
 <div class="wechat-modal-card">
@@ -12030,14 +12031,13 @@ body section .container .section-title p{margin-top:12px!important}
 <style id="inquiry-popup">
 #contact{display:none!important}
 #inquiryModal #contact{display:block!important}
-#inquirySideBtn{position:fixed;right:0;top:42%;z-index:9998;background:linear-gradient(180deg,#0a7a7a,#062a4a);color:#fff;border:0;border-radius:14px 0 0 14px;padding:18px 12px;font-size:17px;font-weight:800;writing-mode:vertical-rl;letter-spacing:3px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.right-social-bar #inquirySideBtn{background:linear-gradient(135deg,#0a7a7a,#062a4a)!important;color:#fff;overflow:visible!important}.right-social-bar #inquirySideBtn svg{width:30px;height:30px;display:block}
 #inquiryModal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(3,20,40,.62);overflow:auto;padding:48px 16px;box-sizing:border-box}
 #inquiryModal.open{display:flex;align-items:center;justify-content:center}
 .inquiry-box{width:min(860px,100%);max-width:860px;max-height:calc(100vh - 96px);margin:auto;background:#fff;border-radius:22px;overflow:auto;position:relative;box-sizing:border-box}
 #inquiryClose{position:absolute;right:14px;top:10px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#eef4fb;font-size:22px;cursor:pointer}
-@media(max-width:760px){#inquiryModal{padding:20px 12px}.inquiry-box{max-height:calc(100vh - 40px)}#inquirySideBtn{top:auto;bottom:0;left:0;right:0;width:100%;writing-mode:horizontal-tb;border-radius:0;padding:16px;letter-spacing:1px}}
+@media(max-width:760px){#inquiryModal{padding:20px 12px}.inquiry-box{max-height:calc(100vh - 40px)}}
 </style>
-<button id="inquirySideBtn" type="button">立即询价</button>
 <div id="inquiryModal" role="dialog" aria-modal="true"><div class="inquiry-box"><button id="inquiryClose" type="button" aria-label="关闭">×</button><div id="inquiryBody"></div></div></div>
 <script>
 (function(){var c=document.getElementById('contact'),m=document.getElementById('inquiryModal'),b=document.getElementById('inquiryBody');if(c&&b)b.appendChild(c);
