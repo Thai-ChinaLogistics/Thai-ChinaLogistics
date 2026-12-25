@@ -12038,13 +12038,13 @@ body section .container .section-title p{margin-top:12px!important}
 <style id="inquiry-popup">
 #contact{display:none!important}
 #inquiryModal #contact{display:block!important}
-.right-social-bar #inquirySideBtn{background:linear-gradient(135deg,#ffb020,#f97316)!important;color:#fff;overflow:visible!important;flex-direction:column;gap:0;-webkit-tap-highlight-color:transparent;outline:none}.right-social-bar #inquirySideBtn svg{width:30px!important;height:30px!important;display:block;flex:none}.right-social-bar #inquirySideBtn::after{display:none!important;content:none!important}
+.right-social-bar #inquirySideBtn{background:linear-gradient(135deg,#ffb020,#f97316)!important;color:#fff;overflow:visible!important;flex-direction:column;gap:0;-webkit-tap-highlight-color:transparent;outline:none}.right-social-bar #inquirySideBtn svg{width:40px!important;height:40px!important;display:block;flex:none}.right-social-bar #inquirySideBtn::after{display:none!important;content:none!important}
 #inquiryModal{display:none;position:fixed;inset:0;z-index:20000!important;background:rgba(3,20,40,.62);overflow:auto;padding:48px 16px;box-sizing:border-box}
 #inquiryModal.open{display:flex;align-items:center;justify-content:center}
 .inquiry-box{width:min(860px,100%);max-width:860px;max-height:calc(100dvh - 96px);margin:auto;flex:none;background:#fff;border-radius:22px;overflow:auto;position:relative;box-sizing:border-box}
-.footer-grid{grid-template-columns:1.25fr repeat(4,1fr)!important;gap:28px!important}
-@media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,1fr)!important}}
-@media(max-width:560px){.footer-grid{grid-template-columns:1fr!important}}
+footer .footer-grid{grid-template-columns:1.25fr repeat(4,1fr)!important;gap:28px!important}
+@media(max-width:900px){footer .footer-grid{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:560px){footer .footer-grid{grid-template-columns:1fr!important}}
 .contact-split{display:flex!important;flex-direction:column;gap:10px}
 #contactType{display:none!important}
 .contact-icons{display:flex;gap:8px;align-items:center;flex-wrap:nowrap}
@@ -12053,7 +12053,7 @@ body section .container .section-title p{margin-top:12px!important}
 .contact-icon-btn:hover{opacity:.85;transform:translateY(-2px)}
 .contact-icon-btn.selected{opacity:1;filter:none;border-color:#0a7a7a;box-shadow:0 8px 20px rgba(10,122,122,.35);transform:scale(1.06)}
 #inquiryClose{position:absolute;right:14px;top:10px;z-index:2;width:40px;height:40px;border:0;border-radius:50%;background:#eef4fb;font-size:22px;cursor:pointer}
-@media(max-width:760px){#inquiryModal{padding:20px 12px}.inquiry-box{max-height:calc(100vh - 40px)}}
+@media(max-width:760px){#inquiryModal{padding:20px 12px}.inquiry-box{max-height:calc(100vh - 40px)}.right-social-bar #inquirySideBtn svg{width:32px!important;height:32px!important}}
 </style>
 <div id="inquiryModal" role="dialog" aria-modal="true"><div class="inquiry-box"><button id="inquiryClose" type="button" aria-label="关闭">×</button><div id="inquiryBody"></div></div></div>
 <script>
