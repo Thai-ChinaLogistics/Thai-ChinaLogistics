@@ -6939,7 +6939,7 @@ footer h4,
         box-shadow: 0 24px 60px rgba(33,67,122,.13);
       }
     }
-</style>
+@keyframes caseScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}</style>
 <style id="cargo-title-final-fix">
 /* v46 cargo title final fix: Chinese titles stay on one line; English/Thai wrap cleanly */
 #cargo .grid,
@@ -8458,7 +8458,7 @@ html[data-lang="th"] #cargo .cargo-card{
 </section>
 <section class="section-dark" id="reviews">
 <div class="container">
-<h2>客户常寄案例</h2><div style="display:flex;gap:16px;overflow-x:auto;padding:16px 0">
+<h2>客户常寄案例</h2><div style="display:flex;gap:16px;overflow:hidden;padding:16px 0;animation:caseScroll 18s linear infinite">
 <div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🧳 搬家行李<br>全泰国上门取件，合箱打包寄回中国。</div>
 <div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🛍️ 代购美妆<br>防震保护，物流跟踪可查。</div>
 <div style="min-width:280px;background:#fff;color:#111;border-radius:16px;padding:20px">🍍 美食特产<br>密封打包，个人包裹也可寄。</div>
