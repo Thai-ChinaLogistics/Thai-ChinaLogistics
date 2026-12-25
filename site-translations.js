@@ -40,12 +40,16 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: '微信' },
           { value: 'whatsapp', label: 'WhatsApp' },
-          { value: 'facebook', label: 'Facebook' }
+          { value: 'facebook', label: 'Facebook' },
+          { value: 'email', label: 'อีเมล' },
+          { value: 'email', label: 'Email' },
+          { value: 'email', label: '邮件' }
         ],
         contactPlaceholders: {
           wechat: '请输入您的微信号',
           whatsapp: '请输入您的 WhatsApp 号码',
-          facebook: '请输入您的 Facebook 账号'
+          facebook: '请输入您的 Facebook 账号',
+          email: '请输入您的邮箱地址'
         },
         customPlaceholders: {
           city: '请输入所在城市或详细地址',
@@ -365,7 +369,8 @@ const SITE_TRANSLATIONS = {
         contactPlaceholders: {
           wechat: 'Enter your WeChat ID',
           whatsapp: 'Enter your WhatsApp number',
-          facebook: 'Enter your Facebook account'
+          facebook: 'Enter your Facebook account',
+          email: 'Enter your email address'
         },
         customPlaceholders: {
           city: 'Enter your city or detailed address',
@@ -685,7 +690,8 @@ const SITE_TRANSLATIONS = {
         contactPlaceholders: {
           wechat: 'กรอก WeChat ID ของคุณ',
           whatsapp: 'กรอกหมายเลข WhatsApp ของคุณ',
-          facebook: 'กรอกบัญชี Facebook ของคุณ'
+          facebook: 'กรอกบัญชี Facebook ของคุณ',
+          email: 'กรอกอีเมลของคุณ'
         },
         customPlaceholders: {
           city: 'กรอกเมืองหรือที่อยู่โดยละเอียด',
@@ -1000,12 +1006,14 @@ const SITE_TRANSLATIONS = {
         contactTypeOptions: [
           { value: 'wechat', label: 'WeChat'},
           { value: 'whatsapp', label: 'WhatsApp'},
-          { value: 'facebook', label: 'Facebook'}
+          { value: 'facebook', label: 'Facebook'},
+          { value: 'email', label: 'Эл. почта'}
         ],
         contactPlaceholders: {
           wechat: 'Введите ваш WeChat ID',
           whatsapp: 'Введите ваш номер WhatsApp',
-          facebook: 'Введите ваш аккаунт Facebook'
+          facebook: 'Введите ваш аккаунт Facebook',
+          email: 'Введите ваш адрес эл. почты'
         },
         customPlaceholders: {
           city: 'Введите город или подробный адрес',
