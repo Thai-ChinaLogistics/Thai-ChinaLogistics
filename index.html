@@ -3818,7 +3818,6 @@ footer h4,
   
     /* ===== v33 final fixes ===== */
 
-    /* 客户案例：去掉旋转跑马灯效果，只保留轻微悬停 */
     .case-card::before,
     .case-card:hover::before {
       animation: none !important;
@@ -8138,7 +8137,6 @@ html[data-lang="th"] #cargo .cargo-card{
 <a href="#price" id="navPrice">价格时效</a>
 <a href="#clearance" id="navClearance">清关税费</a>
 <a href="#purchase" id="navPickup">泰国商品采购</a>
-<a href="#cases" id="navCases">客户案例</a>
 <a href="#reviews" id="navReviews">客户反馈</a>
 <a href="#faq" id="navFaq">常见问题</a>
 <a class="nav-cta" data-lead-contact="whatsapp" href="https://api.whatsapp.com/send?phone=66839769828&amp;text=%E6%82%A8%E5%A5%BD%EF%BC%8C%E5%92%A8%E8%AF%A2%E6%B3%B0%E5%9B%BD%E5%8F%91%E8%B4%A7%E5%88%B0%E4%B8%AD%E5%9B%BD%EF%BC%8C%E8%AF%B7%E9%97%AE%E6%98%AF%E4%BB%80%E4%B9%88%E6%B5%81%E7%A8%8B%E5%91%A2%EF%BC%9F" id="navCta" rel="noopener" target="_blank">立即询价</a>
@@ -8565,37 +8563,6 @@ html[data-lang="th"] #cargo .cargo-card{
 </div>
 </div>
 </section>
-<section id="cases">
-<div class="container">
-<div class="section-title">
-<div class="label">Customer Cases</div>
-<h2>客户案例</h2>
-<p>不同客户、不同货物、不同目的地，我们提供对应的运输与清关建议。</p>
-</div>
-<div class="grid grid-4">
-<div class="case-card">
-<h3>游客行李寄回中国</h3>
-<div class="case-meta"><span>普吉岛</span><span>酒店取件</span><span>游客行李</span></div>
-<p>客户在普吉岛旅游购物较多，行李超重，选择酒店上门取件，将衣服、零食和伴手礼寄回中国家中。</p>
-</div>
-<div class="case-card">
-<h3>代购客户长期发货</h3>
-<div class="case-meta"><span>曼谷</span><span>每周多批</span><span>美妆食品</span></div>
-<p>长期采购泰国护肤品、食品、佛牌等商品，需要稳定寄往中国，提供收货、拍照、打包和对账服务。</p>
-</div>
-<div class="case-card">
-<h3>高价值中古包运输</h3>
-<div class="case-meta"><span>高价值</span><span>加固包装</span><span>资料审核</span></div>
-<p>客户购买中古奢侈品，需要更细致包装和清关建议，发货前进行拍照确认和资料审核。</p>
-</div>
-<div class="case-card">
-<h3>企业样品运输</h3>
-<div class="case-meta"><span>企业客户</span><span>商业样品</span><span>正规资料</span></div>
-<p>企业客户从泰国寄商业样品至中国公司，协助整理资料并提供运输与清关建议。</p>
-</div>
-</div>
-</div>
-</section>
 <section class="section-dark" id="reviews">
 <div class="container">
 <div class="reviews-header-row">
@@ -8828,16 +8795,15 @@ html[data-lang="th"] #cargo .cargo-card{
 </div>
 <div>
 <h4 id="footerClientsTitle">客户类型</h4>
-<a href="#cases" id="footerClient1">企业客户</a>
-<a href="#cases" id="footerClient2">代购客户</a>
-<a href="#cases" id="footerClient3">旅居留学</a>
-<a href="#cases" id="footerClient4">出口贸易</a>
+<a href="#services" id="footerClient1">企业客户</a>
+<a href="#services" id="footerClient2">代购客户</a>
+<a href="#services" id="footerClient3">旅居留学</a>
+<a href="#services" id="footerClient4">出口贸易</a>
 </div>
 <div>
 <h4 id="footerQuickTitle">快速入口</h4>
 <a href="#price" id="footerQuick1">价格时效</a>
 <a href="#faq" id="footerQuick2">常见问题</a>
-<a href="#cases" id="footerQuick3">客户案例</a>
 <a href="#about" id="footerQuick4">关于我们</a>
 </div>
 <div>
@@ -9380,7 +9346,6 @@ html[data-lang="th"] #cargo .cargo-card{
       fitCardTextWithin('#services .service-card', 'h3', 'p');
       fitCardTextWithin('#advantages .feature-card', 'h3', 'p');
       fitCardTextWithin('#price .price-card', 'h3', 'p');
-      fitCardTextWithin('#cases .case-card', 'h3', 'p');
       fitCardTextWithin('#transport .transport-card', 'h3', 'p');
     }
 
@@ -9695,23 +9660,6 @@ html[data-lang="th"] #cargo .cargo-card{
       });
     }
 
-    function setCasesSection(data) {
-      setSectionHeading('cases', data);
-      const cards = document.querySelectorAll('#cases .case-card');
-      cards.forEach((card, idx) => {
-        const item = data?.cards?.[idx];
-        if (!item) return;
-        const h3 = card.querySelector('h3');
-        const p = card.querySelector('p');
-        if (h3) h3.textContent = item.title;
-        if (p) p.textContent = item.desc;
-        const metas = card.querySelectorAll('.case-meta span');
-        metas.forEach((meta, metaIdx) => {
-          if (item.meta?.[metaIdx]) meta.textContent = item.meta[metaIdx];
-        });
-      });
-    }
-
     function setFaqSection(data) {
       setSectionHeading('faq', data);
       const items = document.querySelectorAll('#faq .faq-item');
@@ -9824,7 +9772,7 @@ html[data-lang="th"] #cargo .cargo-card{
       if (t.metaTitle) document.title = t.metaTitle;
       if (t.metaDesc) { const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', t.metaDesc); }
       setText('brandSubtitle', t.brandSubtitle);
-      ['navTransport','navServices','navPrice','navClearance','navPickup','navCases','navReviews','navFaq','navCta'].forEach((id, idx) => setText(id, t.nav[idx]));
+      ['navTransport','navServices','navPrice','navClearance','navPickup','navReviews','navFaq','navCta'].forEach((id, idx) => setText(id, t.nav[idx]));
       setText('heroEyebrow', t.heroEyebrow);
       setText('heroAirTitle', t.heroMain);
       setText('heroLandTitle', t.heroSub);
@@ -9874,7 +9822,6 @@ html[data-lang="th"] #cargo .cargo-card{
       setPriceDetailsRobust(t.priceSection);
 
       setClearanceSection(t.clearanceSection);
-      setCasesSection(t.casesSection);
       setFaqSection(t.faqSection);
       setText('directAnswerTitle', t.directAnswer.title);
       setText('directAnswerBody', t.directAnswer.body);
@@ -9888,7 +9835,7 @@ html[data-lang="th"] #cargo .cargo-card{
         setText('footerClientsTitle', t.footer.clientsTitle);
         ['footerClient1','footerClient2','footerClient3','footerClient4'].forEach((id, idx) => setText(id, t.footer.clients[idx]));
         setText('footerQuickTitle', t.footer.quickTitle);
-        ['footerQuick1','footerQuick2','footerQuick3','footerQuick4'].forEach((id, idx) => setText(id, t.footer.quick[idx]));
+        ['footerQuick1','footerQuick2','footerQuick4'].forEach((id, idx) => setText(id, t.footer.quick[idx]));
         setText('copyrightLeft', t.footer.copyrightLeft);
         setText('copyrightRight', t.footer.copyrightRight);
       }
@@ -12025,6 +11972,9 @@ body section .container .section-title,body section[id] .container .section-titl
 body section .container .section-title .label,body section .container .section-title h2,body section .container .section-title p,body section[id] .container .section-title .label,body section[id] .container .section-title h2,body section[id] .container .section-title p{display:block!important;width:auto!important;max-width:980px!important;margin-left:0!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important;text-align:left!important}
 body section .container .section-title h2{margin-top:0!important}
 body section .container .section-title p{margin-top:12px!important}
+</style>
+<style id="card-title-left-align-final">
+body #process.process-flow-section .step h3,body #cargo.cargo-types-section .cargo-card h3{text-align:left!important;margin-left:0!important;margin-right:0!important}
 </style>
 <style id="inquiry-popup">
 #contact{display:none!important}

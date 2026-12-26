@@ -9,7 +9,7 @@ const SITE_TRANSLATIONS = {
         metaTitle: '泰国寄中国｜泰中物流、上门取件与门到门方案',
         metaDesc: '泰国寄中国，空运5–7天、陆运10–15天，全泰国上门取件，按物品和运输方式逐票报价。泰中物流提供泰国发中国、中国发泰国双向门到门物流。',
         brandSubtitle: '泰国发中国 · 中国发泰国双向物流一站式服务',
-        nav: ['运输方式','服务项目','价格时效','清关税费','泰国商品采购','客户案例','客户反馈','常见问题','立即询价'],
+        nav: ['运输方式','服务项目','价格时效','清关税费','泰国商品采购','客户反馈','常见问题','立即询价'],
         heroEyebrow: '泰国 ↔ 中国 门到门双向跨境物流',
         heroMain: '泰国发中国',
         heroSub: '中国发泰国双向物流',
@@ -259,17 +259,6 @@ const SITE_TRANSLATIONS = {
             }
           ]
         },
-        casesSection: {
-          label: '客户案例',
-          title: '客户案例',
-          desc: '不同客户、不同货物、不同目的地，我们提供对应的运输与清关建议。',
-          cards: [
-            { title: '游客行李寄回中国', meta: ['普吉岛','酒店取件','游客行李'], desc: '客户在普吉岛旅游购物较多，行李超重，选择酒店上门取件，将衣服、零食和伴手礼寄回中国家中。' },
-            { title: '代购客户长期发货', meta: ['曼谷','每周多批','美妆食品'], desc: '长期采购泰国护肤品、食品、佛牌等商品，需要稳定寄往中国，提供收货、拍照、打包和对账服务。' },
-            { title: '高价值中古包运输', meta: ['高价值','加固包装','资料审核'], desc: '客户购买中古奢侈品，需要更细致包装和清关建议，发货前进行拍照确认和资料审核。' },
-            { title: '企业样品运输', meta: ['企业客户','商业样品','正规资料'], desc: '企业客户从泰国寄商业样品至中国公司，协助整理资料并提供运输与清关建议。' }
-          ]
-        },
         faqSection: {
           label: '常见问题',
           title: '常见问题',
@@ -312,7 +301,7 @@ const SITE_TRANSLATIONS = {
           clientsTitle: '客户类型',
           clients: ['企业客户','代购客户','旅居留学','出口贸易'],
           quickTitle: '快速入口',
-          quick: ['价格时效','常见问题','客户案例','关于我们'],
+          quick: ['价格时效','常见问题','关于我们'],
           copyrightLeft: '© 2026 Thai-China Logistics. All Rights Reserved.',
           copyrightRight: '跨境运输涉及海关监管，最终清关结果以海关实际审核为准。'
         },
@@ -333,7 +322,7 @@ const SITE_TRANSLATIONS = {
         metaTitle: 'Thailand-China Two-Way Logistics | Air & Land Door-to-Door Shipping',
         metaDesc: 'Thailand to China shipping, air 5–7 days, land 10–15 days, pickup across Thailand, quoted per shipment based on the goods and transport mode. Two-way Thailand–China door-to-door logistics.',
         brandSubtitle: 'Thailand-China Two-Way One-Stop Logistics Service',
-        nav: ['Transport','Services','Price & Time','Customs','Thailand Sourcing','Cases','Reviews','FAQ','Get Quote'],
+        nav: ['Transport','Services','Price & Time','Customs','Thailand Sourcing','Reviews','FAQ','Get Quote'],
         heroEyebrow: 'Thailand ↔ China Door-to-Door Logistics',
         heroMain: 'Thailand to China Shipping',
         heroSub: 'China to Thailand Two-Way Logistics',
@@ -580,17 +569,6 @@ const SITE_TRANSLATIONS = {
             }
           ]
         },
-        casesSection: {
-          label: 'Customer Cases',
-          title: 'Customer Cases',
-          desc: 'Different customers, different cargo and different destinations all require tailored shipping and customs advice.',
-          cards: [
-            { title: 'Tourist Luggage Shipped Back to China', meta: ['Phuket','Hotel Pickup','Tourist Luggage'], desc: 'The customer purchased many items while traveling in Phuket and had overweight luggage, so we arranged hotel pickup and shipped clothes, snacks and gifts back to China.' },
-            { title: 'Long-Term Shipping for Personal Shopper Client', meta: ['Bangkok','Multiple Batches Weekly','Cosmetics & Food'], desc: 'The client regularly purchases Thai skincare, food and amulets, and needs stable shipments to China with receiving, photo confirmation, packing and reconciliation support.' },
-            { title: 'High-Value Vintage Bag Shipment', meta: ['High Value','Reinforced Packing','Document Review'], desc: 'The customer purchased vintage luxury items and needed more careful packing and customs advice, with photo confirmation and document review before shipment.' },
-            { title: 'Business Sample Shipment', meta: ['Business Client','Commercial Samples','Formal Documents'], desc: 'A business client shipped commercial samples from Thailand to a company in China. We assisted with document preparation and provided shipping and customs advice.' }
-          ]
-        },
         faqSection: {
           label: 'FAQ',
           title: 'Frequently Asked Questions',
@@ -633,7 +611,7 @@ const SITE_TRANSLATIONS = {
           clientsTitle: 'Client Types',
           clients: ['Business Clients','Personal Shoppers','Long-Stay & Students','Export Trade'],
           quickTitle: 'Quick Access',
-          quick: ['Price & Time','FAQ','Customer Cases','About Us'],
+          quick: ['Price & Time','FAQ','About Us'],
           copyrightLeft: '© 2026 Thai-China Logistics. All Rights Reserved.',
           copyrightRight: 'Cross-border transportation is subject to customs supervision. Final clearance results are subject to customs review.'
         },
@@ -654,7 +632,7 @@ const SITE_TRANSLATIONS = {
         metaTitle: 'โลจิสติกส์ไทยไปจีน | ขนส่งทางอากาศและทางบกถึงหน้าประตู',
         metaDesc: 'ส่งของจากไทยไปจีน ทางอากาศ 5–7 วัน ทางบก 10–15 วัน รับพัสดุถึงที่ทั่วประเทศไทย ราคาประเมินตามสินค้าและวิธีขนส่ง บริการโลจิสติกส์สองทางไทย-จีน',
         brandSubtitle: 'ผู้เชี่ยวชาญโลจิสติกส์สองทาง ไทย-จีน',
-        nav: ['รูปแบบขนส่ง','บริการ','ราคาและระยะเวลา','ศุลกากร','จัดซื้อสินค้าไทย','เคสลูกค้า','รีวิวลูกค้า','คำถามที่พบบ่อย','ขอราคา'],
+        nav: ['รูปแบบขนส่ง','บริการ','ราคาและระยะเวลา','ศุลกากร','จัดซื้อสินค้าไทย','รีวิวลูกค้า','คำถามที่พบบ่อย','ขอราคา'],
         heroEyebrow: 'โลจิสติกส์สองทางไทย-จีนถึงหน้าประตู',
         heroMain: 'ส่งไทยไปจีน',
         heroSub: 'ส่งจีนมาไทยสองทาง',
@@ -901,17 +879,6 @@ const SITE_TRANSLATIONS = {
             }
           ]
         },
-        casesSection: {
-          label: 'เคสลูกค้า',
-          title: 'ตัวอย่างเคสลูกค้า',
-          desc: 'ลูกค้าแต่ละประเภท สินค้าแต่ละชนิด และปลายทางแต่ละแห่ง ต้องใช้คำแนะนำด้านการขนส่งและศุลกากรที่เหมาะสมแตกต่างกัน',
-          cards: [
-            { title: 'ส่งกระเป๋านักท่องเที่ยวกลับจีน', meta: ['ภูเก็ต','รับที่โรงแรม','กระเป๋านักท่องเที่ยว'], desc: 'ลูกค้าเที่ยวภูเก็ตและซื้อของจำนวนมากจนกระเป๋าน้ำหนักเกิน จึงเลือกใช้บริการรับของที่โรงแรมและส่งเสื้อผ้า ขนม และของฝากกลับบ้านที่จีน' },
-            { title: 'ลูกค้ารับหิ้วส่งของต่อเนื่อง', meta: ['กรุงเทพฯ','หลายล็อตต่อสัปดาห์','เครื่องสำอางและอาหาร'], desc: 'ลูกค้าซื้อสินค้าบำรุงผิว อาหาร และพระเครื่องจากไทยเป็นประจำ ต้องการส่งกลับจีนอย่างสม่ำเสมอ พร้อมบริการรับของ ถ่ายรูป แพ็กสินค้า และตรวจสอบยอด' },
-            { title: 'ขนส่งกระเป๋าวินเทจมูลค่าสูง', meta: ['มูลค่าสูง','แพ็กเสริมความแข็งแรง','ตรวจเอกสาร'], desc: 'ลูกค้าซื้อสินค้าลักชัวรี่วินเทจและต้องการการแพ็กอย่างละเอียด รวมถึงคำแนะนำด้านศุลกากร พร้อมการถ่ายรูปยืนยันและตรวจเอกสารก่อนส่ง' },
-            { title: 'ขนส่งตัวอย่างสินค้าองค์กร', meta: ['ลูกค้าองค์กร','ตัวอย่างสินค้า','เอกสารครบถ้วน'], desc: 'ลูกค้าองค์กรส่งตัวอย่างสินค้าจากไทยไปยังบริษัทในจีน โดยเราช่วยจัดเตรียมเอกสารและให้คำแนะนำด้านการขนส่งและศุลกากร' }
-          ]
-        },
         faqSection: {
           label: 'คำถามที่พบบ่อย',
           title: 'คำถามที่พบบ่อย',
@@ -954,7 +921,7 @@ const SITE_TRANSLATIONS = {
           clientsTitle: 'ประเภทลูกค้า',
           clients: ['ลูกค้าองค์กร','ลูกค้ารับหิ้ว','ลูกค้าพำนักระยะยาว/นักเรียน','การค้าส่งออก'],
           quickTitle: 'ลิงก์ด่วน',
-          quick: ['ราคาและระยะเวลา','คำถามที่พบบ่อย','เคสลูกค้า','เกี่ยวกับเรา'],
+          quick: ['ราคาและระยะเวลา','คำถามที่พบบ่อย','เกี่ยวกับเรา'],
           copyrightLeft: '© 2026 Thai-China Logistics. All Rights Reserved.',
           copyrightRight: 'การขนส่งข้ามพรมแดนอยู่ภายใต้การกำกับของศุลกากร ผลการเคลียร์สินค้าขึ้นอยู่กับการตรวจสอบจริงของศุลกากร'
         },
@@ -975,7 +942,7 @@ const SITE_TRANSLATIONS = {
         metaTitle: 'Доставка из Таиланда в Китай｜Тай Чжун Логистика — забор груза на дому и доставка «от двери до двери»',
         metaDesc: 'Доставка из Таиланда в Китай: авиа — 5–7 дней, наземная — 10–15 дней, забор груза на дому по всему Таиланду, цена рассчитывается индивидуально для каждой отправки по типу груза и способу доставки. Тай Чжун Логистика — двусторонняя логистика Таиланд–Китай «от двери до двери».',
         brandSubtitle: 'Двусторонняя логистика Таиланд–Китай — комплексный сервис в одном месте',
-        nav: ['Способы доставки','Услуги','Цены и сроки','Таможня и налоги','Закупка товаров в Таиланде','Кейсы клиентов','Отзывы клиентов','Частые вопросы','Запросить цену'],
+        nav: ['Способы доставки','Услуги','Цены и сроки','Таможня и налоги','Закупка товаров в Таиланде','Отзывы клиентов','Частые вопросы','Запросить цену'],
         heroEyebrow: 'Двусторонняя логистика Таиланд ↔ Китай «от двери до двери»',
         heroMain: 'Доставка из Таиланда в Китай',
         heroSub: 'Доставка из Китая в Таиланд',
@@ -1221,17 +1188,6 @@ const SITE_TRANSLATIONS = {
             }
           ]
         },
-        casesSection: {
-          label: 'Кейсы клиентов',
-          title: 'Кейсы клиентов',
-          desc: 'Разные клиенты, разные грузы, разные пункты назначения — для каждого мы предлагаем соответствующие рекомендации по перевозке и таможенному оформлению.',
-          cards: [
-            { title: 'Багаж туриста отправлен в Китай', meta: ['Пхукет','Забор в отеле','Багаж туриста'], desc: 'Клиент много покупал во время путешествия на Пхукете, багаж оказался с перевесом; он выбрал забор груза в отеле, и мы отправили одежду, снеки и сувениры к нему домой в Китай.'},
-            { title: 'Долгосрочная отправка для клиента-закупщика', meta: ['Бангкок','Несколько отправок в неделю','Косметика и продукты'], desc: 'Клиент регулярно закупает тайскую косметику, продукты, амулеты и другие товары и нуждается в стабильной отправке в Китай; предоставляем услуги приёмки, фотофиксации, упаковки и сверки.'},
-            { title: 'Перевозка ценной винтажной сумки', meta: ['Высокая ценность','Усиленная упаковка','Проверка документов'], desc: 'Клиент купил винтажный люксовый товар и нуждался в более тщательной упаковке и рекомендациях по таможенному оформлению; перед отправкой провели фотофиксацию и проверку документов.'},
-            { title: 'Перевозка коммерческих образцов', meta: ['Корпоративный клиент','Коммерческие образцы','Полный пакет документов'], desc: 'Корпоративный клиент отправил коммерческие образцы из Таиланда в компанию в Китае; мы помогли подготовить документы и дали рекомендации по перевозке и таможенному оформлению.'}
-          ]
-        },
         faqSection: {
           label: 'Частые вопросы',
           title: 'Частые вопросы',
@@ -1274,7 +1230,7 @@ const SITE_TRANSLATIONS = {
           clientsTitle: 'Типы клиентов',
           clients: ['Корпоративные клиенты','Клиенты-закупщики','Проживающие за рубежом и студенты','Экспортная торговля'],
           quickTitle: 'Быстрые ссылки',
-          quick: ['Цены и сроки','Частые вопросы','Кейсы клиентов','О нас'],
+          quick: ['Цены и сроки','Частые вопросы','О нас'],
           copyrightLeft: '© 2026 Thai-China Logistics. All Rights Reserved.',
           copyrightRight: 'Трансграничная перевозка подлежит таможенному надзору; окончательный результат таможенного оформления — по фактической проверке таможни.'
         },
