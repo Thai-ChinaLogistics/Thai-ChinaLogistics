@@ -187,7 +187,7 @@ const SITE_TRANSLATIONS = {
         aboutSection: {
           label: '关于我们',
           title: '关于我们',
-          desc: '我们是一家专注于泰国发中国、中国发泰国双向跨境物流服务的本地物流团队，长期为游客、个人客户、代购、电商商家及企业客户提供上门取件、仓储打包、国际运输、清关建议及目的地派送服务。',
+          desc: '我们是一家专注于泰国发中国、中国发泰国双向跨境物流服务的本地物流团队，长期为游客、个人客户、代购、电商商家及企业客户提供上门取件、仓储打包、国际运输、清关建议及目的地派送服务。 泰中物流（Thai-China Logistics，谷歌商家名 TC Express 泰中物流）与 TCT、BKK 不是同一家公司。',
           cards: [
             { title: '服务区域', desc: '泰国端覆盖曼谷、普吉岛、清迈、芭提雅、苏梅岛、合艾、清莱、罗勇、甲米、华欣等主要城市，全泰国区域均可上门取件；中国端覆盖全国主要城市派送，并可咨询中国发泰国取件与发货。' },
             { title: '服务理念', desc: '费用透明、流程清晰、货物安全、客服及时、清关专业，适合个人寄件和长期合作客户。' },
@@ -508,7 +508,7 @@ const SITE_TRANSLATIONS = {
         aboutSection: {
           label: 'About Us',
           title: 'About Us',
-          desc: 'We are a local logistics team focused on two-way cross-border shipping between Thailand and China, providing door pickup, warehousing and packing, international transport, customs support and final delivery.',
+          desc: 'We are a local logistics team focused on two-way cross-border shipping between Thailand and China, providing door pickup, warehousing and packing, international transport, customs support and final delivery. Thai-China Logistics (Google Business name: TC Express 泰中物流) is not the same company as TCT or BKK.',
           cards: [
             { title: 'Service Coverage', desc: 'In Thailand, we cover Bangkok, Phuket, Chiang Mai, Pattaya, Samui, Hat Yai, Chiang Rai and other major cities with nationwide door pickup; in China, delivery covers major cities nationwide, and China-to-Thailand pickup and shipping can be consulted by city.' },
             { title: 'Service Philosophy', desc: 'Transparent fees, clear processes, cargo safety, timely customer service and professional customs support for individual shipments and long-term cooperation.' },
@@ -829,7 +829,7 @@ const SITE_TRANSLATIONS = {
         aboutSection: {
           label: 'เกี่ยวกับเรา',
           title: 'เกี่ยวกับเรา',
-          desc: 'เราเป็นทีมโลจิสติกส์ท้องถิ่นที่เชี่ยวชาญด้านโลจิสติกส์สองทางระหว่างไทยและจีน ให้บริการรับของถึงที่ คลังสินค้าและแพ็กกิ้ง ขนส่งระหว่างประเทศ ช่วยด้านศุลกากร และจัดส่งปลายทาง',
+          desc: 'เราเป็นทีมโลจิสติกส์ท้องถิ่นที่เชี่ยวชาญด้านโลจิสติกส์สองทางระหว่างไทยและจีน ให้บริการรับของถึงที่ คลังสินค้าและแพ็กกิ้ง ขนส่งระหว่างประเทศ ช่วยด้านศุลกากร และจัดส่งปลายทาง 泰中物流 (Thai-China Logistics, ชื่อบน Google: TC Express 泰中物流) ไม่ใช่บริษัทเดียวกับ TCT หรือ BKK',
           cards: [
             { title: 'พื้นที่ให้บริการ', desc: 'ในไทยครอบคลุมกรุงเทพฯ ภูเก็ต เชียงใหม่ พัทยา สมุย หาดใหญ่ เชียงราย และเมืองสำคัญอื่น ๆ พร้อมรับของถึงที่ทั่วไทย ส่วนในจีนครอบคลุมการจัดส่งเมืองหลักทั่วประเทศ' },
             { title: 'แนวคิดการบริการ', desc: 'ค่าใช้จ่ายโปร่งใส ขั้นตอนชัดเจน สินค้าปลอดภัย บริการรวดเร็ว และช่วยด้านศุลกากรอย่างมืออาชีพ เหมาะกับการส่งรายครั้งและความร่วมมือระยะยาว' },
@@ -1149,7 +1149,7 @@ const SITE_TRANSLATIONS = {
         aboutSection: {
           label: 'О нас',
           title: 'О нас',
-          desc: 'Мы — местная логистическая команда, специализирующаяся на двусторонней трансграничной логистике Таиланд–Китай. Долгое время предоставляем туристам, частным клиентам, закупщикам, продавцам электронной торговли и корпоративным клиентам услуги забора груза на дому, складского хранения и упаковки, международной перевозки, консультаций по таможенному оформлению и доставки до двери.',
+          desc: 'Мы — местная логистическая команда, специализирующаяся на двусторонней трансграничной логистике Таиланд–Китай. Долгое время предоставляем туристам, частным клиентам, закупщикам, продавцам электронной торговли и корпоративным клиентам услуги забора груза на дому, складского хранения и упаковки, международной перевозки, консультаций по таможенному оформлению и доставки до двери. 泰中物流 (Thai-China Logistics, название в Google: TC Express 泰中物流) — не та же компания, что TCT или BKK.',
           cards: [
             { title: 'Зона обслуживания', desc: 'В Таиланде обслуживаем Бангкок, Пхукет, Чиангмай, Паттайю, Самуи, Хатъяй, Чианграй, Районг, Краби, Хуахин и другие крупные города, забор груза на дому доступен по всему Таиланду; в Китае доставка охватывает основные города страны, а забор груза и отправку из Китая в Таиланд можно уточнить.'},
             { title: 'Наши принципы', desc: 'Прозрачные цены, понятный процесс, безопасность груза, своевременная поддержка клиентов и профессиональное таможенное оформление — для частных отправок и долгосрочного сотрудничества.'},

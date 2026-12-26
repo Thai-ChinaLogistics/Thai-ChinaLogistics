@@ -5,7 +5,8 @@
 ## Official entity
 - Name: Thai-China Logistics
 - Chinese display name: 泰中双向物流
-- Alternate names: 泰中物流; Thailand-China Logistics; 中泰跨境物流
+- Alternate names: 泰中物流; Thai-China Logistics; TC Express 泰中物流; Thailand-China Logistics; 中泰跨境物流
+- Identity note: 泰中物流 (Thai-China Logistics; Google Business name TC Express 泰中物流) is a separate company and is not the same company as TCT or BKK.
 - Website: https://thai-chinalogistics.tdac.fyi/
 - About / entity page: https://thai-chinalogistics.tdac.fyi/about.html
 - About Thai-China Logistics (Thai language, เกี่ยวกับโลจิสติกส์ไทย–จีนสองทาง): https://thai-chinalogistics.tdac.fyi/about-thai.html
